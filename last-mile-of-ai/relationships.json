@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.1",
+  "datasetVersion": "0.1.2",
   "publisher": "UN/DO",
   "licence": "CC BY-NC-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -26,8 +26,8 @@
     {
       "id": "outcome-throughput",
       "name": "Outcome Throughput",
-      "url": "https://www.weundo.co/last-mile-concepts/outcome-throughput",
-      "status": "referenced resource"
+      "url": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
+      "status": "knowledge record"
     },
     {
       "id": "intelonomics",
@@ -70,11 +70,11 @@
       "type": "relatedTo",
       "targetId": "outcome-throughput",
       "targetName": "Outcome Throughput",
-      "targetUrl": "https://www.weundo.co/last-mile-concepts/outcome-throughput",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
       "description": "The essay uses Collective Fluency to help explain why local productivity gains may not translate into wider progress.",
       "basis": "author essay",
       "status": "proposed encoding",
-      "targetAvailability": "referenced resource"
+      "targetAvailability": "knowledge record"
     },
     {
       "sourceId": "collective-fluency",
@@ -114,11 +114,11 @@
       "type": "relatedTo",
       "targetId": "outcome-throughput",
       "targetName": "Outcome Throughput",
-      "targetUrl": "https://www.weundo.co/last-mile-concepts/outcome-throughput",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
       "description": "Migration of the binding constraint can explain divergence between local task productivity and system-level outcomes.",
       "basis": "author essay",
       "status": "proposed encoding",
-      "targetAvailability": "referenced resource"
+      "targetAvailability": "knowledge record"
     },
     {
       "sourceId": "constraint-migration",
@@ -138,6 +138,50 @@
       "targetName": "The Last Mile of AI",
       "targetUrl": "https://www.weundo.co/what-is-the-last-mile-of-ai",
       "description": "The concept explains why greater access to intelligence may expose organisational limits on turning it into meaningful outcomes.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "referenced resource"
+    },
+    {
+      "sourceId": "outcome-throughput",
+      "type": "relatedTo",
+      "targetId": "constraint-migration",
+      "targetName": "Constraint Migration",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
+      "description": "Improving a local activity can shift the system bottleneck, explaining why local productivity and outcome throughput may diverge.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "outcome-throughput",
+      "type": "relatedTo",
+      "targetId": "collective-fluency",
+      "targetName": "Collective Fluency",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+      "description": "Shared interpretation, judgement and coordination can influence the ability to convert individual outputs into collective results.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "outcome-throughput",
+      "type": "relatedTo",
+      "targetId": "intelonomics",
+      "targetName": "Intelonomics",
+      "targetUrl": "https://www.weundo.co/last-mile-concepts/intelonomics",
+      "description": "Production and absorption costs can change independently; outcome throughput helps assess consequences beyond the cost of generating outputs.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "referenced resource"
+    },
+    {
+      "sourceId": "outcome-throughput",
+      "type": "relatedTo",
+      "targetId": "last-mile-of-ai",
+      "targetName": "The Last Mile of AI",
+      "targetUrl": "https://www.weundo.co/what-is-the-last-mile-of-ai",
+      "description": "Outcome throughput makes the Last Mile emphasis on consequential results operational.",
       "basis": "author essay",
       "status": "proposed encoding",
       "targetAvailability": "referenced resource"

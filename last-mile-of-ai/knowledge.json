@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.1",
+  "datasetVersion": "0.1.2",
   "publisher": "UN/DO",
   "title": "The Last Mile of AI Knowledge Base",
   "language": "en-GB",
@@ -29,6 +29,16 @@
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
       "markdown": "concepts/constraint-migration.md",
       "record": "concepts/constraint-migration.json"
+    },
+    {
+      "id": "outcome-throughput",
+      "name": "Outcome Throughput",
+      "type": "concept",
+      "definition": "Outcome Throughput is the rate at which an organisation turns interdependent activities into results that matter. It considers the wider system of work, judgement, decisions, coordination and action rather than the efficiency of an individual task alone.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
+      "markdown": "concepts/outcome-throughput.md",
+      "record": "concepts/outcome-throughput.json"
     }
   ],
   "referencedResources": [
@@ -36,12 +46,6 @@
       "id": "cognitive-infrastructure",
       "name": "Cognitive Infrastructure",
       "url": "https://www.weundo.co/cognitive-infrastructure",
-      "status": "referenced resource; no local knowledge record yet"
-    },
-    {
-      "id": "outcome-throughput",
-      "name": "Outcome Throughput",
-      "url": "https://www.weundo.co/last-mile-concepts/outcome-throughput",
       "status": "referenced resource; no local knowledge record yet"
     },
     {

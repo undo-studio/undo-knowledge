@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.1",
+  "datasetVersion": "0.1.2",
   "publisher": "UN/DO",
   "licence": "CC BY-NC-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -42,6 +42,16 @@
       "title": "What is Constraint Migration?",
       "type": "essay",
       "url": "https://www.weundo.co/last-mile-concepts/constraint-migration",
+      "authors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    },
+    {
+      "id": "outcome-throughput-essay",
+      "title": "What is Outcome Throughput?",
+      "type": "essay",
+      "url": "https://www.weundo.co/last-mile-concepts/outcome-throughput",
       "authors": [
         "Jordan Dalladay",
         "Craig Wright"

@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "1.0",
+  "id": "outcome-throughput",
+  "type": "concept",
+  "name": "Outcome Throughput",
+  "subtitle": "Why AI productivity doesn't always translate into organisational progress.",
+  "definition": "Outcome Throughput is the rate at which an organisation turns interdependent activities into results that matter. It considers the wider system of work, judgement, decisions, coordination and action rather than the efficiency of an individual task alone.",
+  "abstract": "Outcome Throughput distinguishes local AI productivity from system-level progress. It helps organisations evaluate where accelerated work creates meaningful results, where new demands accumulate and whether further intervention should target technology or the surrounding organisational conditions.",
+  "alternativeTerms": [],
+  "questions": [
+    "What meaningful outcome is the organisation trying to improve?",
+    "How much faster or cheaper is the individual activity, and what happens afterwards?",
+    "Is the additional capacity being used productively, or creating demands elsewhere?",
+    "What measures capture the rate, quality, cost and risk of outcomes?",
+    "Which condition now limits progress, and what intervention would address it?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "constraint-migration",
+      "targetName": "Constraint Migration",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
+      "description": "Improving a local activity can shift the system bottleneck, explaining why local productivity and outcome throughput may diverge.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "collective-fluency",
+      "targetName": "Collective Fluency",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+      "description": "Shared interpretation, judgement and coordination can influence the ability to convert individual outputs into collective results.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "intelonomics",
+      "targetName": "Intelonomics",
+      "targetUrl": "https://www.weundo.co/last-mile-concepts/intelonomics",
+      "description": "Production and absorption costs can change independently; outcome throughput helps assess consequences beyond the cost of generating outputs.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "referenced resource"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "last-mile-of-ai",
+      "targetName": "The Last Mile of AI",
+      "targetUrl": "https://www.weundo.co/what-is-the-last-mile-of-ai",
+      "description": "Outcome throughput makes the Last Mile emphasis on consequential results operational.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "referenced resource"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "practitionerObservation",
+      "label": "Research and decision-time observation",
+      "sourceUrl": "https://www.weundo.co/last-mile-concepts/outcome-throughput",
+      "limitations": "Reported practitioner timings of around eight days to under two and roughly four weeks for the decision; no underlying data or independent verification provided."
+    },
+    {
+      "type": "practitionerObservation",
+      "label": "Output and outcome-throughput observation",
+      "sourceUrl": "https://www.weundo.co/last-mile-concepts/outcome-throughput",
+      "limitations": "Reported approximate threefold output and estimated 30% outcome-aligned throughput improvement; context-specific estimate, not an independently verified effect size."
+    },
+    {
+      "type": "practitionerObservation",
+      "label": "Customer-persona and design sprint engagement",
+      "sourceUrl": "https://www.weundo.co/last-mile-concepts/outcome-throughput",
+      "limitations": "Anonymised practitioner example illustrating a shift from generation to application; no comparative performance evaluation provided."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai"
+    },
+    {
+      "id": "outcome-throughput-essay",
+      "title": "What is Outcome Throughput?",
+      "url": "https://www.weundo.co/last-mile-concepts/outcome-throughput"
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": null
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-30",
+    "lastReviewed": "2026-12-30"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
+    "source": "https://www.weundo.co/last-mile-concepts/outcome-throughput",
+    "markdown": "outcome-throughput.md",
+    "json": "outcome-throughput.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "AI can substantially reduce the time or effort required to complete research, analysis, writing or software development. But organisational results emerge from connected activities, not isolated tasks. A faster report, specification or forecast may still need to be interpreted, scrutinised, prioritised and translated into action.",
+        "Greater production capacity can also increase demand for review, coordination and decisions. Local efficiency gains may represent genuine value, additional unused capacity or effort transferred elsewhere. Measuring only the accelerated activity cannot distinguish these possibilities."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Assess performance at two connected levels:"
+      ],
+      "bullets": [
+        "**Task productivity:** time, cost or effort required to complete a bounded activity, at an appropriate quality standard.",
+        "**Outcome throughput:** the rate of meaningful results across the wider system, taking account of elapsed time, quality, rework, cost and risk as appropriate."
+      ]
+    },
+    {
+      "paragraphs": [
+        "Follow the work from the originating need through production, interpretation, decision and action. Identify where effort and waiting accumulate, including cognitive queues such as proposals awaiting approval. Compare local measures with relevant system-level indicators, rather than assuming their improvements will be proportional."
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "bullets": [
+        "**Output versus outcome:** an artefact is useful because of what it enables, not simply because it exists.",
+        "**Capacity versus realised value:** hours saved create potential; benefits depend on how that capacity is used.",
+        "**Speed versus effective progress:** deliberation, testing and verification may be necessary to achieve a worthwhile result."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "In one practitioner account, research and analysis fell from around eight days to less than two, while the associated decision still took roughly four weeks. In another, output in one part of an organisation approximately tripled, but outcome-aligned throughput was estimated to increase by only about 30%. These observations illustrate divergence, not general effect sizes.",
+        "A commercial strategy team could generate customer personas much faster with AI, but struggled to use them. The intervention shifted towards an AI-supported design sprint to help teams apply those insights. Conversely, accelerating a task that genuinely constrains the outcome can improve the whole system."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "Begin with the result that matters, then trace the dependencies and choose suitable measures. For software, compare coding efficiency with release throughput, quality and rework; for strategy, track options produced alongside worthwhile opportunities validated and acted upon. There is no universal outcome-throughput measure.",
+        "[Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration) helps explain where the next bottleneck may emerge; [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) concerns shared interpretation and judgement; [Intelonomics](https://www.weundo.co/last-mile-concepts/intelonomics) connects the cost of producing intelligence with absorption and consequence. Reassess after each intervention rather than equating maximum speed with progress."
+      ]
+    }
+  ],
+  "evidenceSummary": "The original essay presents three anonymised practitioner accounts, including approximate productivity and decision timings, an estimated throughput improvement and a customer-persona engagement. It relates the concept to systems thinking but does not cite controlled studies or underlying datasets. The examples illustrate possible mechanisms and should not be interpreted as generalisable AI performance estimates.",
+  "furtherReading": [
+    {
+      "name": "Constraint Migration",
+      "url": "https://www.weundo.co/last-mile-knowledge/constraint-migration"
+    },
+    {
+      "name": "Collective Fluency",
+      "url": "https://www.weundo.co/last-mile-knowledge/collective-fluency"
+    },
+    {
+      "name": "Intelonomics",
+      "url": "https://www.weundo.co/last-mile-concepts/intelonomics"
+    },
+    {
+      "name": "The Last Mile of AI",
+      "url": "https://www.weundo.co/what-is-the-last-mile-of-ai"
+    },
+    {
+      "name": "The Last Mile of AI — book and Companion",
+      "url": "https://www.weundo.co/last-mile-of-ai"
+    }
+  ],
+  "diagram": {
+    "url": "assets/outcome-throughput.png",
+    "description": "A practitioner example compares the time required for research and analysis before and after AI adoption (around eight days versus under two) with the associated decision elapsed time (roughly four weeks in both cases). The timing comparison illustrates why faster tasks need not accelerate wider outcomes; it is not a controlled study or a direct measure of outcome throughput.",
+    "alt": "Two comparisons show research and analysis falling from around eight days to under two with AI, while decision elapsed time remains around four weeks."
+  }
+}

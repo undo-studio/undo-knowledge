@@ -39,11 +39,11 @@
       "type": "relatedTo",
       "targetId": "outcome-throughput",
       "targetName": "Outcome Throughput",
-      "targetUrl": "https://www.weundo.co/last-mile-concepts/outcome-throughput",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
       "description": "The essay uses Collective Fluency to help explain why local productivity gains may not translate into wider progress.",
       "basis": "author essay",
       "status": "proposed encoding",
-      "targetAvailability": "referenced resource"
+      "targetAvailability": "knowledge record"
     },
     {
       "type": "relatedTo",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.2",
+  "datasetVersion": "0.1.3",
   "publisher": "UN/DO",
   "title": "The Last Mile of AI Knowledge Base",
   "language": "en-GB",
@@ -39,6 +39,16 @@
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
       "markdown": "concepts/outcome-throughput.md",
       "record": "concepts/outcome-throughput.json"
+    },
+    {
+      "id": "intelonomics",
+      "name": "Intelonomics",
+      "type": "concept",
+      "definition": "Intelonomics is a framework for understanding how organisational economics change as useful intelligence becomes cheaper to generate. It examines the costs of producing and absorbing intelligence, together with the costs, opportunity costs and value arising from its consequences.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/intelonomics",
+      "markdown": "concepts/intelonomics.md",
+      "record": "concepts/intelonomics.json"
     }
   ],
   "referencedResources": [
@@ -46,12 +56,6 @@
       "id": "cognitive-infrastructure",
       "name": "Cognitive Infrastructure",
       "url": "https://www.weundo.co/cognitive-infrastructure",
-      "status": "referenced resource; no local knowledge record yet"
-    },
-    {
-      "id": "intelonomics",
-      "name": "Intelonomics",
-      "url": "https://www.weundo.co/last-mile-concepts/intelonomics",
       "status": "referenced resource; no local knowledge record yet"
     },
     {

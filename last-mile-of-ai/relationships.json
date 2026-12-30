@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.2",
+  "datasetVersion": "0.1.3",
   "publisher": "UN/DO",
   "licence": "CC BY-NC-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -32,8 +32,8 @@
     {
       "id": "intelonomics",
       "name": "Intelonomics",
-      "url": "https://www.weundo.co/last-mile-concepts/intelonomics",
-      "status": "referenced resource"
+      "url": "https://www.weundo.co/last-mile-knowledge/intelonomics",
+      "status": "knowledge record"
     },
     {
       "id": "last-mile-of-ai",
@@ -81,11 +81,11 @@
       "type": "relatedTo",
       "targetId": "intelonomics",
       "targetName": "Intelonomics",
-      "targetUrl": "https://www.weundo.co/last-mile-concepts/intelonomics",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/intelonomics",
       "description": "The essay connects cheaper production with new demands for interpretation, review and shared judgement.",
       "basis": "author essay",
       "status": "proposed encoding",
-      "targetAvailability": "referenced resource"
+      "targetAvailability": "knowledge record"
     },
     {
       "sourceId": "collective-fluency",
@@ -125,11 +125,11 @@
       "type": "relatedTo",
       "targetId": "intelonomics",
       "targetName": "Intelonomics",
-      "targetUrl": "https://www.weundo.co/last-mile-concepts/intelonomics",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/intelonomics",
       "description": "Lower production costs may shift the economic burden towards absorption, judgement and the consequences of action.",
       "basis": "author essay",
       "status": "proposed encoding",
-      "targetAvailability": "referenced resource"
+      "targetAvailability": "knowledge record"
     },
     {
       "sourceId": "constraint-migration",
@@ -169,11 +169,11 @@
       "type": "relatedTo",
       "targetId": "intelonomics",
       "targetName": "Intelonomics",
-      "targetUrl": "https://www.weundo.co/last-mile-concepts/intelonomics",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/intelonomics",
       "description": "Production and absorption costs can change independently; outcome throughput helps assess consequences beyond the cost of generating outputs.",
       "basis": "author essay",
       "status": "proposed encoding",
-      "targetAvailability": "referenced resource"
+      "targetAvailability": "knowledge record"
     },
     {
       "sourceId": "outcome-throughput",
@@ -182,6 +182,50 @@
       "targetName": "The Last Mile of AI",
       "targetUrl": "https://www.weundo.co/what-is-the-last-mile-of-ai",
       "description": "Outcome throughput makes the Last Mile emphasis on consequential results operational.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "referenced resource"
+    },
+    {
+      "sourceId": "intelonomics",
+      "type": "relatedTo",
+      "targetId": "constraint-migration",
+      "targetName": "Constraint Migration",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
+      "description": "As production becomes cheaper, other limiting conditions may become more significant economically.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "intelonomics",
+      "type": "relatedTo",
+      "targetId": "outcome-throughput",
+      "targetName": "Outcome Throughput",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
+      "description": "A decrease in local production cost may be offset by absorption demands, while system-level outcomes and decision quality determine realised value.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "intelonomics",
+      "type": "relatedTo",
+      "targetId": "collective-fluency",
+      "targetName": "Collective Fluency",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+      "description": "Shared understanding, judgement and coordination influence the organisational effort required to absorb AI-generated intelligence.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "intelonomics",
+      "type": "relatedTo",
+      "targetId": "last-mile-of-ai",
+      "targetName": "The Last Mile of AI",
+      "targetUrl": "https://www.weundo.co/what-is-the-last-mile-of-ai",
+      "description": "Intelonomics widens the economic assessment of AI to include the organisational conditions that convert intelligence into outcomes.",
       "basis": "author essay",
       "status": "proposed encoding",
       "targetAvailability": "referenced resource"

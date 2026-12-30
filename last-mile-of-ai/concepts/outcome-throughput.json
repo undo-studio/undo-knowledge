@@ -39,11 +39,11 @@
       "type": "relatedTo",
       "targetId": "intelonomics",
       "targetName": "Intelonomics",
-      "targetUrl": "https://www.weundo.co/last-mile-concepts/intelonomics",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/intelonomics",
       "description": "Production and absorption costs can change independently; outcome throughput helps assess consequences beyond the cost of generating outputs.",
       "basis": "author essay",
       "status": "proposed encoding",
-      "targetAvailability": "referenced resource"
+      "targetAvailability": "knowledge record"
     },
     {
       "type": "relatedTo",

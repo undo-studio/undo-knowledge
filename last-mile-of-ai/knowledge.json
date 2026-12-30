@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.3",
+  "datasetVersion": "0.1.4",
   "publisher": "UN/DO",
   "title": "The Last Mile of AI Knowledge Base",
   "language": "en-GB",
@@ -49,6 +49,16 @@
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/intelonomics",
       "markdown": "concepts/intelonomics.md",
       "record": "concepts/intelonomics.json"
+    },
+    {
+      "id": "last-mile-of-ai",
+      "name": "The Last Mile of AI",
+      "type": "concept",
+      "definition": "The Last Mile of AI describes the organisational challenge of converting available intelligence into meaningful outcomes. It encompasses problem framing, interpretation, judgement, decision-making, coordination, action and learning through which AI capability becomes consequential.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-of-ai",
+      "markdown": "concepts/last-mile-of-ai.md",
+      "record": "concepts/last-mile-of-ai.json"
     }
   ],
   "referencedResources": [
@@ -56,12 +66,6 @@
       "id": "cognitive-infrastructure",
       "name": "Cognitive Infrastructure",
       "url": "https://www.weundo.co/cognitive-infrastructure",
-      "status": "referenced resource; no local knowledge record yet"
-    },
-    {
-      "id": "last-mile-of-ai",
-      "name": "The Last Mile of AI",
-      "url": "https://www.weundo.co/what-is-the-last-mile-of-ai",
       "status": "referenced resource; no local knowledge record yet"
     }
   ],

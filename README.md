@@ -9,19 +9,22 @@ UN/DO’s public knowledge repository — concepts, research and machine-readabl
 A reference layer for the ideas behind *The Last Mile of AI*. The condensed knowledge articles complement, rather than replace, the book and original essays.
 
 - [Collection overview](last-mile-of-ai/README.md)
-- [Collective Fluency — Markdown](last-mile-of-ai/concepts/collective-fluency.md)
-- [Collective Fluency — JSON](last-mile-of-ai/concepts/collective-fluency.json)
+- [The Last Mile of AI — Markdown](last-mile-of-ai/concepts/last-mile-of-ai.md) · [JSON](last-mile-of-ai/concepts/last-mile-of-ai.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/last-mile-of-ai)
+- [Collective Fluency — Markdown](last-mile-of-ai/concepts/collective-fluency.md) · [JSON](last-mile-of-ai/concepts/collective-fluency.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/collective-fluency)
+- [Constraint Migration — Markdown](last-mile-of-ai/concepts/constraint-migration.md) · [JSON](last-mile-of-ai/concepts/constraint-migration.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/constraint-migration)
+- [Outcome Throughput — Markdown](last-mile-of-ai/concepts/outcome-throughput.md) · [JSON](last-mile-of-ai/concepts/outcome-throughput.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/outcome-throughput)
+- [Intelonomics — Markdown](last-mile-of-ai/concepts/intelonomics.md) · [JSON](last-mile-of-ai/concepts/intelonomics.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/intelonomics)
 - [Knowledge dataset](last-mile-of-ai/knowledge.json)
 - [Conceptual relationships](last-mile-of-ai/relationships.json)
 - [Publication catalogue](last-mile-of-ai/publications.json)
 
-Canonical human-facing article: <https://www.weundo.co/last-mile-knowledge/collective-fluency>
+Foundational knowledge article: <https://www.weundo.co/last-mile-knowledge/last-mile-of-ai>
 
 ## How to use the repository
 
 The Markdown documents provide standalone reference content. JSON records contain definitions, relationships, attribution and evidence references. The collection datasets index the available knowledge and referenced resources.
 
-The public collection currently contains one knowledge article. Other linked concepts are referenced resources, not yet published as local knowledge records. Relative links work on the GitHub repository and its GitHub Pages site; for raw machine-readable access, use the Pages versions.
+The public collection contains five knowledge records (dataset version 0.1.4). Cognitive Infrastructure is a linked external framework, not yet a local knowledge record. Relative links work on the GitHub repository and its GitHub Pages site; for raw machine-readable access, use the Pages versions.
 
 ## Attribution and reuse
 

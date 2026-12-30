@@ -49,11 +49,11 @@
       "type": "relatedTo",
       "targetId": "last-mile-of-ai",
       "targetName": "The Last Mile of AI",
-      "targetUrl": "https://www.weundo.co/what-is-the-last-mile-of-ai",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-of-ai",
       "description": "Intelonomics widens the economic assessment of AI to include the organisational conditions that convert intelligence into outcomes.",
       "basis": "author essay",
       "status": "proposed encoding",
-      "targetAvailability": "referenced resource"
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

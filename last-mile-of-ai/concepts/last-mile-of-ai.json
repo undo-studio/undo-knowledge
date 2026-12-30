@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "1.0",
+  "id": "last-mile-of-ai",
+  "type": "concept",
+  "name": "The Last Mile of AI",
+  "subtitle": "Why getting AI to work is not the same as making an organisation more effective.",
+  "definition": "The Last Mile of AI describes the organisational challenge of converting available intelligence into meaningful outcomes. It encompasses problem framing, interpretation, judgement, decision-making, coordination, action and learning through which AI capability becomes consequential.",
+  "abstract": "The Last Mile of AI distinguishes technological capability and successful deployment from the organisational conditions required to realise meaningful value. It provides an outcome-led perspective on AI transformation, connecting systemic constraints, collective intelligence, economic consequences and continuous adaptation.",
+  "alternativeTerms": [],
+  "questions": [
+    "What meaningful outcome should improve because AI is available?",
+    "Which condition currently limits the organisation’s ability to achieve it?",
+    "Are judgement, coordination, authority and incentives aligned with the intended outcome?",
+    "What changes in the wider system when an AI-enabled activity becomes faster or cheaper?",
+    "How does the organisation learn and adapt when the constraint moves?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "collective-fluency",
+      "targetName": "Collective Fluency",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+      "description": "Shared understanding, judgement and learning are organisational conditions for converting individual AI capability into collective intelligence.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "constraint-migration",
+      "targetName": "Constraint Migration",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
+      "description": "Successful AI improvements can shift the binding constraint from technology or production to other organisational conditions.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "outcome-throughput",
+      "targetName": "Outcome Throughput",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
+      "description": "System-level outcomes rather than task efficiency alone provide the relevant measure of organisational progress.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "intelonomics",
+      "targetName": "Intelonomics",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/intelonomics",
+      "description": "The economic value of AI depends on costs of production, absorption and subsequent consequences.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-infrastructure",
+      "targetName": "Cognitive Infrastructure",
+      "targetUrl": "https://www.weundo.co/cognitive-infrastructure",
+      "description": "Cognitive Infrastructure describes the arrangements and capabilities through which organisations can repeatedly interpret, judge, apply and learn from intelligence.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "referenced resource"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "conceptualIllustration",
+      "label": "Research and decision-time example",
+      "sourceUrl": "https://www.weundo.co/what-is-the-last-mile-of-ai",
+      "limitations": "Illustrative scenario presented in the foundational essay; no primary data or controlled comparison is supplied here."
+    },
+    {
+      "type": "conceptualIllustration",
+      "label": "Renewable-energy commercial incentives example",
+      "sourceUrl": "https://www.weundo.co/what-is-the-last-mile-of-ai",
+      "limitations": "Illustrative scenario showing a possible incentive misalignment; not a verified outcome or quantified causal finding."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai"
+    },
+    {
+      "id": "last-mile-thesis",
+      "title": "What is the Last Mile of AI?",
+      "url": "https://www.weundo.co/what-is-the-last-mile-of-ai"
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": null
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-30",
+    "lastReviewed": "2026-12-30"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/last-mile-of-ai",
+    "source": "https://www.weundo.co/what-is-the-last-mile-of-ai",
+    "markdown": "last-mile-of-ai.md",
+    "json": "last-mile-of-ai.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "An organisation can deploy capable AI, achieve widespread adoption and make individual tasks faster without improving its ability to deliver meaningful results. The value of intelligence depends on the surrounding system through which it is interpreted, evaluated and translated into action.",
+        "This changes the scope of AI transformation: the organisation’s ways of framing problems, distributing authority, coordinating effort and learning from consequences are part of the challenge, not merely conditions for technical implementation."
+      ]
+    },
+    {
+      "heading": "The First, Middle and Last Mile",
+      "paragraphs": [
+        "UN/DO distinguishes three interconnected territories:"
+      ],
+      "bullets": [
+        "**First Mile — capability:** models and platforms determine which activities AI can perform, at what cost and with what reliability.",
+        "**Middle Mile — deployment:** data, integration, applications, security, permissions and adoption make that capability available and usable in an organisational context.",
+        "**Last Mile — consequence:** problem framing, interpretation, judgement, decisions, coordination, action and learning determine whether the organisation becomes more effective."
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "bullets": [
+        "**Deployment versus consequence:** successful implementation is valuable but does not establish that an intended outcome has improved.",
+        "**Task productivity versus organisational progress:** improvements in individual activities need not translate into equivalent system-level gains.",
+        "**Final implementation step versus ongoing challenge:** the Last Mile can begin with deciding which problem to address, and continues as consequences are observed and the system adapts."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "Faster analysis may fail to accelerate a decision if evaluation, priorities or funding remain limiting. In the essay’s renewable-energy illustration, a technically useful prediction may not result in preventative action when one party bears the cost and another receives the benefit. In each case, the next intervention may involve organisational arrangements rather than model performance.",
+        "Where technical capability or deployment genuinely constrains an outcome, improvements to models, data or integration can create substantial value. Organisational redesign is not always necessary."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "Start with a meaningful outcome, follow the work across its dependencies, identify the limiting condition, intervene and learn from the result. Reassess as constraints change. Agentic AI may remove hand-offs while increasing the importance of objectives, authority, accountability and correction.",
+        "Four complementary lenses support this approach: [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) examines shared judgement and learning; [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration) explains shifting limitations; [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput) examines system-level progress; and [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics) widens the economic frame. [Cognitive Infrastructure](https://www.weundo.co/cognitive-infrastructure) describes the organisational conditions that help sustain these capabilities."
+      ]
+    }
+  ],
+  "evidenceSummary": "The foundational essay presents UN/DO’s conceptual framework and uses research-to-decision and renewable-energy scenarios to illustrate possible organisational constraints. It does not supply controlled studies, supporting datasets or independent empirical validation. The three territories and links between concepts are analytical distinctions rather than universal stages or proven causal laws.",
+  "furtherReading": [
+    {
+      "name": "Collective Fluency",
+      "url": "https://www.weundo.co/last-mile-knowledge/collective-fluency"
+    },
+    {
+      "name": "Constraint Migration",
+      "url": "https://www.weundo.co/last-mile-knowledge/constraint-migration"
+    },
+    {
+      "name": "Outcome Throughput",
+      "url": "https://www.weundo.co/last-mile-knowledge/outcome-throughput"
+    },
+    {
+      "name": "Intelonomics",
+      "url": "https://www.weundo.co/last-mile-knowledge/intelonomics"
+    },
+    {
+      "name": "Cognitive Infrastructure",
+      "url": "https://www.weundo.co/cognitive-infrastructure"
+    },
+    {
+      "name": "The Last Mile of AI — book and Companion",
+      "url": "https://www.weundo.co/last-mile-of-ai"
+    }
+  ],
+  "diagram": {
+    "url": "assets/last-mile-of-ai.png",
+    "description": "The three interconnected territories of AI transformation: the First Mile makes AI possible through capability; the Middle Mile makes it usable through deployment; the Last Mile makes it matter through organisational consequence. The feedback loop emphasises beginning with outcomes and learning and adapting over time, rather than treating the Last Mile as a final linear stage.",
+    "alt": "First Mile capability, Middle Mile deployment and Last Mile consequence are linked, with a feedback loop from outcomes to learning and adaptation."
+  }
+}

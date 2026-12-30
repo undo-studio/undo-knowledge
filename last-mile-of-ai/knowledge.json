@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0",
+  "datasetVersion": "0.1.0",
+  "publisher": "UN/DO",
+  "title": "The Last Mile of AI Knowledge Base",
+  "language": "en-GB",
+  "license": {
+    "name": "CC BY-NC-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "copyright": "© 2026 UNDO Studio Ltd."
+  },
+  "concepts": [
+    {
+      "id": "collective-fluency",
+      "name": "Collective Fluency",
+      "type": "concept",
+      "definition": "Collective Fluency is the organisational ability for people with different levels and styles of AI capability to think, judge and learn together while individual practice continues to evolve.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+      "markdown": "concepts/collective-fluency.md",
+      "record": "concepts/collective-fluency.json"
+    }
+  ],
+  "referencedResources": [
+    {
+      "id": "cognitive-infrastructure",
+      "name": "Cognitive Infrastructure",
+      "url": "https://www.weundo.co/cognitive-infrastructure",
+      "status": "referenced resource; no local knowledge record yet"
+    },
+    {
+      "id": "constraint-migration",
+      "name": "Constraint Migration",
+      "url": "https://www.weundo.co/last-mile-concepts/constraint-migration",
+      "status": "referenced resource; no local knowledge record yet"
+    },
+    {
+      "id": "outcome-throughput",
+      "name": "Outcome Throughput",
+      "url": "https://www.weundo.co/last-mile-concepts/outcome-throughput",
+      "status": "referenced resource; no local knowledge record yet"
+    },
+    {
+      "id": "intelonomics",
+      "name": "Intelonomics",
+      "url": "https://www.weundo.co/last-mile-concepts/intelonomics",
+      "status": "referenced resource; no local knowledge record yet"
+    },
+    {
+      "id": "last-mile-of-ai",
+      "name": "The Last Mile of AI",
+      "url": "https://www.weundo.co/what-is-the-last-mile-of-ai",
+      "status": "referenced resource; no local knowledge record yet"
+    }
+  ],
+  "relationships": "relationships.json",
+  "publications": "publications.json",
+  "pathResolution": "Relative file paths resolve against this dataset URL."
+}

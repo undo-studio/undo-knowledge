@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0",
+  "id": "collective-fluency",
+  "type": "concept",
+  "name": "Collective Fluency",
+  "subtitle": "Why individual AI proficiency doesn't automatically become organisational intelligence.",
+  "definition": "Collective Fluency is the organisational ability for people with different levels and styles of AI capability to think, judge and learn together while individual practice continues to evolve.",
+  "abstract": "Collective Fluency explains how organisations can preserve shared understanding, judgement and learning as individual AI capabilities evolve. It distinguishes individual proficiency from collective capability and considers how AI-assisted work can strengthen or weaken the processes through which people think and act together.",
+  "alternativeTerms": [],
+  "questions": [
+    "How does greater individual AI proficiency become collective organisational capability?",
+    "Can other people still participate meaningfully in the reasoning?",
+    "Can people explain the assumptions behind AI-assisted recommendations?",
+    "Do people with different levels of experience remain able to challenge one another's conclusions?",
+    "When the team learns that an approach is unreliable, does future work actually change?"
+  ],
+  "relationships": [
+    {
+      "type": "partOf",
+      "targetId": "cognitive-infrastructure",
+      "targetName": "Cognitive Infrastructure",
+      "targetUrl": "https://www.weundo.co/cognitive-infrastructure",
+      "description": "The essay describes Collective Fluency as one of the organisational conditions for intelligence.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "referenced resource"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "constraint-migration",
+      "targetName": "Constraint Migration",
+      "targetUrl": "https://www.weundo.co/last-mile-concepts/constraint-migration",
+      "description": "The essay proposes that increasing individual capability can shift the constraint towards collective judgement and coordination.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "referenced resource"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "outcome-throughput",
+      "targetName": "Outcome Throughput",
+      "targetUrl": "https://www.weundo.co/last-mile-concepts/outcome-throughput",
+      "description": "The essay uses Collective Fluency to help explain why local productivity gains may not translate into wider progress.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "referenced resource"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "intelonomics",
+      "targetName": "Intelonomics",
+      "targetUrl": "https://www.weundo.co/last-mile-concepts/intelonomics",
+      "description": "The essay connects cheaper production with new demands for interpretation, review and shared judgement.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "referenced resource"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "last-mile-of-ai",
+      "targetName": "The Last Mile of AI",
+      "targetUrl": "https://www.weundo.co/what-is-the-last-mile-of-ai",
+      "description": "The essay situates the concept within the challenge of turning intelligence into meaningful outcomes.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "referenced resource"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "practitionerObservation",
+      "label": "New ventures team",
+      "sourceUrl": "https://www.weundo.co/last-mile-concepts/collective-fluency",
+      "limitations": "Anonymised practitioner example in the source essay; not independently verified or a causal study."
+    },
+    {
+      "type": "practitionerObservation",
+      "label": "Commercial strategy innovation sprint",
+      "sourceUrl": "https://www.weundo.co/last-mile-concepts/collective-fluency",
+      "limitations": "Anonymised practitioner example in the source essay; not independently verified or a causal study."
+    },
+    {
+      "type": "practitionerObservation",
+      "label": "Technology team counter-pattern",
+      "sourceUrl": "https://www.weundo.co/last-mile-concepts/collective-fluency",
+      "limitations": "Anonymised practitioner example in the source essay; not independently verified or a causal study."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai"
+    },
+    {
+      "id": "collective-fluency-essay",
+      "title": "What is Collective Fluency?",
+      "url": "https://www.weundo.co/last-mile-concepts/collective-fluency"
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": null
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-30",
+    "lastReviewed": "2026-12-30"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+    "source": "https://www.weundo.co/last-mile-concepts/collective-fluency",
+    "markdown": "collective-fluency.md",
+    "json": "collective-fluency.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.0",
+  "datasetVersion": "0.1.1",
   "publisher": "UN/DO",
   "licence": "CC BY-NC-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -20,8 +20,8 @@
     {
       "id": "constraint-migration",
       "name": "Constraint Migration",
-      "url": "https://www.weundo.co/last-mile-concepts/constraint-migration",
-      "status": "referenced resource"
+      "url": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
+      "status": "knowledge record"
     },
     {
       "id": "outcome-throughput",
@@ -59,11 +59,11 @@
       "type": "relatedTo",
       "targetId": "constraint-migration",
       "targetName": "Constraint Migration",
-      "targetUrl": "https://www.weundo.co/last-mile-concepts/constraint-migration",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
       "description": "The essay proposes that increasing individual capability can shift the constraint towards collective judgement and coordination.",
       "basis": "author essay",
       "status": "proposed encoding",
-      "targetAvailability": "referenced resource"
+      "targetAvailability": "knowledge record"
     },
     {
       "sourceId": "collective-fluency",
@@ -94,6 +94,50 @@
       "targetName": "The Last Mile of AI",
       "targetUrl": "https://www.weundo.co/what-is-the-last-mile-of-ai",
       "description": "The essay situates the concept within the challenge of turning intelligence into meaningful outcomes.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "referenced resource"
+    },
+    {
+      "sourceId": "constraint-migration",
+      "type": "relatedTo",
+      "targetId": "collective-fluency",
+      "targetName": "Collective Fluency",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+      "description": "The source essay identifies coordination and shared judgement as potential new constraints when individual AI capability increases; Collective Fluency addresses these conditions.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "constraint-migration",
+      "type": "relatedTo",
+      "targetId": "outcome-throughput",
+      "targetName": "Outcome Throughput",
+      "targetUrl": "https://www.weundo.co/last-mile-concepts/outcome-throughput",
+      "description": "Migration of the binding constraint can explain divergence between local task productivity and system-level outcomes.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "referenced resource"
+    },
+    {
+      "sourceId": "constraint-migration",
+      "type": "relatedTo",
+      "targetId": "intelonomics",
+      "targetName": "Intelonomics",
+      "targetUrl": "https://www.weundo.co/last-mile-concepts/intelonomics",
+      "description": "Lower production costs may shift the economic burden towards absorption, judgement and the consequences of action.",
+      "basis": "author essay",
+      "status": "proposed encoding",
+      "targetAvailability": "referenced resource"
+    },
+    {
+      "sourceId": "constraint-migration",
+      "type": "relatedTo",
+      "targetId": "last-mile-of-ai",
+      "targetName": "The Last Mile of AI",
+      "targetUrl": "https://www.weundo.co/what-is-the-last-mile-of-ai",
+      "description": "The concept explains why greater access to intelligence may expose organisational limits on turning it into meaningful outcomes.",
       "basis": "author essay",
       "status": "proposed encoding",
       "targetAvailability": "referenced resource"

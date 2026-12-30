@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.0",
+  "datasetVersion": "0.1.1",
   "publisher": "UN/DO",
   "title": "The Last Mile of AI Knowledge Base",
   "language": "en-GB",
@@ -19,6 +19,16 @@
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
       "markdown": "concepts/collective-fluency.md",
       "record": "concepts/collective-fluency.json"
+    },
+    {
+      "id": "constraint-migration",
+      "name": "Constraint Migration",
+      "type": "concept",
+      "definition": "Constraint Migration describes how improving a capability in a system can make another limiting condition more consequential. In AI-enabled organisations, the effective bottleneck may shift from production towards judgement, coordination, verification, authority, incentives or learning.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
+      "markdown": "concepts/constraint-migration.md",
+      "record": "concepts/constraint-migration.json"
     }
   ],
   "referencedResources": [
@@ -26,12 +36,6 @@
       "id": "cognitive-infrastructure",
       "name": "Cognitive Infrastructure",
       "url": "https://www.weundo.co/cognitive-infrastructure",
-      "status": "referenced resource; no local knowledge record yet"
-    },
-    {
-      "id": "constraint-migration",
-      "name": "Constraint Migration",
-      "url": "https://www.weundo.co/last-mile-concepts/constraint-migration",
       "status": "referenced resource; no local knowledge record yet"
     },
     {

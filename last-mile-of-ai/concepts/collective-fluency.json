@@ -29,11 +29,11 @@
       "type": "relatedTo",
       "targetId": "constraint-migration",
       "targetName": "Constraint Migration",
-      "targetUrl": "https://www.weundo.co/last-mile-concepts/constraint-migration",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
       "description": "The essay proposes that increasing individual capability can shift the constraint towards collective judgement and coordination.",
       "basis": "author essay",
       "status": "proposed encoding",
-      "targetAvailability": "referenced resource"
+      "targetAvailability": "knowledge record"
     },
     {
       "type": "relatedTo",

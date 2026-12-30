@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.0",
+  "datasetVersion": "0.1.1",
   "publisher": "UN/DO",
   "licence": "CC BY-NC-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -36,6 +36,16 @@
       "title": "Cognitive Infrastructure",
       "type": "framework",
       "url": "https://www.weundo.co/cognitive-infrastructure"
+    },
+    {
+      "id": "constraint-migration-essay",
+      "title": "What is Constraint Migration?",
+      "type": "essay",
+      "url": "https://www.weundo.co/last-mile-concepts/constraint-migration",
+      "authors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
     }
   ],
   "note": "This is a catalogue of referenced resources, not a grant of licensing rights to those resources or a claim of independent empirical support."

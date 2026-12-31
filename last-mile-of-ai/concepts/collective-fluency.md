@@ -1,22 +1,23 @@
 ---
-id: collective-fluency
-title: Collective Fluency
-type: concept
-authors:
-- Jordan Dalladay
-- Craig Wright
-publisher: UN/DO
-publication: The Last Mile of AI
-language: en-GB
-version: '1.0'
-published: '2026-12-30'
-last_reviewed: '2026-12-30'
-canonical_url: https://www.weundo.co/last-mile-knowledge/collective-fluency
-source_essay_url: https://www.weundo.co/last-mile-concepts/collective-fluency
-copyright: © 2026 UNDO Studio Ltd.
-license: CC BY-NC-SA 4.0
-license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+id: "collective-fluency"
+title: "Collective Fluency"
+short_description: "How individual AI proficiency becomes a collective capacity to think, judge and learn together."
+type: "concept"
+authors: ["UN/DO"]
+concept_creators: ["Jordan Dalladay", "Craig Wright"]
+publisher: "UN/DO"
+publication: "The Last Mile of AI Knowledge Base"
+language: "en-GB"
+version: "1.0"
+published: "2026-12-30"
+last_reviewed: "2026-12-31"
+canonical_url: "https://www.weundo.co/last-mile-knowledge/collective-fluency"
+source_essay_url: "https://www.weundo.co/last-mile-concepts/collective-fluency"
+copyright: "© 2026 UNDO Studio Ltd."
+license: "CC BY-NC-SA 4.0"
+license_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
 ---
+
 
 # Collective Fluency
 
@@ -60,9 +61,15 @@ In a new ventures team, weekly discussions surfaced useful approaches, unreliabl
 
 Organisations can develop Collective Fluency by making experimentation discussable, involving relevant expertise at consequential moments, clarifying cognitive roles and examining whether lessons change subsequent work. The goal is not uniform proficiency or consensus. Different disciplines require different practices, and constructive disagreement can improve judgement.
 
-Collective Fluency is a component of [Cognitive Infrastructure](https://www.weundo.co/cognitive-infrastructure). It helps explain why [Constraint Migration](https://www.weundo.co/last-mile-concepts/constraint-migration) may limit [Outcome Throughput](https://www.weundo.co/last-mile-concepts/outcome-throughput), even when individual productivity increases. From an [Intelonomics](https://www.weundo.co/last-mile-concepts/intelonomics) perspective, cheaper production may increase demands on attention, interpretation and shared judgement. Better collective reasoning can help manage those demands without requiring everyone to work in the same way.
+Collective Fluency is a component of [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure). It helps explain why [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration) may limit [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput), even when individual productivity increases. From an [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics) perspective, cheaper production may increase demands on attention, interpretation and shared judgement. Better collective reasoning can help manage those demands without requiring everyone to work in the same way.
 
-## Key questions
+## Concept diagram
+
+![Individual AI capability feeds shared inquiry, visible reasoning and collective learning, towards collective organisational capability.](https://cdn.prod.website-files.com/6aaa3bfbf73d6cb8dd5f3133/6b35822915b2505a8c71cf69_6b3579fb3cdf030fda012c59_From%2520Individual%2520Capability%2520to%2520Collective%2520Fluency.png)
+
+Individual AI capability becomes collective organisational capability through three mutually reinforcing practices: shared inquiry, visible reasoning and collective learning. The aim is shared understanding and judgement, not uniform AI proficiency.
+
+## Questions this concept explores
 
 - How does greater individual AI proficiency become collective organisational capability?
 - Can other people still participate meaningfully in the reasoning?
@@ -70,30 +77,32 @@ Collective Fluency is a component of [Cognitive Infrastructure](https://www.weun
 - Do people with different levels of experience remain able to challenge one another's conclusions?
 - When the team learns that an approach is unreliable, does future work actually change?
 
+## Related concepts
+
+- [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure)
+- [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration)
+- [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput)
+- [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics)
+- [The Last Mile of AI](https://www.weundo.co/last-mile-knowledge/last-mile-of-ai)
+- [Cognitive Role](https://www.weundo.co/last-mile-knowledge/cognitive-role)
+
 ## Evidence and references
 
 The essay draws on three anonymised practitioner observations: a new ventures team, an innovation sprint with a commercial strategy team, and a technology team. These illustrate the proposed concept and counter-patterns; the article does not present a controlled study or independent empirical references.
 
 [Original UN/DO essay](https://www.weundo.co/last-mile-concepts/collective-fluency)
 
-## Further reading
-
-- [Cognitive Infrastructure](https://www.weundo.co/cognitive-infrastructure)
-- [Constraint Migration](https://www.weundo.co/last-mile-concepts/constraint-migration)
-- [Outcome Throughput](https://www.weundo.co/last-mile-concepts/outcome-throughput)
-- [Intelonomics](https://www.weundo.co/last-mile-concepts/intelonomics)
-- [The Last Mile of AI](https://www.weundo.co/what-is-the-last-mile-of-ai)
-- [The Last Mile of AI — book and Companion](https://www.weundo.co/last-mile-of-ai)
-
 ## Book reference
 
-[The Last Mile of AI](https://www.weundo.co/last-mile-of-ai) — Jordan Dalladay and Craig Wright.
+[The Last Mile of AI](https://www.weundo.co/last-mile-of-ai) — UN/DO; edited by Jordan Dalladay, Craig Wright; Chapter 13: From Adoption to Collective Fluency
 
 ## Publication and licensing
 
-- Authors: Jordan Dalladay and Craig Wright
-- First published: 30 December 2026
-- Last reviewed: 30 December 2026
+- Author: UN/DO
+- Concept creators: Jordan Dalladay, Craig Wright
+- First published: 2026-12-30
+- Last reviewed: 2026-12-31
 - Version: 1.0
 - Canonical article: https://www.weundo.co/last-mile-knowledge/collective-fluency
 - © 2026 UNDO Studio Ltd. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- Suggested citation: UN/DO (2026). Collective Fluency. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/collective-fluency

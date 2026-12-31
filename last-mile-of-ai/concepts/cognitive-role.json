@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "1.0",
+  "id": "cognitive-role",
+  "type": "concept",
+  "name": "Cognitive Role",
+  "subtitle": "Why giving AI a task is not the same as designing its cognitive contribution.",
+  "short_description": "Designing the responsibilities AI assumes in thinking around a task, not just what it is expected to produce.",
+  "definition": "A Cognitive Role defines the responsibilities AI assumes in the thinking surrounding a task, including what it should notice, challenge, interpret, judge or escalate, and where its responsibility ends.",
+  "abstract": "Cognitive Role shifts design from the artefact an AI system should generate to the reasoning it should contribute towards an outcome. It helps clarify where human judgement is needed, where AI can proceed independently and where uncertainty must be made visible.",
+  "alternativeTerms": [],
+  "questions": [
+    "What decision or consequence is the task intended to support?",
+    "What should AI notice or challenge before producing the output?",
+    "Where is human expertise needed, and at what point?",
+    "Which decisions can the system make, and when must it escalate?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-infrastructure",
+      "targetName": "Cognitive Infrastructure",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
+      "description": "Cognitive roles shape the distribution of cognitive responsibility within the infrastructure.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "collective-fluency",
+      "targetName": "Collective Fluency",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+      "description": "Visible and situated cognitive contributions can support collective reasoning.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "accountability-and-authority",
+      "targetName": "Accountability & Authority",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority",
+      "description": "Judgement requires appropriate authority or escalation to influence action.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "practitionerObservation",
+      "label": "Customer-research guide example",
+      "sourceUrl": "https://medium.com/the-last-mile-of-ai/designing-the-cognitive-role-of-ai-e5e36d0db62d",
+      "limitations": "Anonymised practitioner account; illustrates a mechanism, not causal evidence."
+    },
+    {
+      "type": "conceptualLineage",
+      "label": "The Last Mile of AI, Chapter 7",
+      "sourceUrl": "https://www.weundo.co/last-mile-of-ai",
+      "limitations": "Book discussion distinguishes task production from situated judgement."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    },
+    {
+      "id": "cognitive-role-essay",
+      "title": "Designing the Cognitive Role of AI",
+      "url": "https://medium.com/the-last-mile-of-ai/designing-the-cognitive-role-of-ai-e5e36d0db62d"
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapter 7",
+      "chapterTitle": "Human in the Loop Is Not Judgement in the Loop"
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "UN/DO"
+    ],
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-31",
+    "lastReviewed": "2026-12-31"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/cognitive-role",
+    "source": "https://medium.com/the-last-mile-of-ai/designing-the-cognitive-role-of-ai-e5e36d0db62d",
+    "markdown": "cognitive-role.md",
+    "json": "cognitive-role.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Tasks are a practical way to introduce AI into work. They specify an expected output and allow a team to assess whether it was produced. Yet a task can be satisfied without the assumptions behind it being examined. A polished artefact can reinforce an unsuitable problem frame or conceal uncertainty.",
+        "People who lack domain expertise may also lack the knowledge required to ask the right questions of an AI system. Better prompting alone cannot always address that gap. The surrounding design should make important omissions and opportunities for challenge more visible."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Begin with the intended outcome and identify the thinking needed to reach it. Specify the contribution AI is expected to make before, during and after producing an artefact: what context it should seek; which assumptions it should scrutinise; when it should present alternatives, explain uncertainty or stop. Establish which decisions it may make and which require a person with relevant expertise and authority.",
+        "These responsibilities should be situated in the work, not assigned generically by model capability. Cognitive Choreography is the related question of distributing human and machine judgement across the wider sequence of activities."
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "bullets": [
+        "**Task versus cognitive role:** the task specifies an output; the role specifies a contribution to reasoning and judgement.",
+        "**Human presence versus meaningful oversight:** a person may review output without having the context or authority to evaluate its assumptions.",
+        "**Compliance versus usefulness:** appropriate challenge or escalation can be more valuable than unquestioning completion."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "In the publicly described customer-research example, a team used AI to develop interview guidance. The material was workable, but some questions critical to the later investment decision had not been addressed. A broader cognitive role would have required the system to establish the research objectives and uncertain assumptions before drafting. Where work is tightly bounded, reversible and easy to verify, a simple task-based role may be sufficient."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "Specify cognitive responsibilities and stopping conditions proportionate to risk. A role definition does not guarantee that AI can recognise every missing assumption or exercise reliable judgement: test capability and escalate consequential uncertainty to qualified people. Connect role design to [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure), [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) and [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority) so that appropriate judgement can actually affect what happens next."
+      ]
+    }
+  ],
+  "evidenceSummary": "Chapter 7 and the published essay present a practitioner example and conceptual distinctions. The book draws on research about appropriate reliance and the limitations of nominal review; it does not establish universal performance advantages for a particular role design.",
+  "furtherReading": [
+    {
+      "name": "The Last Mile of AI — book and Companion",
+      "url": "https://www.weundo.co/last-mile-of-ai"
+    },
+    {
+      "name": "Cognitive Infrastructure",
+      "url": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure"
+    },
+    {
+      "name": "Collective Fluency",
+      "url": "https://www.weundo.co/last-mile-knowledge/collective-fluency"
+    },
+    {
+      "name": "Accountability & Authority",
+      "url": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority"
+    }
+  ],
+  "diagram": {
+    "url": "assets/cognitive-role.png",
+    "alt": "A research-guide task sits inside a broader cognitive role: clarify the decision, challenge assumptions, generate the guide and escalate uncertainty.",
+    "description": "A task specifies the requested artefact. A cognitive role includes checking what the artefact is for, questioning assumptions and escalating uncertainty when needed. The research example illustrates how these responsibilities can sit around the same task."
+  },
+  "citation": "UN/DO (2026). Cognitive Role. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/cognitive-role"
+}

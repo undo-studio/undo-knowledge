@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.4",
+  "datasetVersion": "0.1.5",
   "publisher": "UN/DO",
   "title": "The Last Mile of AI Knowledge Base",
   "language": "en-GB",
@@ -15,6 +15,7 @@
       "name": "Collective Fluency",
       "type": "concept",
       "definition": "Collective Fluency is the organisational ability for people with different levels and styles of AI capability to think, judge and learn together while individual practice continues to evolve.",
+      "short_description": "How individual AI proficiency becomes a collective capacity to think, judge and learn together.",
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
       "markdown": "concepts/collective-fluency.md",
@@ -25,6 +26,7 @@
       "name": "Constraint Migration",
       "type": "concept",
       "definition": "Constraint Migration describes how improving a capability in a system can make another limiting condition more consequential. In AI-enabled organisations, the effective bottleneck may shift from production towards judgement, coordination, verification, authority, incentives or learning.",
+      "short_description": "Why solving one organisational bottleneck can shift the constraint on progress elsewhere.",
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
       "markdown": "concepts/constraint-migration.md",
@@ -35,6 +37,7 @@
       "name": "Outcome Throughput",
       "type": "concept",
       "definition": "Outcome Throughput is the rate at which an organisation turns interdependent activities into results that matter. It considers the wider system of work, judgement, decisions, coordination and action rather than the efficiency of an individual task alone.",
+      "short_description": "Why faster individual tasks don't necessarily translate into better or faster organisational outcomes.",
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
       "markdown": "concepts/outcome-throughput.md",
@@ -45,6 +48,7 @@
       "name": "Intelonomics",
       "type": "concept",
       "definition": "Intelonomics is a framework for understanding how organisational economics change as useful intelligence becomes cheaper to generate. It examines the costs of producing and absorbing intelligence, together with the costs, opportunity costs and value arising from its consequences.",
+      "short_description": "Understanding the economics of intelligence through its production, absorption and consequences.",
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/intelonomics",
       "markdown": "concepts/intelonomics.md",
@@ -55,20 +59,69 @@
       "name": "The Last Mile of AI",
       "type": "concept",
       "definition": "The Last Mile of AI describes the organisational challenge of converting available intelligence into meaningful outcomes. It encompasses problem framing, interpretation, judgement, decision-making, coordination, action and learning through which AI capability becomes consequential.",
+      "short_description": "Understanding the distance between technological capability and meaningful organisational consequence.",
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-of-ai",
       "markdown": "concepts/last-mile-of-ai.md",
       "record": "concepts/last-mile-of-ai.json"
-    }
-  ],
-  "referencedResources": [
+    },
+    {
+      "id": "abundant-intelligence",
+      "name": "Abundant Intelligence",
+      "type": "concept",
+      "definition": "Abundant Intelligence describes a condition in which useful cognitive output becomes substantially easier and cheaper to produce, exposing other constraints on organisational progress.",
+      "short_description": "What changes when useful intelligence becomes easier to produce than the organisational capacity to act on it.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/abundant-intelligence",
+      "markdown": "concepts/abundant-intelligence.md",
+      "record": "concepts/abundant-intelligence.json"
+    },
     {
       "id": "cognitive-infrastructure",
       "name": "Cognitive Infrastructure",
-      "url": "https://www.weundo.co/cognitive-infrastructure",
-      "status": "referenced resource; no local knowledge record yet"
+      "type": "framework",
+      "definition": "The organisational conditions through which people and machines perceive, frame, understand, challenge, judge, decide, coordinate, act, correct and learn.",
+      "short_description": "The organisational conditions through which people and machines turn intelligence into judgement, coordinated action and learning.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
+      "markdown": "concepts/cognitive-infrastructure.md",
+      "record": "concepts/cognitive-infrastructure.json"
+    },
+    {
+      "id": "cognitive-role",
+      "name": "Cognitive Role",
+      "type": "concept",
+      "definition": "A Cognitive Role defines the responsibilities AI assumes in the thinking surrounding a task, including what it should notice, challenge, interpret, judge or escalate, and where its responsibility ends.",
+      "short_description": "Designing the responsibilities AI assumes in thinking around a task, not just what it is expected to produce.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-role",
+      "markdown": "concepts/cognitive-role.md",
+      "record": "concepts/cognitive-role.json"
+    },
+    {
+      "id": "accountability-and-authority",
+      "name": "Accountability & Authority",
+      "type": "principle",
+      "definition": "Accountability is being answerable for an outcome; authority is having sufficient power to change the conditions that produce it. Misalignment between the two can constrain the value of AI-enabled judgement.",
+      "short_description": "Why responsibility for an outcome must be accompanied by sufficient authority to change the conditions that produce it.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority",
+      "markdown": "concepts/accountability-and-authority.md",
+      "record": "concepts/accountability-and-authority.json"
+    },
+    {
+      "id": "proof-of-learning",
+      "name": "Proof of Learning",
+      "type": "method",
+      "definition": "A Proof of Learning is an experiment designed around the consequential uncertainty an organisation needs to resolve before deciding what intervention deserves to happen next.",
+      "short_description": "Designing experiments that resolve consequential uncertainty before deciding whether an AI intervention deserves to scale.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/proof-of-learning",
+      "markdown": "concepts/proof-of-learning.md",
+      "record": "concepts/proof-of-learning.json"
     }
   ],
+  "referencedResources": [],
   "relationships": "relationships.json",
   "publications": "publications.json",
   "pathResolution": "Relative file paths resolve against this dataset URL."

@@ -1,0 +1,239 @@
+{
+  "schemaVersion": "1.0",
+  "id": "cognitive-infrastructure",
+  "type": "framework",
+  "name": "Cognitive Infrastructure",
+  "subtitle": "Designing the conditions through which intelligence becomes consequential.",
+  "short_description": "The organisational conditions through which people and machines turn intelligence into judgement, coordinated action and learning.",
+  "definition": "The organisational conditions through which people and machines perceive, frame, understand, challenge, judge, decide, coordinate, act, correct and learn.",
+  "abstract": "Cognitive Infrastructure is the organisational environment that makes intelligence usable, not another technology layer. It provides a lens for designing the interacting social, technical, cultural and operational conditions that shape what an organisation can notice, decide and change.",
+  "alternativeTerms": [],
+  "questions": [
+    "Which existing conditions shape what can be noticed and acted on?",
+    "Where does useful intelligence lose context or consequence?",
+    "What shared scaffolding and decision guardrails are needed?",
+    "How does learning change the conditions of future work?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "abundant-intelligence",
+      "targetName": "Abundant Intelligence",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/abundant-intelligence",
+      "description": "Inherited organisational conditions may need redesign when cognitive production becomes less scarce.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "last-mile-of-ai",
+      "targetName": "The Last Mile of AI",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-of-ai",
+      "description": "Cognitive Infrastructure describes the conditions through which the Last Mile is navigated.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "collective-fluency",
+      "targetName": "Collective Fluency",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+      "description": "Collective Fluency contributes to shared judgement and learning within Cognitive Infrastructure.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-role",
+      "targetName": "Cognitive Role",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-role",
+      "description": "Cognitive roles shape the distribution of cognitive responsibility within the infrastructure.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "accountability-and-authority",
+      "targetName": "Accountability & Authority",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority",
+      "description": "Decision rights and authority are conditions affecting how judgement becomes action.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "proof-of-learning",
+      "targetName": "Proof of Learning",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/proof-of-learning",
+      "description": "Proof of Learning can be used to test changes to the organisational conditions.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "conceptualFramework",
+      "label": "UN/DO Cognitive Infrastructure framework",
+      "sourceUrl": "https://www.weundo.co/cognitive-infrastructure",
+      "limitations": "Framework formulation and dimensions; not proof of universal outcomes."
+    },
+    {
+      "type": "research",
+      "label": "Cohen and Levinthal (1990), Absorptive Capacity",
+      "sourceUrl": "https://doi.org/10.2307/2393553",
+      "limitations": "Intellectual lineage for organisational learning and use of knowledge; not validation of this framework."
+    },
+    {
+      "type": "research",
+      "label": "Brynjolfsson, Hitt and Yang (2002), Intangible Assets: Computers and Organizational Capital",
+      "sourceUrl": "https://doi.org/10.1353/eca.2002.0003",
+      "limitations": "Research on technological and organisational complements; not specific to generative AI."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    },
+    {
+      "id": "cognitive-infrastructure",
+      "title": "Cognitive Infrastructure",
+      "url": "https://www.weundo.co/cognitive-infrastructure"
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapter 16",
+      "chapterTitle": "Cognitive Infrastructure"
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "UN/DO"
+    ],
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-31",
+    "lastReviewed": "2026-12-31"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
+    "source": "https://www.weundo.co/cognitive-infrastructure",
+    "markdown": "cognitive-infrastructure.md",
+    "json": "cognitive-infrastructure.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "A capable model does not determine the quality of the system it enters. Work is shaped by what information travels, which expertise is available, how decisions are authorised, how teams share meaning and whether lessons change subsequent practice. These conditions already exist in every organisation, whether designed deliberately or inherited.",
+        "AI can alter what people and machines are capable of producing faster than these surrounding conditions evolve. The infrastructure that was appropriate when analysis was costly may become a limitation when production becomes easier."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "The UN/DO framework describes four interacting dimensions. They provide perspectives for diagnosis and design, rather than a compulsory sequence or maturity score."
+      ],
+      "bullets": [
+        "**Cognitive Ambiance:** establish expectations and cultural conditions that make better thinking, questioning and experimentation possible.",
+        "**Cognitive Scaffolding:** place relevant context, shared language, purpose and guardrails around thinking.",
+        "**Cognitive Amplification:** develop the capability of people and machines to extend reasoning and judgement, both individually and collectively.",
+        "**Cognitive Abundance:** connect intelligence, action and learning so useful insights compound beyond the capabilities of individuals."
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "paragraphs": [
+        "The existing conditions through which thinking happens are the infrastructure; the framework is a lens for understanding and intentionally evolving those conditions. A new AI platform may be one component of that infrastructure, but cannot substitute for authority, shared understanding, attention or feedback."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "Imagine a team introducing an analysis assistant that produces useful recommendations more quickly. Without shared definitions, clear decision rights and a means to record the outcome of decisions, the recommendations may travel poorly through the organisation. Changing the surrounding arrangements can be more important than obtaining a stronger model. Conversely, when those arrangements work well, improved technology may be exactly the change required."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "Begin with a consequence that matters, diagnose the condition that limits it and change only what evidence suggests is necessary. The goal is not to maximise all four dimensions independently. They interact, and constraints can migrate. [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency), [Cognitive Role](https://www.weundo.co/last-mile-knowledge/cognitive-role) and [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority) offer complementary lenses for examining the infrastructure. Use [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning) to test uncertain changes. The [dedicated Cognitive Infrastructure framework](https://www.weundo.co/cognitive-infrastructure) preserves the detailed methodology and its own publication identity."
+      ]
+    }
+  ],
+  "evidenceSummary": "The framework is UN/DO’s conceptual and practitioner synthesis, defined in Chapter 16 and elaborated on its independent framework page. Organisational-complements and absorptive-capacity research provide intellectual lineage; they do not constitute a controlled validation of the four dimensions.",
+  "furtherReading": [
+    {
+      "name": "The Last Mile of AI — book and Companion",
+      "url": "https://www.weundo.co/last-mile-of-ai"
+    },
+    {
+      "name": "Abundant Intelligence",
+      "url": "https://www.weundo.co/last-mile-knowledge/abundant-intelligence"
+    },
+    {
+      "name": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-knowledge/last-mile-of-ai"
+    },
+    {
+      "name": "Collective Fluency",
+      "url": "https://www.weundo.co/last-mile-knowledge/collective-fluency"
+    },
+    {
+      "name": "Cognitive Role",
+      "url": "https://www.weundo.co/last-mile-knowledge/cognitive-role"
+    },
+    {
+      "name": "Accountability & Authority",
+      "url": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority"
+    },
+    {
+      "name": "Proof of Learning",
+      "url": "https://www.weundo.co/last-mile-knowledge/proof-of-learning"
+    }
+  ],
+  "diagram": {
+    "url": "assets/cognitive-infrastructure.png",
+    "alt": "An interdependent network of Cognitive Ambiance, Cognitive Scaffolding, Cognitive Amplification and Cognitive Abundance around organisational intelligence.",
+    "description": "Four interacting design dimensions of the UN/DO Cognitive Infrastructure framework. The dimensions influence each other and are not a linear maturity ladder."
+  },
+  "sourceLabel": "Original UN/DO framework",
+  "citation": "UN/DO (2026). Cognitive Infrastructure. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure"
+}

@@ -59,11 +59,21 @@
       "type": "relatedTo",
       "targetId": "cognitive-infrastructure",
       "targetName": "Cognitive Infrastructure",
-      "targetUrl": "https://www.weundo.co/cognitive-infrastructure",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
       "description": "Cognitive Infrastructure describes the arrangements and capabilities through which organisations can repeatedly interpret, judge, apply and learn from intelligence.",
       "basis": "author essay",
       "status": "proposed encoding",
-      "targetAvailability": "referenced resource"
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "abundant-intelligence",
+      "targetName": "Abundant Intelligence",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/abundant-intelligence",
+      "description": "A changing supply of useful intelligence motivates the Last Mile challenge of converting capability into consequence.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [
@@ -84,7 +94,14 @@
     {
       "id": "last-mile-book",
       "title": "The Last Mile of AI",
-      "url": "https://www.weundo.co/last-mile-of-ai"
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
     },
     {
       "id": "last-mile-thesis",
@@ -96,28 +113,34 @@
     {
       "title": "The Last Mile of AI",
       "authors": [
-        "Jordan Dalladay",
-        "Craig Wright"
+        "UN/DO"
       ],
       "url": "https://www.weundo.co/last-mile-of-ai",
-      "chapter": null
+      "chapter": "Introduction",
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
     }
   ],
   "attribution": {
     "publisher": "UN/DO",
     "authors": [
-      "Jordan Dalladay",
-      "Craig Wright"
+      "UN/DO"
     ],
     "copyright": "© 2026 UNDO Studio Ltd.",
     "licence": "CC BY-NC-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ]
   },
   "version": "1.0",
   "language": "en-GB",
   "dates": {
     "published": "2026-12-30",
-    "lastReviewed": "2026-12-30"
+    "lastReviewed": "2026-12-31"
   },
   "urls": {
     "canonical": "https://www.weundo.co/last-mile-knowledge/last-mile-of-ai",
@@ -167,7 +190,7 @@
       "heading": "Implications and boundary conditions",
       "paragraphs": [
         "Start with a meaningful outcome, follow the work across its dependencies, identify the limiting condition, intervene and learn from the result. Reassess as constraints change. Agentic AI may remove hand-offs while increasing the importance of objectives, authority, accountability and correction.",
-        "Four complementary lenses support this approach: [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) examines shared judgement and learning; [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration) explains shifting limitations; [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput) examines system-level progress; and [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics) widens the economic frame. [Cognitive Infrastructure](https://www.weundo.co/cognitive-infrastructure) describes the organisational conditions that help sustain these capabilities."
+        "Four complementary lenses support this approach: [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) examines shared judgement and learning; [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration) explains shifting limitations; [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput) examines system-level progress; and [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics) widens the economic frame. [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure) describes the organisational conditions that help sustain these capabilities."
       ]
     }
   ],
@@ -191,7 +214,7 @@
     },
     {
       "name": "Cognitive Infrastructure",
-      "url": "https://www.weundo.co/cognitive-infrastructure"
+      "url": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure"
     },
     {
       "name": "The Last Mile of AI — book and Companion",
@@ -202,5 +225,7 @@
     "url": "assets/last-mile-of-ai.png",
     "description": "The three interconnected territories of AI transformation: the First Mile makes AI possible through capability; the Middle Mile makes it usable through deployment; the Last Mile makes it matter through organisational consequence. The feedback loop emphasises beginning with outcomes and learning and adapting over time, rather than treating the Last Mile as a final linear stage.",
     "alt": "First Mile capability, Middle Mile deployment and Last Mile consequence are linked, with a feedback loop from outcomes to learning and adaptation."
-  }
+  },
+  "short_description": "Understanding the distance between technological capability and meaningful organisational consequence.",
+  "citation": "UN/DO (2026). The Last Mile of AI. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/last-mile-of-ai"
 }

@@ -1,14 +1,16 @@
 ---
 id: "intelonomics"
 title: "Intelonomics"
+short_description: "Understanding the economics of intelligence through its production, absorption and consequences."
 type: "concept"
-authors: ["Jordan Dalladay", "Craig Wright"]
+authors: ["UN/DO"]
+concept_creators: ["Jordan Dalladay", "Craig Wright"]
 publisher: "UN/DO"
-publication: "The Last Mile of AI"
+publication: "The Last Mile of AI Knowledge Base"
 language: "en-GB"
 version: "1.0"
 published: "2026-12-30"
-last_reviewed: "2026-12-30"
+last_reviewed: "2026-12-31"
 canonical_url: "https://www.weundo.co/last-mile-knowledge/intelonomics"
 source_essay_url: "https://www.weundo.co/last-mile-concepts/intelonomics"
 copyright: "© 2026 UNDO Studio Ltd."
@@ -65,7 +67,9 @@ Start with the outcome, identify costs and potential benefits across the three l
 
 ![Three connected economic layers labelled production cost, absorption cost and consequence cost, showing how intelligence is generated, made usable and acted upon.](assets/intelonomics.png)
 
-## Key questions
+The three interconnected economic layers of intelligence: production cost is the effort of generating intelligence; absorption cost is the effort of making it usable; consequence cost encompasses the costs, opportunities and value arising from action. The layers describe the full economic transaction, not a quantitative accounting formula.
+
+## Questions this concept explores
 
 - What does it cost to produce useful intelligence, including human effort?
 - What attention, expertise and effort are required to absorb and evaluate it?
@@ -73,30 +77,31 @@ Start with the outcome, identify costs and potential benefits across the three l
 - Are local savings removing work or transferring demands elsewhere?
 - Which intervention would improve the full economic transaction rather than simply reduce generation costs?
 
+## Related concepts
+
+- [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration)
+- [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput)
+- [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency)
+- [The Last Mile of AI](https://www.weundo.co/last-mile-knowledge/last-mile-of-ai)
+- [Abundant Intelligence](https://www.weundo.co/last-mile-knowledge/abundant-intelligence)
+
 ## Evidence and references
 
 The original essay proposes an economic framework and explains it through hypothetical strategic proposal and AI-system comparison examples. These illustrate possible organisational mechanisms; the essay does not present a formal accounting model, controlled empirical study, independently verified data or quantified general effects.
 
 [Original UN/DO essay](https://www.weundo.co/last-mile-concepts/intelonomics)
 
-## Further reading
-
-- [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration)
-- [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput)
-- [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency)
-- [The Last Mile of AI](https://www.weundo.co/what-is-the-last-mile-of-ai)
-- [The Last Mile of AI — book and Companion](https://www.weundo.co/last-mile-of-ai)
-
 ## Book reference
 
-[The Last Mile of AI](https://www.weundo.co/last-mile-of-ai) — Jordan Dalladay, Craig Wright
+[The Last Mile of AI](https://www.weundo.co/last-mile-of-ai) — UN/DO; edited by Jordan Dalladay, Craig Wright; Chapter 3: The Economics of Abundant Intelligence
 
 ## Publication and licensing
 
-- Authors: Jordan Dalladay, Craig Wright
+- Author: UN/DO
+- Concept creators: Jordan Dalladay, Craig Wright
 - First published: 2026-12-30
-- Last reviewed: 2026-12-30
+- Last reviewed: 2026-12-31
 - Version: 1.0
 - Canonical article: https://www.weundo.co/last-mile-knowledge/intelonomics
 - © 2026 UNDO Studio Ltd. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
-- Suggested citation: Jordan Dalladay, Craig Wright (2026). Intelonomics. UN/DO. Version 1.0. https://www.weundo.co/last-mile-knowledge/intelonomics
+- Suggested citation: UN/DO (2026). Intelonomics. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/intelonomics

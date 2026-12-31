@@ -54,6 +54,26 @@
       "basis": "author essay",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "accountability-and-authority",
+      "targetName": "Accountability & Authority",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority",
+      "description": "Misaligned authority may prevent improvements in the system-level outcome.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "proof-of-learning",
+      "targetName": "Proof of Learning",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/proof-of-learning",
+      "description": "Outcome Throughput offers a lens for selecting relevant system-level measures.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [
@@ -80,7 +100,14 @@
     {
       "id": "last-mile-book",
       "title": "The Last Mile of AI",
-      "url": "https://www.weundo.co/last-mile-of-ai"
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
     },
     {
       "id": "outcome-throughput-essay",
@@ -92,28 +119,35 @@
     {
       "title": "The Last Mile of AI",
       "authors": [
+        "UN/DO"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapter 2",
+      "editors": [
         "Jordan Dalladay",
         "Craig Wright"
       ],
-      "url": "https://www.weundo.co/last-mile-of-ai",
-      "chapter": null
+      "chapterTitle": "More Output Is Not More Progress"
     }
   ],
   "attribution": {
     "publisher": "UN/DO",
     "authors": [
-      "Jordan Dalladay",
-      "Craig Wright"
+      "UN/DO"
     ],
     "copyright": "© 2026 UNDO Studio Ltd.",
     "licence": "CC BY-NC-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ]
   },
   "version": "1.0",
   "language": "en-GB",
   "dates": {
     "published": "2026-12-30",
-    "lastReviewed": "2026-12-30"
+    "lastReviewed": "2026-12-31"
   },
   "urls": {
     "canonical": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
@@ -167,7 +201,7 @@
       "heading": "Implications and boundary conditions",
       "paragraphs": [
         "Begin with the result that matters, then trace the dependencies and choose suitable measures. For software, compare coding efficiency with release throughput, quality and rework; for strategy, track options produced alongside worthwhile opportunities validated and acted upon. There is no universal outcome-throughput measure.",
-        "[Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration) helps explain where the next bottleneck may emerge; [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) concerns shared interpretation and judgement; [Intelonomics](https://www.weundo.co/last-mile-concepts/intelonomics) connects the cost of producing intelligence with absorption and consequence. Reassess after each intervention rather than equating maximum speed with progress."
+        "[Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration) helps explain where the next bottleneck may emerge; [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) concerns shared interpretation and judgement; [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics) connects the cost of producing intelligence with absorption and consequence. Reassess after each intervention rather than equating maximum speed with progress."
       ]
     }
   ],
@@ -183,11 +217,11 @@
     },
     {
       "name": "Intelonomics",
-      "url": "https://www.weundo.co/last-mile-concepts/intelonomics"
+      "url": "https://www.weundo.co/last-mile-knowledge/intelonomics"
     },
     {
       "name": "The Last Mile of AI",
-      "url": "https://www.weundo.co/what-is-the-last-mile-of-ai"
+      "url": "https://www.weundo.co/last-mile-knowledge/last-mile-of-ai"
     },
     {
       "name": "The Last Mile of AI — book and Companion",
@@ -198,5 +232,7 @@
     "url": "assets/outcome-throughput.png",
     "description": "A practitioner example compares the time required for research and analysis before and after AI adoption (around eight days versus under two) with the associated decision elapsed time (roughly four weeks in both cases). The timing comparison illustrates why faster tasks need not accelerate wider outcomes; it is not a controlled study or a direct measure of outcome throughput.",
     "alt": "Two comparisons show research and analysis falling from around eight days to under two with AI, while decision elapsed time remains around four weeks."
-  }
+  },
+  "short_description": "Why faster individual tasks don't necessarily translate into better or faster organisational outcomes.",
+  "citation": "UN/DO (2026). Outcome Throughput. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/outcome-throughput"
 }

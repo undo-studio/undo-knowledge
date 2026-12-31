@@ -19,11 +19,11 @@
       "type": "partOf",
       "targetId": "cognitive-infrastructure",
       "targetName": "Cognitive Infrastructure",
-      "targetUrl": "https://www.weundo.co/cognitive-infrastructure",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
       "description": "The essay describes Collective Fluency as one of the organisational conditions for intelligence.",
       "basis": "author essay",
       "status": "proposed encoding",
-      "targetAvailability": "referenced resource"
+      "targetAvailability": "knowledge record"
     },
     {
       "type": "relatedTo",
@@ -64,6 +64,16 @@
       "basis": "author essay",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-role",
+      "targetName": "Cognitive Role",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-role",
+      "description": "Visible and situated cognitive contributions can support collective reasoning.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [
@@ -90,7 +100,14 @@
     {
       "id": "last-mile-book",
       "title": "The Last Mile of AI",
-      "url": "https://www.weundo.co/last-mile-of-ai"
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
     },
     {
       "id": "collective-fluency-essay",
@@ -102,28 +119,35 @@
     {
       "title": "The Last Mile of AI",
       "authors": [
+        "UN/DO"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapter 13",
+      "editors": [
         "Jordan Dalladay",
         "Craig Wright"
       ],
-      "url": "https://www.weundo.co/last-mile-of-ai",
-      "chapter": null
+      "chapterTitle": "From Adoption to Collective Fluency"
     }
   ],
   "attribution": {
     "publisher": "UN/DO",
     "authors": [
-      "Jordan Dalladay",
-      "Craig Wright"
+      "UN/DO"
     ],
     "copyright": "© 2026 UNDO Studio Ltd.",
     "licence": "CC BY-NC-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ]
   },
   "version": "1.0",
   "language": "en-GB",
   "dates": {
     "published": "2026-12-30",
-    "lastReviewed": "2026-12-30"
+    "lastReviewed": "2026-12-31"
   },
   "urls": {
     "canonical": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
@@ -134,5 +158,81 @@
   "urlResolution": {
     "markdown": "Relative to this JSON file",
     "json": "Relative to this JSON file"
-  }
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "AI enables individuals to explore, analyse and produce work more independently. But organisational intelligence depends on people developing shared understanding, challenging assumptions, exercising judgement and coordinating action. Greater individual proficiency does not automatically strengthen these collective processes.",
+        "If people work increasingly in isolation, colleagues may encounter polished recommendations without understanding the reasoning that produced them. The constraint on progress can move from producing intelligence to interpreting, evaluating and integrating it."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Collective Fluency develops when individual AI-assisted reasoning remains intelligible to others and useful learning becomes part of shared practice. Three conditions matter:"
+      ],
+      "bullets": [
+        "**Shared inquiry:** people can contribute domain knowledge, challenge assumptions and interpret outputs, even when they have different levels of AI proficiency.",
+        "**Visible reasoning:** colleagues can understand the role AI played, the evidence used, uncertainties that remain and where human judgement is needed.",
+        "**Collective learning:** experimentation, successes and failures are discussed in ways that inform future work, rather than remaining private techniques or isolated experiences."
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "bullets": [
+        "**Individual proficiency versus collective capability:** being skilled at operating AI is not the same as being able to think and act effectively with others.",
+        "**Artefact quality versus conceptual cohesion:** a convincing document does not necessarily indicate that the people responsible for acting on it share an understanding of the problem.",
+        "**Shared intelligibility versus identical technique:** different ways of working can coexist, provided colleagues can understand, challenge and coordinate the resulting reasoning."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "In an innovation sprint described by UN/DO, teams with uneven AI experience shared a single AI instance. One participant operated the technology while others contributed commercial context, challenged responses and helped decide what deserved further investigation. Technical capability was distributed, but the reasoning remained collective.",
+        "In a new ventures team, weekly discussions surfaced useful approaches, unreliable outputs and lessons from experiments. Conversely, in a technology team, increased independence sometimes meant assumptions were examined later and learning became fragmented. These practitioner observations illustrate how AI can strengthen or weaken collective reasoning, depending on the surrounding conditions."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "Organisations can develop Collective Fluency by making experimentation discussable, involving relevant expertise at consequential moments, clarifying cognitive roles and examining whether lessons change subsequent work. The goal is not uniform proficiency or consensus. Different disciplines require different practices, and constructive disagreement can improve judgement.",
+        "Collective Fluency is a component of [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure). It helps explain why [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration) may limit [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput), even when individual productivity increases. From an [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics) perspective, cheaper production may increase demands on attention, interpretation and shared judgement. Better collective reasoning can help manage those demands without requiring everyone to work in the same way."
+      ]
+    }
+  ],
+  "evidenceSummary": "The essay draws on three anonymised practitioner observations: a new ventures team, an innovation sprint with a commercial strategy team, and a technology team. These illustrate the proposed concept and counter-patterns; the article does not present a controlled study or independent empirical references.",
+  "furtherReading": [
+    {
+      "name": "Cognitive Infrastructure",
+      "url": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure"
+    },
+    {
+      "name": "Constraint Migration",
+      "url": "https://www.weundo.co/last-mile-knowledge/constraint-migration"
+    },
+    {
+      "name": "Outcome Throughput",
+      "url": "https://www.weundo.co/last-mile-knowledge/outcome-throughput"
+    },
+    {
+      "name": "Intelonomics",
+      "url": "https://www.weundo.co/last-mile-knowledge/intelonomics"
+    },
+    {
+      "name": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-knowledge/last-mile-of-ai"
+    },
+    {
+      "name": "The Last Mile of AI — book and Companion",
+      "url": "https://www.weundo.co/last-mile-of-ai"
+    }
+  ],
+  "diagram": {
+    "url": "https://cdn.prod.website-files.com/6aaa3bfbf73d6cb8dd5f3133/6b35822915b2505a8c71cf69_6b3579fb3cdf030fda012c59_From%2520Individual%2520Capability%2520to%2520Collective%2520Fluency.png",
+    "description": "Individual AI capability becomes collective organisational capability through three mutually reinforcing practices: shared inquiry, visible reasoning and collective learning. The aim is shared understanding and judgement, not uniform AI proficiency.",
+    "alt": "Individual AI capability feeds shared inquiry, visible reasoning and collective learning, towards collective organisational capability."
+  },
+  "short_description": "How individual AI proficiency becomes a collective capacity to think, judge and learn together.",
+  "citation": "UN/DO (2026). Collective Fluency. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/collective-fluency"
 }

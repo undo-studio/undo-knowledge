@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "1.0",
+  "id": "accountability-and-authority",
+  "type": "principle",
+  "name": "Accountability & Authority",
+  "subtitle": "Why accountability without authority can trap improvement downstream.",
+  "short_description": "Why responsibility for an outcome must be accompanied by sufficient authority to change the conditions that produce it.",
+  "definition": "Accountability is being answerable for an outcome; authority is having sufficient power to change the conditions that produce it. Misalignment between the two can constrain the value of AI-enabled judgement.",
+  "abstract": "Organisations often ask teams to improve outcomes whose causes are controlled elsewhere. This principle helps distinguish responsibility for results from the decision rights, resources and permissions required to change the underlying conditions.",
+  "alternativeTerms": [
+    "Accountability vs authority"
+  ],
+  "questions": [
+    "Who is accountable for the outcome, and who controls its underlying causes?",
+    "Where does relevant knowledge sit relative to consequential decision rights?",
+    "What changes are permitted, and what requires another owner’s involvement?",
+    "Can a bounded test be authorised without weakening necessary safeguards?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-infrastructure",
+      "targetName": "Cognitive Infrastructure",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
+      "description": "Decision rights and authority are conditions affecting how judgement becomes action.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-role",
+      "targetName": "Cognitive Role",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-role",
+      "description": "Judgement requires appropriate authority or escalation to influence action.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "constraint-migration",
+      "targetName": "Constraint Migration",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
+      "description": "Authority may become the limiting condition when other capabilities improve.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "outcome-throughput",
+      "targetName": "Outcome Throughput",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
+      "description": "Misaligned authority may prevent improvements in the system-level outcome.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "proof-of-learning",
+      "targetName": "Proof of Learning",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/proof-of-learning",
+      "description": "A learning experiment may require permission to test a change to organisational conditions.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "practitionerObservation",
+      "label": "Revenue operations example",
+      "sourceUrl": "https://medium.com/the-last-mile-of-ai/who-owns-the-last-mile-0958ac622fea",
+      "limitations": "Practitioner account, not independent causal evaluation."
+    },
+    {
+      "type": "research",
+      "label": "Alonso, Dessein and Matouschek (2008), When Does Coordination Require Centralization?",
+      "sourceUrl": "https://doi.org/10.1257/aer.98.1.145",
+      "limitations": "Organisational economics of local adaptation and coordination; does not prescribe universal decentralisation."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    },
+    {
+      "id": "accountability-and-authority-essay",
+      "title": "Who Owns the Last Mile?",
+      "url": "https://medium.com/the-last-mile-of-ai/who-owns-the-last-mile-0958ac622fea"
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapter 8",
+      "chapterTitle": "Accountability Is Not Authority"
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "UN/DO"
+    ],
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-31",
+    "lastReviewed": "2026-12-31"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority",
+    "source": "https://medium.com/the-last-mile-of-ai/who-owns-the-last-mile-0958ac622fea",
+    "markdown": "accountability-and-authority.md",
+    "json": "accountability-and-authority.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "AI can make patterns, exceptions and opportunities visible earlier in the work. However, understanding a cause does not automatically give the person or team that understands it permission to intervene. An operational team may own service levels or cost while upstream contractual, product or policy choices determine demand.",
+        "When accountability and authority are misaligned, the team may have to optimise the consequence rather than address its source. More automation or analytical insight can improve local performance while leaving the causal condition intact."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Trace an outcome back through the activities, decisions and organisational boundaries that shape it. Identify who is held answerable, who has the relevant knowledge and who can authorise a change to each consequential condition. The three may be different.",
+        "Where a team can investigate but not intervene, create a legitimate path from evidence to decision: involve the appropriate owner, establish a bounded mandate for experimentation or agree an escalation and review mechanism. The objective is not unrestricted authority; it is sufficient authority, at the appropriate level, for the change under consideration."
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "bullets": [
+        "**Accountability versus authority:** responsibility for results and control over their causes need not coincide.",
+        "**Permission to use AI versus permission to redesign work:** a team may be authorised to change its tools but not the rules that generate demand.",
+        "**Local autonomy versus system coordination:** moving rights closer to relevant knowledge may help, but some decisions require wider alignment and safeguards."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "The public essay describes work in which operational complexity was generated by decisions outside the function expected to manage its consequences. Improving downstream execution was easier to authorise than changing the upstream commercial conditions. A team with a genuinely bounded remit and adequate resources may already have the authority it needs; additional delegation could introduce unnecessary risk."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "When diagnosing [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration) or weak [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput), examine authority alongside technology, attention and coordination. Define decisions, limits, owners, oversight and mechanisms for correction before delegating consequential work. [Cognitive Role](https://www.weundo.co/last-mile-knowledge/cognitive-role) determines how AI contributes to judgement; [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure) describes the conditions through which that judgement can become action. Use a [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning) where the proposed intervention is uncertain."
+      ]
+    }
+  ],
+  "evidenceSummary": "The book and public essay use anonymised practitioner experience to illustrate the misalignment between knowledge, responsibility and authority. The organisational-economics literature on coordination and decentralisation provides lineage, not evidence that decentralisation is always preferable.",
+  "furtherReading": [
+    {
+      "name": "The Last Mile of AI — book and Companion",
+      "url": "https://www.weundo.co/last-mile-of-ai"
+    },
+    {
+      "name": "Cognitive Infrastructure",
+      "url": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure"
+    },
+    {
+      "name": "Cognitive Role",
+      "url": "https://www.weundo.co/last-mile-knowledge/cognitive-role"
+    },
+    {
+      "name": "Constraint Migration",
+      "url": "https://www.weundo.co/last-mile-knowledge/constraint-migration"
+    },
+    {
+      "name": "Outcome Throughput",
+      "url": "https://www.weundo.co/last-mile-knowledge/outcome-throughput"
+    },
+    {
+      "name": "Proof of Learning",
+      "url": "https://www.weundo.co/last-mile-knowledge/proof-of-learning"
+    }
+  ],
+  "diagram": {
+    "url": "assets/accountability-and-authority.png",
+    "alt": "A causal diagram showing an upstream cause and downstream outcome, contrasting authority to change the cause with accountability for the outcome.",
+    "description": "The upstream decision or policy influences the downstream result. When the team responsible for the result cannot change its relevant causes, accountability and authority are misaligned. The diagram illustrates a possible organisational constraint."
+  },
+  "citation": "UN/DO (2026). Accountability & Authority. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/accountability-and-authority"
+}

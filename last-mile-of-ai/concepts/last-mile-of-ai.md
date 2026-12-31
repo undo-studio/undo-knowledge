@@ -1,14 +1,16 @@
 ---
 id: "last-mile-of-ai"
 title: "The Last Mile of AI"
+short_description: "Understanding the distance between technological capability and meaningful organisational consequence."
 type: "concept"
-authors: ["Jordan Dalladay", "Craig Wright"]
+authors: ["UN/DO"]
+concept_creators: ["Jordan Dalladay", "Craig Wright"]
 publisher: "UN/DO"
-publication: "The Last Mile of AI"
+publication: "The Last Mile of AI Knowledge Base"
 language: "en-GB"
 version: "1.0"
 published: "2026-12-30"
-last_reviewed: "2026-12-30"
+last_reviewed: "2026-12-31"
 canonical_url: "https://www.weundo.co/last-mile-knowledge/last-mile-of-ai"
 source_essay_url: "https://www.weundo.co/what-is-the-last-mile-of-ai"
 copyright: "© 2026 UNDO Studio Ltd."
@@ -59,13 +61,15 @@ Where technical capability or deployment genuinely constrains an outcome, improv
 
 Start with a meaningful outcome, follow the work across its dependencies, identify the limiting condition, intervene and learn from the result. Reassess as constraints change. Agentic AI may remove hand-offs while increasing the importance of objectives, authority, accountability and correction.
 
-Four complementary lenses support this approach: [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) examines shared judgement and learning; [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration) explains shifting limitations; [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput) examines system-level progress; and [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics) widens the economic frame. [Cognitive Infrastructure](https://www.weundo.co/cognitive-infrastructure) describes the organisational conditions that help sustain these capabilities.
+Four complementary lenses support this approach: [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) examines shared judgement and learning; [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration) explains shifting limitations; [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput) examines system-level progress; and [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics) widens the economic frame. [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure) describes the organisational conditions that help sustain these capabilities.
 
 ## Concept diagram
 
 ![First Mile capability, Middle Mile deployment and Last Mile consequence are linked, with a feedback loop from outcomes to learning and adaptation.](assets/last-mile-of-ai.png)
 
-## Key questions
+The three interconnected territories of AI transformation: the First Mile makes AI possible through capability; the Middle Mile makes it usable through deployment; the Last Mile makes it matter through organisational consequence. The feedback loop emphasises beginning with outcomes and learning and adapting over time, rather than treating the Last Mile as a final linear stage.
+
+## Questions this concept explores
 
 - What meaningful outcome should improve because AI is available?
 - Which condition currently limits the organisation’s ability to achieve it?
@@ -73,31 +77,32 @@ Four complementary lenses support this approach: [Collective Fluency](https://ww
 - What changes in the wider system when an AI-enabled activity becomes faster or cheaper?
 - How does the organisation learn and adapt when the constraint moves?
 
+## Related concepts
+
+- [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency)
+- [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration)
+- [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput)
+- [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics)
+- [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure)
+- [Abundant Intelligence](https://www.weundo.co/last-mile-knowledge/abundant-intelligence)
+
 ## Evidence and references
 
 The foundational essay presents UN/DO’s conceptual framework and uses research-to-decision and renewable-energy scenarios to illustrate possible organisational constraints. It does not supply controlled studies, supporting datasets or independent empirical validation. The three territories and links between concepts are analytical distinctions rather than universal stages or proven causal laws.
 
 [Original UN/DO essay](https://www.weundo.co/what-is-the-last-mile-of-ai)
 
-## Further reading
-
-- [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency)
-- [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration)
-- [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput)
-- [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics)
-- [Cognitive Infrastructure](https://www.weundo.co/cognitive-infrastructure)
-- [The Last Mile of AI — book and Companion](https://www.weundo.co/last-mile-of-ai)
-
 ## Book reference
 
-[The Last Mile of AI](https://www.weundo.co/last-mile-of-ai) — Jordan Dalladay, Craig Wright
+[The Last Mile of AI](https://www.weundo.co/last-mile-of-ai) — UN/DO; edited by Jordan Dalladay, Craig Wright; Introduction
 
 ## Publication and licensing
 
-- Authors: Jordan Dalladay, Craig Wright
+- Author: UN/DO
+- Concept creators: Jordan Dalladay, Craig Wright
 - First published: 2026-12-30
-- Last reviewed: 2026-12-30
+- Last reviewed: 2026-12-31
 - Version: 1.0
 - Canonical article: https://www.weundo.co/last-mile-knowledge/last-mile-of-ai
 - © 2026 UNDO Studio Ltd. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
-- Suggested citation: Jordan Dalladay, Craig Wright (2026). The Last Mile of AI. UN/DO. Version 1.0. https://www.weundo.co/last-mile-knowledge/last-mile-of-ai
+- Suggested citation: UN/DO (2026). The Last Mile of AI. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/last-mile-of-ai

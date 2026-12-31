@@ -1,14 +1,16 @@
 ---
 id: "outcome-throughput"
 title: "Outcome Throughput"
+short_description: "Why faster individual tasks don't necessarily translate into better or faster organisational outcomes."
 type: "concept"
-authors: ["Jordan Dalladay", "Craig Wright"]
+authors: ["UN/DO"]
+concept_creators: ["Jordan Dalladay", "Craig Wright"]
 publisher: "UN/DO"
-publication: "The Last Mile of AI"
+publication: "The Last Mile of AI Knowledge Base"
 language: "en-GB"
 version: "1.0"
 published: "2026-12-30"
-last_reviewed: "2026-12-30"
+last_reviewed: "2026-12-31"
 canonical_url: "https://www.weundo.co/last-mile-knowledge/outcome-throughput"
 source_essay_url: "https://www.weundo.co/last-mile-concepts/outcome-throughput"
 copyright: "© 2026 UNDO Studio Ltd."
@@ -60,13 +62,15 @@ A commercial strategy team could generate customer personas much faster with AI,
 
 Begin with the result that matters, then trace the dependencies and choose suitable measures. For software, compare coding efficiency with release throughput, quality and rework; for strategy, track options produced alongside worthwhile opportunities validated and acted upon. There is no universal outcome-throughput measure.
 
-[Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration) helps explain where the next bottleneck may emerge; [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) concerns shared interpretation and judgement; [Intelonomics](https://www.weundo.co/last-mile-concepts/intelonomics) connects the cost of producing intelligence with absorption and consequence. Reassess after each intervention rather than equating maximum speed with progress.
+[Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration) helps explain where the next bottleneck may emerge; [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) concerns shared interpretation and judgement; [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics) connects the cost of producing intelligence with absorption and consequence. Reassess after each intervention rather than equating maximum speed with progress.
 
 ## Concept diagram
 
 ![Two comparisons show research and analysis falling from around eight days to under two with AI, while decision elapsed time remains around four weeks.](assets/outcome-throughput.png)
 
-## Key questions
+A practitioner example compares the time required for research and analysis before and after AI adoption (around eight days versus under two) with the associated decision elapsed time (roughly four weeks in both cases). The timing comparison illustrates why faster tasks need not accelerate wider outcomes; it is not a controlled study or a direct measure of outcome throughput.
+
+## Questions this concept explores
 
 - What meaningful outcome is the organisation trying to improve?
 - How much faster or cheaper is the individual activity, and what happens afterwards?
@@ -74,30 +78,32 @@ Begin with the result that matters, then trace the dependencies and choose suita
 - What measures capture the rate, quality, cost and risk of outcomes?
 - Which condition now limits progress, and what intervention would address it?
 
+## Related concepts
+
+- [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration)
+- [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency)
+- [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics)
+- [The Last Mile of AI](https://www.weundo.co/last-mile-knowledge/last-mile-of-ai)
+- [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority)
+- [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning)
+
 ## Evidence and references
 
 The original essay presents three anonymised practitioner accounts, including approximate productivity and decision timings, an estimated throughput improvement and a customer-persona engagement. It relates the concept to systems thinking but does not cite controlled studies or underlying datasets. The examples illustrate possible mechanisms and should not be interpreted as generalisable AI performance estimates.
 
 [Original UN/DO essay](https://www.weundo.co/last-mile-concepts/outcome-throughput)
 
-## Further reading
-
-- [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration)
-- [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency)
-- [Intelonomics](https://www.weundo.co/last-mile-concepts/intelonomics)
-- [The Last Mile of AI](https://www.weundo.co/what-is-the-last-mile-of-ai)
-- [The Last Mile of AI — book and Companion](https://www.weundo.co/last-mile-of-ai)
-
 ## Book reference
 
-[The Last Mile of AI](https://www.weundo.co/last-mile-of-ai) — Jordan Dalladay, Craig Wright
+[The Last Mile of AI](https://www.weundo.co/last-mile-of-ai) — UN/DO; edited by Jordan Dalladay, Craig Wright; Chapter 2: More Output Is Not More Progress
 
 ## Publication and licensing
 
-- Authors: Jordan Dalladay, Craig Wright
+- Author: UN/DO
+- Concept creators: Jordan Dalladay, Craig Wright
 - First published: 2026-12-30
-- Last reviewed: 2026-12-30
+- Last reviewed: 2026-12-31
 - Version: 1.0
 - Canonical article: https://www.weundo.co/last-mile-knowledge/outcome-throughput
 - © 2026 UNDO Studio Ltd. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
-- Suggested citation: Jordan Dalladay, Craig Wright (2026). Outcome Throughput. UN/DO. Version 1.0. https://www.weundo.co/last-mile-knowledge/outcome-throughput
+- Suggested citation: UN/DO (2026). Outcome Throughput. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/outcome-throughput

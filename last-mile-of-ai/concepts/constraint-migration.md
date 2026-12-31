@@ -1,14 +1,16 @@
 ---
 id: "constraint-migration"
 title: "Constraint Migration"
+short_description: "Why solving one organisational bottleneck can shift the constraint on progress elsewhere."
 type: "concept"
-authors: ["Jordan Dalladay", "Craig Wright"]
+authors: ["UN/DO"]
+concept_creators: ["Jordan Dalladay", "Craig Wright"]
 publisher: "UN/DO"
-publication: "The Last Mile of AI"
+publication: "The Last Mile of AI Knowledge Base"
 language: "en-GB"
 version: "1.0"
 published: null
-last_reviewed: null
+last_reviewed: "2026-12-31"
 canonical_url: "https://www.weundo.co/last-mile-knowledge/constraint-migration"
 source_essay_url: "https://www.weundo.co/last-mile-concepts/constraint-migration"
 copyright: "© 2026 UNDO Studio Ltd."
@@ -60,13 +62,15 @@ Conversely, when downstream capabilities can absorb the additional work, removin
 
 Define the outcome, trace the work across dependencies, identify the current limiting condition, intervene and measure what changes. Reassess the constraint if system-level gains fall short. Further investment in a capability that is no longer binding may yield diminishing returns.
 
-Agentic AI may shift constraints further towards objective-setting, authority and correction. [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) addresses shared judgement and coordination; [Outcome Throughput](https://www.weundo.co/last-mile-concepts/outcome-throughput) focuses attention on system-level results; [Intelonomics](https://www.weundo.co/last-mile-concepts/intelonomics) examines the associated costs of production, absorption and consequence. Together they support repeated diagnosis rather than a fixed transformation roadmap.
+Agentic AI may shift constraints further towards objective-setting, authority and correction. [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) addresses shared judgement and coordination; [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput) focuses attention on system-level results; [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics) examines the associated costs of production, absorption and consequence. Together they support repeated diagnosis rather than a fixed transformation roadmap.
 
 ## Concept diagram
 
 ![Before-and-after workflow showing the bottleneck moving from production to review and judgement as production becomes faster.](assets/constraint-migration.png)
 
-## Key questions
+Illustrative comparison of two workflows: before AI intervention, production is the binding constraint; after production accelerates, review and judgement become the new constraint. The rate of action may remain unchanged until the new limit is addressed.
+
+## Questions this concept explores
 
 - What outcome are we trying to improve, and what currently limits it?
 - When AI accelerates a task, where does the additional work go?
@@ -74,30 +78,33 @@ Agentic AI may shift constraints further towards objective-setting, authority an
 - Do decision rights and incentives allow identified opportunities to become action?
 - Has the outcome improved, or has the binding constraint moved?
 
+## Related concepts
+
+- [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency)
+- [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput)
+- [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics)
+- [The Last Mile of AI](https://www.weundo.co/last-mile-knowledge/last-mile-of-ai)
+- [Abundant Intelligence](https://www.weundo.co/last-mile-knowledge/abundant-intelligence)
+- [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority)
+- [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning)
+
 ## Evidence and references
 
 The essay draws on practitioner work involving a software company, renewable-energy asset optimisation and further reported productivity examples. It situates the concept in systems thinking and constraint-based management, but does not provide formal citations, controlled studies or independently verified empirical results. The examples illustrate possible mechanisms rather than establish universal effects.
 
 [Original UN/DO essay](https://www.weundo.co/last-mile-concepts/constraint-migration)
 
-## Further reading
-
-- [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency)
-- [Outcome Throughput](https://www.weundo.co/last-mile-concepts/outcome-throughput)
-- [Intelonomics](https://www.weundo.co/last-mile-concepts/intelonomics)
-- [The Last Mile of AI](https://www.weundo.co/what-is-the-last-mile-of-ai)
-- [The Last Mile of AI — book and Companion](https://www.weundo.co/last-mile-of-ai)
-
 ## Book reference
 
-[The Last Mile of AI](https://www.weundo.co/last-mile-of-ai) — Jordan Dalladay, Craig Wright
+[The Last Mile of AI](https://www.weundo.co/last-mile-of-ai) — UN/DO; edited by Jordan Dalladay, Craig Wright; Chapter 4: The Constraint Moves
 
 ## Publication and licensing
 
-- Authors: Jordan Dalladay, Craig Wright
+- Author: UN/DO
+- Concept creators: Jordan Dalladay, Craig Wright
 - First published: Not yet confirmed
-- Last reviewed: Not yet confirmed
+- Last reviewed: 2026-12-31
 - Version: 1.0
 - Canonical article: https://www.weundo.co/last-mile-knowledge/constraint-migration
 - © 2026 UNDO Studio Ltd. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
-- Suggested citation: Jordan Dalladay, Craig Wright (undated). Constraint Migration. UN/DO. Version 1.0. https://www.weundo.co/last-mile-knowledge/constraint-migration
+- Suggested citation: UN/DO (n.d.). Constraint Migration. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/constraint-migration

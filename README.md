@@ -14,6 +14,11 @@ A reference layer for the ideas behind *The Last Mile of AI*. The condensed know
 - [Constraint Migration — Markdown](last-mile-of-ai/concepts/constraint-migration.md) · [JSON](last-mile-of-ai/concepts/constraint-migration.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/constraint-migration)
 - [Outcome Throughput — Markdown](last-mile-of-ai/concepts/outcome-throughput.md) · [JSON](last-mile-of-ai/concepts/outcome-throughput.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/outcome-throughput)
 - [Intelonomics — Markdown](last-mile-of-ai/concepts/intelonomics.md) · [JSON](last-mile-of-ai/concepts/intelonomics.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/intelonomics)
+- [Abundant Intelligence — Markdown](last-mile-of-ai/concepts/abundant-intelligence.md) · [JSON](last-mile-of-ai/concepts/abundant-intelligence.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/abundant-intelligence)
+- [Cognitive Infrastructure — Markdown](last-mile-of-ai/concepts/cognitive-infrastructure.md) · [JSON](last-mile-of-ai/concepts/cognitive-infrastructure.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure)
+- [Cognitive Role — Markdown](last-mile-of-ai/concepts/cognitive-role.md) · [JSON](last-mile-of-ai/concepts/cognitive-role.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/cognitive-role)
+- [Accountability & Authority — Markdown](last-mile-of-ai/concepts/accountability-and-authority.md) · [JSON](last-mile-of-ai/concepts/accountability-and-authority.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/accountability-and-authority)
+- [Proof of Learning — Markdown](last-mile-of-ai/concepts/proof-of-learning.md) · [JSON](last-mile-of-ai/concepts/proof-of-learning.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/proof-of-learning)
 - [Knowledge dataset](last-mile-of-ai/knowledge.json)
 - [Conceptual relationships](last-mile-of-ai/relationships.json)
 - [Publication catalogue](last-mile-of-ai/publications.json)
@@ -24,7 +29,7 @@ Foundational knowledge article: <https://www.weundo.co/last-mile-knowledge/last-
 
 The Markdown documents provide standalone reference content. JSON records contain definitions, relationships, attribution and evidence references. The collection datasets index the available knowledge and referenced resources.
 
-The public collection contains five knowledge records (dataset version 0.1.4). Cognitive Infrastructure is a linked external framework, not yet a local knowledge record. Relative links work on the GitHub repository and its GitHub Pages site; for raw machine-readable access, use the Pages versions.
+The public collection contains ten knowledge records (dataset version 0.1.5). Cognitive Infrastructure has a local knowledge entry and a separately linked original framework. Relative links work on the GitHub repository and its GitHub Pages site; for raw machine-readable access, use the Pages versions.
 
 ## Attribution and reuse
 

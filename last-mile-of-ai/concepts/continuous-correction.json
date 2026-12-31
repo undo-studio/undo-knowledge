@@ -1,0 +1,243 @@
+{
+  "schemaVersion": "1.0",
+  "id": "continuous-correction",
+  "type": "principle",
+  "name": "Continuous Correction",
+  "subtitle": "Learning becomes organisational when it changes the conditions of future work.",
+  "short_description": "Turning feedback into changes in future behaviour, rather than merely collecting or recording lessons.",
+  "definition": "Continuous Correction is the capacity of an organisation to sense consequential change, interpret its significance, modify the conditions of future work and observe whether those modifications improve the system.",
+  "abstract": "Continuous Correction distinguishes the circulation of feedback from changes that carry learning into future practice. It connects sensing, interpretation, authority, organisational memory and adaptation, so that experience can modify how people and machines subsequently act.",
+  "alternativeTerms": [],
+  "questions": [
+    "Which signals are routinely noticed but do not change subsequent work?",
+    "Who can interpret them and authorise a change?",
+    "Where should the lesson persist so the next decision encounters it?",
+    "How will we detect whether the correction remains relevant?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "six-quarter-walk",
+      "targetName": "The Six-Quarter Walk",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/six-quarter-walk",
+      "description": "An adaptive transformation rhythm depends on learning influencing subsequent work.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "architecture-of-attention",
+      "targetName": "Architecture of Attention",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/architecture-of-attention",
+      "description": "Attention rules need to evolve as experience reveals what is consequential.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "collective-fluency",
+      "targetName": "Collective Fluency",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+      "description": "Shared reasoning and learning help organisations interpret meaningful signals.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "accountability-and-authority",
+      "targetName": "Accountability & Authority",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority",
+      "description": "Correction needs people who can alter the conditions of future work.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "proof-of-learning",
+      "targetName": "Proof of Learning",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/proof-of-learning",
+      "description": "Proportionate experiments can inform uncertain corrections.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-infrastructure",
+      "targetName": "Cognitive Infrastructure",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
+      "description": "Continuous Correction helps organisational conditions evolve as they cease to fit.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "productive-friction",
+      "targetName": "Productive Friction",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/productive-friction",
+      "description": "Useful practice and challenge can create new knowledge for correction.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "conceptualLineage",
+      "label": "Argote and Guo (2016), Routines and Transactive Memory Systems",
+      "sourceUrl": "https://doi.org/10.1016/j.riob.2016.10.002",
+      "limitations": "Review of organisational knowledge repositories, routines and transfer; not a validation of a specific correction loop."
+    },
+    {
+      "type": "conceptualLineage",
+      "label": "Annosi et al. (2020), Learning in an Agile Setting",
+      "sourceUrl": "https://doi.org/10.1016/j.jbusres.2018.05.011",
+      "limitations": "Research on learning and the evolution of routines, with a context-specific setting."
+    },
+    {
+      "type": "conceptualLineage",
+      "label": "van den Brink (2020), Reinventing the Wheel over and over Again",
+      "sourceUrl": "https://doi.org/10.1108/EDI-10-2019-0249",
+      "limitations": "Research on organisational learning, memory and forgetting in a particular domain."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapter 15",
+      "chapterTitle": "Designing for Continuous Correction"
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "UN/DO"
+    ],
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-31",
+    "lastReviewed": "2026-12-31"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/continuous-correction",
+    "source": "https://www.weundo.co/last-mile-of-ai",
+    "markdown": "continuous-correction.md",
+    "json": "continuous-correction.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Many organisations collect feedback through dashboards, retrospectives and incident reviews. The presence of a feedback channel does not mean the next decision will be made differently. Insights can accumulate in reports without altering the routines, assumptions or incentives that generated the problem.",
+        "Conversely, a past lesson can become an overly rigid rule. The organisation may retain the procedure while losing the reason it was introduced. A useful correction capability must both preserve relevant learning and detect when inherited practice no longer fits."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Start with a consequential signal and make its meaning visible to the people who can interpret it. Determine which condition of the work should change, then observe whether that change affects future decisions or outcomes."
+      ],
+      "bullets": [
+        "**Sense and interpret:** notice a deviation or new possibility and establish why it matters.",
+        "**Change the work:** adjust a relevant role, threshold, routine, context or decision right.",
+        "**Observe again:** see whether the change produces a useful consequence, retains the right lesson and remains appropriate."
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "paragraphs": [
+        "Feedback is information; correction requires a change in subsequent behaviour. Recording a rationale can support that change, but information storage alone is not organisational learning. Nor should every observation become a permanent policy. Some knowledge remains dependent on situated expertise and judgement."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "Consider a digital service team that discovers some customers need support before switching to a new channel. A retrospective may document this finding. A corrective intervention might instead create an early cohort test, incorporate readiness measures and require evidence before wider deployment. Future decisions now encounter the relevant issue, but the measure and decision rule still need reviewing as behaviour changes."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "[Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) enables shared interpretation, [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority) helps learning become action, and [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning) helps test uncertain corrections. [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure) provides the wider conditions in which that loop can persist. Use proportionate mechanisms: a change should retain the lesson without turning yesterday’s constraints into permanent rules."
+      ]
+    }
+  ],
+  "evidenceSummary": "Organisational-learning research examines how routines and knowledge repositories retain and transfer knowledge. Chapter 15 uses practitioner examples to illustrate the distinction between feedback and changed conditions. The principle is a synthesis, not a universal causal or performance claim.",
+  "sourceLabel": "Source: The Last Mile of AI, Chapter 15",
+  "furtherReading": [
+    {
+      "name": "The Six-Quarter Walk",
+      "url": "https://www.weundo.co/last-mile-knowledge/six-quarter-walk"
+    },
+    {
+      "name": "Architecture of Attention",
+      "url": "https://www.weundo.co/last-mile-knowledge/architecture-of-attention"
+    },
+    {
+      "name": "Collective Fluency",
+      "url": "https://www.weundo.co/last-mile-knowledge/collective-fluency"
+    },
+    {
+      "name": "Accountability & Authority",
+      "url": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority"
+    },
+    {
+      "name": "Proof of Learning",
+      "url": "https://www.weundo.co/last-mile-knowledge/proof-of-learning"
+    },
+    {
+      "name": "Cognitive Infrastructure",
+      "url": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure"
+    },
+    {
+      "name": "Productive Friction",
+      "url": "https://www.weundo.co/last-mile-knowledge/productive-friction"
+    }
+  ],
+  "diagram": {
+    "url": "assets/continuous-correction.png",
+    "alt": "A circular process linking sensing, interpretation, changes to work and renewed observation.",
+    "description": "The correction loop is complete when a signal changes the conditions of subsequent work and its consequences can be observed. This is an ongoing capacity, not a prescribed four-step governance process."
+  },
+  "citation": "UN/DO (2026). Continuous Correction. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/continuous-correction"
+}

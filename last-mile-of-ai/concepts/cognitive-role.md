@@ -75,6 +75,7 @@ A task specifies the requested artefact. A cognitive role includes checking what
 - [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure)
 - [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency)
 - [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority)
+- [Cognitive Choreography](https://www.weundo.co/last-mile-knowledge/cognitive-choreography)
 
 ## Evidence and references
 

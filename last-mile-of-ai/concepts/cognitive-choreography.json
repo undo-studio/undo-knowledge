@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.0",
+  "id": "cognitive-choreography",
+  "type": "framework",
+  "name": "Cognitive Choreography",
+  "subtitle": "Designing where people and machines contribute judgement, not merely where work changes hands.",
+  "short_description": "Designing the placement of human and machine judgement across work, including where AI should challenge, pause or escalate.",
+  "definition": "Cognitive Choreography is the deliberate arrangement of human and machine cognitive responsibilities across a process, specifying where different kinds of judgement, challenge, generation, uncertainty and escalation are needed.",
+  "abstract": "Cognitive Choreography extends workflow design beyond tasks and hand-offs. It considers when human and machine contributions should appear, how they inform one another and where responsibility should remain with a person or be returned to them.",
+  "alternativeTerms": [],
+  "questions": [
+    "Which decisions or assumptions shape the outcome before production starts?",
+    "Where would earlier challenge materially improve the result?",
+    "Which activities are safe to proceed with independently, and why?",
+    "Where should the process stop, and who can resolve uncertainty?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-role",
+      "targetName": "Cognitive Role",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-role",
+      "description": "Cognitive Choreography arranges individual cognitive roles across a wider process.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-infrastructure",
+      "targetName": "Cognitive Infrastructure",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
+      "description": "The distribution of cognitive responsibility is a design dimension within organisational conditions.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "architecture-of-attention",
+      "targetName": "Architecture of Attention",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/architecture-of-attention",
+      "description": "The placement of judgement and routing of scarce attention are complementary design questions.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "accountability-and-authority",
+      "targetName": "Accountability & Authority",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority",
+      "description": "Escalation and decision boundaries depend on who has relevant authority.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "productive-friction",
+      "targetName": "Productive Friction",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/productive-friction",
+      "description": "A deliberate pause or challenge can preserve a learning-producing activity.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "practitionerFramework",
+      "label": "Designing the Cognitive Role of AI",
+      "sourceUrl": "https://medium.com/the-last-mile-of-ai/designing-the-cognitive-role-of-ai-e5e36d0db62d",
+      "limitations": "Companion practitioner essay; illustrates design choices rather than a controlled evaluation."
+    },
+    {
+      "type": "research",
+      "label": "Passi, Dhanorkar and Vorvoreanu (2024), Appropriate Reliance on Generative AI: Research Synthesis",
+      "sourceUrl": "https://www.microsoft.com/en-us/research/publication/appropriate-reliance-on-generative-ai-research-synthesis/",
+      "limitations": "Research synthesis on calibrated human–AI reliance; not a validation of the specific choreography framework."
+    },
+    {
+      "type": "conceptualLineage",
+      "label": "Toyota Production System",
+      "sourceUrl": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+      "limitations": "Historical analogy for making problems visible and interrupting work; not evidence of AI-specific outcomes."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    },
+    {
+      "id": "cognitive-role-essay",
+      "title": "Designing the Cognitive Role of AI",
+      "url": "https://medium.com/the-last-mile-of-ai/designing-the-cognitive-role-of-ai-e5e36d0db62d"
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapter 7",
+      "chapterTitle": "Human in the Loop Is Not Judgement in the Loop"
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "UN/DO"
+    ],
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-31",
+    "lastReviewed": "2026-12-31"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/cognitive-choreography",
+    "source": "https://medium.com/the-last-mile-of-ai/designing-the-cognitive-role-of-ai-e5e36d0db62d",
+    "markdown": "cognitive-choreography.md",
+    "json": "cognitive-choreography.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "A workflow may specify which system produces an artefact and which person approves it, without saying who tests the assumptions that shape it. A polished output can conceal a mistake made much earlier, leaving the reviewer with too little context or time to recognise it.",
+        "Generative AI introduces opportunities to place useful cognitive activity before, during or after production. The design challenge is to arrange those contributions around the consequences of the work, rather than distributing tasks according to what can be automated."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Begin with the decision or outcome the process supports. Identify where uncertainty is material and what kind of thinking would reduce it. Then specify responsibilities and their boundaries at those moments."
+      ],
+      "bullets": [
+        "**Frame and generate:** establish the purpose, context and assumptions before producing options.",
+        "**Challenge and interpret:** make assumptions, disagreement and gaps in evidence visible while there is still scope to change direction.",
+        "**Decide and escalate:** distinguish bounded, reversible action from decisions requiring human authority or expertise; define when the process should pause."
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "paragraphs": [
+        "A [Cognitive Role](https://www.weundo.co/last-mile-knowledge/cognitive-role) describes the contribution expected from a particular AI participant. Choreography describes how contributions are arranged across the wider work. A human checkpoint is not necessarily effective judgement, and a machine contribution is not necessarily autonomous decision-making."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "Imagine a team using AI to prepare a research guide. Instead of asking a researcher to approve the finished guide, the process first surfaces the decision the research should inform. AI can suggest questions and challenge assumptions, while a knowledgeable person resolves uncertainty about purpose. A routine formatting task, by contrast, may need no such intervention."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "The aim is neither maximum automation nor maximum oversight. Judgement is valuable when it changes the course of work, and intervention has a cost. Design escalation around consequence, reversibility and the availability of expertise. [Architecture of Attention](https://www.weundo.co/last-mile-knowledge/architecture-of-attention) helps determine whose attention is needed; [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority) clarifies whether the people involved can act. The arrangement is one element of [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure)."
+      ]
+    }
+  ],
+  "evidenceSummary": "The book and UN/DO essay develop a design proposition supported by practitioner observations and research on appropriate reliance. Toyota’s approach to making abnormalities visible supplies an analogy for interruption and correction. These sources do not establish one universally optimal distribution of human and machine cognition.",
+  "sourceLabel": "Related UN/DO essay: Designing the Cognitive Role of AI",
+  "furtherReading": [
+    {
+      "name": "Cognitive Role",
+      "url": "https://www.weundo.co/last-mile-knowledge/cognitive-role"
+    },
+    {
+      "name": "Cognitive Infrastructure",
+      "url": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure"
+    },
+    {
+      "name": "Architecture of Attention",
+      "url": "https://www.weundo.co/last-mile-knowledge/architecture-of-attention"
+    },
+    {
+      "name": "Accountability & Authority",
+      "url": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority"
+    },
+    {
+      "name": "Productive Friction",
+      "url": "https://www.weundo.co/last-mile-knowledge/productive-friction"
+    }
+  ],
+  "diagram": {
+    "url": "assets/cognitive-choreography.png",
+    "alt": "A workflow illustrating framing, generation, challenge and decision, with human and machine contributions and a pause or escalation when needed.",
+    "description": "Cognitive Choreography places the relevant human and machine contributions around consequential moments in a process. The pictured sequence is illustrative; actual assignments depend on the task, context and decision rights."
+  },
+  "citation": "UN/DO (2026). Cognitive Choreography. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/cognitive-choreography"
+}

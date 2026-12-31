@@ -87,6 +87,8 @@ Illustrative comparison of two workflows: before AI intervention, production is 
 - [Abundant Intelligence](https://www.weundo.co/last-mile-knowledge/abundant-intelligence)
 - [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority)
 - [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning)
+- [The Six-Quarter Walk](https://www.weundo.co/last-mile-knowledge/six-quarter-walk)
+- [Architecture of Attention](https://www.weundo.co/last-mile-knowledge/architecture-of-attention)
 
 ## Evidence and references
 

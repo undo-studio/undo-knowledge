@@ -86,6 +86,7 @@ A practitioner example compares the time required for research and analysis befo
 - [The Last Mile of AI](https://www.weundo.co/last-mile-knowledge/last-mile-of-ai)
 - [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority)
 - [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning)
+- [Productive Friction](https://www.weundo.co/last-mile-knowledge/productive-friction)
 
 ## Evidence and references
 

@@ -74,6 +74,16 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "six-quarter-walk",
+      "targetName": "The Six-Quarter Walk",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/six-quarter-walk",
+      "description": "The walk provides a learning-oriented response to the challenge of converting intelligence into consequences.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

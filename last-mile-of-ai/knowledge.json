@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.5",
+  "datasetVersion": "0.1.6",
   "publisher": "UN/DO",
   "title": "The Last Mile of AI Knowledge Base",
   "language": "en-GB",
@@ -119,6 +119,61 @@
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/proof-of-learning",
       "markdown": "concepts/proof-of-learning.md",
       "record": "concepts/proof-of-learning.json"
+    },
+    {
+      "id": "cognitive-choreography",
+      "name": "Cognitive Choreography",
+      "type": "framework",
+      "definition": "Cognitive Choreography is the deliberate arrangement of human and machine cognitive responsibilities across a process, specifying where different kinds of judgement, challenge, generation, uncertainty and escalation are needed.",
+      "short_description": "Designing the placement of human and machine judgement across work, including where AI should challenge, pause or escalate.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-choreography",
+      "markdown": "concepts/cognitive-choreography.md",
+      "record": "concepts/cognitive-choreography.json"
+    },
+    {
+      "id": "six-quarter-walk",
+      "name": "The Six-Quarter Walk",
+      "type": "method",
+      "definition": "The Six-Quarter Walk is a rolling, learning-oriented approach to transformation in which near-term commitments are concrete, while later interventions remain conditional on evidence and emerging constraints.",
+      "short_description": "A learning-oriented transformation rhythm that holds direction firm while allowing uncertainty about future interventions to remain visible.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/six-quarter-walk",
+      "markdown": "concepts/six-quarter-walk.md",
+      "record": "concepts/six-quarter-walk.json"
+    },
+    {
+      "id": "architecture-of-attention",
+      "name": "Architecture of Attention",
+      "type": "concept",
+      "definition": "Architecture of Attention describes the organisational mechanisms that determine what warrants human thought, whose judgement is required, when it is needed and what work can proceed without it.",
+      "short_description": "How organisations allocate human attention to signals, decisions and uncertainty as AI increases the supply of plausible outputs.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/architecture-of-attention",
+      "markdown": "concepts/architecture-of-attention.md",
+      "record": "concepts/architecture-of-attention.json"
+    },
+    {
+      "id": "continuous-correction",
+      "name": "Continuous Correction",
+      "type": "principle",
+      "definition": "Continuous Correction is the capacity of an organisation to sense consequential change, interpret its significance, modify the conditions of future work and observe whether those modifications improve the system.",
+      "short_description": "Turning feedback into changes in future behaviour, rather than merely collecting or recording lessons.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/continuous-correction",
+      "markdown": "concepts/continuous-correction.md",
+      "record": "concepts/continuous-correction.json"
+    },
+    {
+      "id": "productive-friction",
+      "name": "Productive Friction",
+      "type": "concept",
+      "definition": "Productive Friction is effort or resistance within a process that contributes to useful understanding, judgement, coordination or learning, rather than merely imposing unnecessary time or cost.",
+      "short_description": "Identifying which forms of effort create understanding, judgement or learning before automating them away.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/productive-friction",
+      "markdown": "concepts/productive-friction.md",
+      "record": "concepts/productive-friction.json"
     }
   ],
   "referencedResources": [],

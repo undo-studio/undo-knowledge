@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.5",
+  "datasetVersion": "0.1.6",
   "publisher": "UN/DO",
   "licence": "CC BY-NC-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -86,6 +86,21 @@
       "id": "proof-of-learning-essay",
       "title": "Proof of Learning, Not Proof of Concept",
       "url": "https://medium.com/the-last-mile-of-ai/proof-of-learning-not-proof-of-concept-040dddd928c3",
+      "type": "essay"
+    },
+    {
+      "id": "six-quarter-walk-essay",
+      "title": "The Six-Quarter Walk",
+      "url": "https://medium.com/the-last-mile-of-ai/the-six-quarter-walk-849e7d666e3d",
+      "type": "essay"
+    },
+    {
+      "id": "charlene-li-six-quarter-walk",
+      "title": "The Playground Paradox: Why Boundaries Accelerate AI Adoption",
+      "url": "https://medium.com/@charleneli_12015/the-playground-paradox-why-boundaries-accelerate-ai-adoption-fe5638764df0",
+      "authors": [
+        "Charlene Li"
+      ],
       "type": "essay"
     }
   ],

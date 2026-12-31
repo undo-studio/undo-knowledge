@@ -74,6 +74,16 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "productive-friction",
+      "targetName": "Productive Friction",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/productive-friction",
+      "description": "Removing effort should be assessed against the wider outcome, not individual task speed.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

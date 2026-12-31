@@ -85,6 +85,8 @@ Individual AI capability becomes collective organisational capability through th
 - [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics)
 - [The Last Mile of AI](https://www.weundo.co/last-mile-knowledge/last-mile-of-ai)
 - [Cognitive Role](https://www.weundo.co/last-mile-knowledge/cognitive-role)
+- [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction)
+- [Productive Friction](https://www.weundo.co/last-mile-knowledge/productive-friction)
 
 ## Evidence and references
 

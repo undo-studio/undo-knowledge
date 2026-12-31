@@ -4,7 +4,7 @@ A concise, citable reference collection for the concepts developed in *The Last 
 
 ## Current release
 
-Dataset version: **0.1.5**. Ten knowledge articles.
+Dataset version: **0.1.6**. Fifteen knowledge articles.
 
 | Knowledge entry | Markdown | JSON | Canonical article |
 |---|---|---|---|
@@ -18,6 +18,11 @@ Dataset version: **0.1.5**. Ten knowledge articles.
 | Cognitive Role | [Read source](concepts/cognitive-role.md) | [Structured record](concepts/cognitive-role.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/cognitive-role) |
 | Accountability & Authority | [Read source](concepts/accountability-and-authority.md) | [Structured record](concepts/accountability-and-authority.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/accountability-and-authority) |
 | Proof of Learning | [Read source](concepts/proof-of-learning.md) | [Structured record](concepts/proof-of-learning.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/proof-of-learning) |
+| Cognitive Choreography | [Read source](concepts/cognitive-choreography.md) | [Structured record](concepts/cognitive-choreography.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/cognitive-choreography) |
+| The Six-Quarter Walk | [Read source](concepts/six-quarter-walk.md) | [Structured record](concepts/six-quarter-walk.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/six-quarter-walk) |
+| Architecture of Attention | [Read source](concepts/architecture-of-attention.md) | [Structured record](concepts/architecture-of-attention.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/architecture-of-attention) |
+| Continuous Correction | [Read source](concepts/continuous-correction.md) | [Structured record](concepts/continuous-correction.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/continuous-correction) |
+| Productive Friction | [Read source](concepts/productive-friction.md) | [Structured record](concepts/productive-friction.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/productive-friction) |
 
 ## Machine-readable datasets
 

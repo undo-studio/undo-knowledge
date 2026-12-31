@@ -74,6 +74,36 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-choreography",
+      "targetName": "Cognitive Choreography",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-choreography",
+      "description": "The distribution of cognitive responsibility is a design dimension within organisational conditions.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "architecture-of-attention",
+      "targetName": "Architecture of Attention",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/architecture-of-attention",
+      "description": "Attention routing is one of the organisational conditions that shapes coordinated judgement and action.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "continuous-correction",
+      "targetName": "Continuous Correction",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/continuous-correction",
+      "description": "Continuous Correction helps organisational conditions evolve as they cease to fit.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

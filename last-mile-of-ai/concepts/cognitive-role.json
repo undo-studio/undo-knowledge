@@ -44,6 +44,16 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-choreography",
+      "targetName": "Cognitive Choreography",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-choreography",
+      "description": "Cognitive Choreography arranges individual cognitive roles across a wider process.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

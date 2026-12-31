@@ -77,6 +77,9 @@ The upstream decision or policy influences the downstream result. When the team 
 - [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration)
 - [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput)
 - [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning)
+- [Cognitive Choreography](https://www.weundo.co/last-mile-knowledge/cognitive-choreography)
+- [Architecture of Attention](https://www.weundo.co/last-mile-knowledge/architecture-of-attention)
+- [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction)
 
 ## Evidence and references
 

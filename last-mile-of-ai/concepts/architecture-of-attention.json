@@ -1,0 +1,223 @@
+{
+  "schemaVersion": "1.0",
+  "id": "architecture-of-attention",
+  "type": "concept",
+  "name": "Architecture of Attention",
+  "subtitle": "Designing how scarce human judgement is directed towards the things that matter.",
+  "short_description": "How organisations allocate human attention to signals, decisions and uncertainty as AI increases the supply of plausible outputs.",
+  "definition": "Architecture of Attention describes the organisational mechanisms that determine what warrants human thought, whose judgement is required, when it is needed and what work can proceed without it.",
+  "abstract": "When cognitive production expands, many more items may seem to warrant review. Architecture of Attention shifts the design problem from distributing information to determining significance, routing judgement and matching oversight to consequence.",
+  "alternativeTerms": [],
+  "questions": [
+    "Which decisions consume scarce expert attention today?",
+    "What signals would actually change an outcome or commitment?",
+    "Who has the context and authority to respond?",
+    "What can safely proceed without escalation, and how will exceptions become visible?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-choreography",
+      "targetName": "Cognitive Choreography",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-choreography",
+      "description": "The placement of judgement and routing of scarce attention are complementary design questions.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "abundant-intelligence",
+      "targetName": "Abundant Intelligence",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/abundant-intelligence",
+      "description": "Cheaper production can expand the volume of plausible claims on scarce attention.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "constraint-migration",
+      "targetName": "Constraint Migration",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
+      "description": "Attention and expert judgement may become limiting conditions as production accelerates.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "accountability-and-authority",
+      "targetName": "Accountability & Authority",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority",
+      "description": "Attention routing needs to involve people with appropriate authority to intervene.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "continuous-correction",
+      "targetName": "Continuous Correction",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/continuous-correction",
+      "description": "Attention rules need to evolve as experience reveals what is consequential.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-infrastructure",
+      "targetName": "Cognitive Infrastructure",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
+      "description": "Attention routing is one of the organisational conditions that shapes coordinated judgement and action.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "conceptualLineage",
+      "label": "O’Reilly (1980), Individuals and Information Overload in Organizations",
+      "sourceUrl": "https://doi.org/10.2307/255556",
+      "limitations": "Prior research on information overload; not specific to generative AI."
+    },
+    {
+      "type": "conceptualLineage",
+      "label": "van Knippenberg et al. (2015), Information, Attention, and Decision Making",
+      "sourceUrl": "https://doi.org/10.5465/amj.2015.4003",
+      "limitations": "Organisational attention and bounded information processing; not a test of UN/DO’s design lens."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapter 14",
+      "chapterTitle": "The Architecture of Attention"
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "UN/DO"
+    ],
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-31",
+    "lastReviewed": "2026-12-31"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/architecture-of-attention",
+    "source": "https://www.weundo.co/last-mile-of-ai",
+    "markdown": "architecture-of-attention.md",
+    "json": "architecture-of-attention.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "AI can create credible-looking analyses, scenarios and recommendations more rapidly than people can evaluate their implications. Familiar material and novel risk may arrive looking equally polished. Under such conditions, indiscriminate review can make already-scarce expertise a bottleneck.",
+        "Attention is a limited organisational resource. The aim is not simply to deliver more information to leaders, or to ask machines to summarise it more efficiently. It is to make the allocation of attention sensitive to what could change the outcome."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Begin with purpose: what outcome, commitment or emerging risk would warrant intervention? Use it to distinguish routine work from signals that deserve deeper inquiry. Decide which people or forums have relevant context, authority and expertise."
+      ],
+      "bullets": [
+        "**Significance:** what would make a signal consequential, rather than merely interesting?",
+        "**Destination:** who can interpret or act on that signal?",
+        "**Depth and timing:** what level of scrutiny and response is proportionate, and when must it occur?"
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "paragraphs": [
+        "Filtering reduces the amount of information presented; attention architecture determines why a matter merits consideration and what kind of response is appropriate. It differs from indiscriminate human review. [Cognitive Choreography](https://www.weundo.co/last-mile-knowledge/cognitive-choreography) places judgement across work; attention architecture considers where scarce attention should be directed."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "Consider an AI-assisted bids team. A routine proposal and an unusual contractual commitment can both look ready for approval. If every bid receives identical review, specialists may spend disproportionate time on ordinary work while the exceptional case is not examined early enough. A risk-sensitive escalation rule can direct specialist attention to the unusual commitment, provided routine cases remain bounded and auditable."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "Purpose and thresholds need revision when new evidence changes what matters. Avoid treating AI ranking as definitive: low-frequency signals may be consequential, and rules can encode stale assumptions. Examine where [Abundant Intelligence](https://www.weundo.co/last-mile-knowledge/abundant-intelligence) increases claims on judgement, how [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration) changes the bottleneck, and whether [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority) lets an escalation lead to action. Design for [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction) when the routing rules prove inadequate."
+      ]
+    }
+  ],
+  "evidenceSummary": "Research on attention and organisational information overload provides intellectual lineage. The book describes practitioner situations in which better production or reporting did not improve the allocation of judgement. These examples motivate the lens rather than establish a universal rule about how much oversight is appropriate.",
+  "sourceLabel": "Source: The Last Mile of AI, Chapter 14",
+  "furtherReading": [
+    {
+      "name": "Cognitive Choreography",
+      "url": "https://www.weundo.co/last-mile-knowledge/cognitive-choreography"
+    },
+    {
+      "name": "Abundant Intelligence",
+      "url": "https://www.weundo.co/last-mile-knowledge/abundant-intelligence"
+    },
+    {
+      "name": "Constraint Migration",
+      "url": "https://www.weundo.co/last-mile-knowledge/constraint-migration"
+    },
+    {
+      "name": "Accountability & Authority",
+      "url": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority"
+    },
+    {
+      "name": "Continuous Correction",
+      "url": "https://www.weundo.co/last-mile-knowledge/continuous-correction"
+    },
+    {
+      "name": "Cognitive Infrastructure",
+      "url": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure"
+    }
+  ],
+  "diagram": {
+    "url": "assets/architecture-of-attention.png",
+    "alt": "Multiple possible signals pass through attention rules, separating work that can proceed locally from matters needing escalated judgement.",
+    "description": "An illustrative attention-routing design. Purpose and decision rules help distinguish bounded local work from consequential signals requiring further judgement. Routing remains subject to review and correction."
+  },
+  "citation": "UN/DO (2026). Architecture of Attention. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/architecture-of-attention"
+}

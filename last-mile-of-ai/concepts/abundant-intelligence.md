@@ -76,6 +76,7 @@ An illustrative comparison of two organisational conditions: when producing usef
 - [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics)
 - [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration)
 - [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure)
+- [Architecture of Attention](https://www.weundo.co/last-mile-knowledge/architecture-of-attention)
 
 ## Evidence and references
 

@@ -55,6 +55,26 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "six-quarter-walk",
+      "targetName": "The Six-Quarter Walk",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/six-quarter-walk",
+      "description": "Proof of Learning can structure evidence milestones within an adaptive transformation rhythm.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "continuous-correction",
+      "targetName": "Continuous Correction",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/continuous-correction",
+      "description": "Proportionate experiments can inform uncertain corrections.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

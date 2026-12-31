@@ -1,0 +1,195 @@
+{
+  "schemaVersion": "1.0",
+  "id": "productive-friction",
+  "type": "concept",
+  "name": "Productive Friction",
+  "subtitle": "Distinguishing effort that creates learning from effort that merely delays work.",
+  "short_description": "Identifying which forms of effort create understanding, judgement or learning before automating them away.",
+  "definition": "Productive Friction is effort or resistance within a process that contributes to useful understanding, judgement, coordination or learning, rather than merely imposing unnecessary time or cost.",
+  "abstract": "As AI reduces production effort, some activity that resembles inefficiency may turn out to carry an important cognitive function. Productive Friction helps distinguish that value from avoidable delay, rework and repetitive administration.",
+  "alternativeTerms": [],
+  "questions": [
+    "What cognitive functions occur during the activity beyond producing the artefact?",
+    "Which steps build understanding or make uncertainty visible?",
+    "What can be automated without losing those functions?",
+    "How could we test whether a redesigned process preserves judgement and learning?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-choreography",
+      "targetName": "Cognitive Choreography",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-choreography",
+      "description": "A deliberate pause or challenge can preserve a learning-producing activity.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "continuous-correction",
+      "targetName": "Continuous Correction",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/continuous-correction",
+      "description": "Useful practice and challenge can create new knowledge for correction.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "outcome-throughput",
+      "targetName": "Outcome Throughput",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
+      "description": "Removing effort should be assessed against the wider outcome, not individual task speed.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "collective-fluency",
+      "targetName": "Collective Fluency",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+      "description": "Shared challenge and practice can support collective judgement and learning.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "conceptualLineage",
+      "label": "Richmond and Taylor (2025), The Benefits and Potential Costs of Cognitive Offloading for Retrospective Information",
+      "sourceUrl": "https://doi.org/10.1038/s44159-025-00432-2",
+      "limitations": "Review of memory-related offloading; benefits and costs are task-specific, not evidence of organisation-wide effects."
+    },
+    {
+      "type": "practitionerObservation",
+      "label": "Badam (2023), retrospective on working on Codex",
+      "sourceUrl": "https://kiriti.dev/writing/leaving-openai/",
+      "limitations": "Personal retrospective illustrating learning through practice; not an independent causal test."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapter 15",
+      "chapterTitle": "Designing for Continuous Correction"
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "UN/DO"
+    ],
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-31",
+    "lastReviewed": "2026-12-31"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/productive-friction",
+    "source": "https://www.weundo.co/last-mile-of-ai",
+    "markdown": "productive-friction.md",
+    "json": "productive-friction.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "AI can remove many costly steps in researching, creating and interpreting information. But a task may perform more than one function. While gathering evidence, a person may also discover an ambiguity, develop a more precise definition or learn how to recognise a pattern. If the visible artefact is produced without the activity, those secondary benefits may be lost.",
+        "That does not make manual work desirable in itself. Some effort contributes no meaningful learning or coordination, and removing it frees people to spend attention elsewhere."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Examine a proposed automation in terms of both the deliverable and the thinking that takes place around it. Identify which moments change understanding or expose a material uncertainty, then consider whether a redesigned process can preserve those functions more efficiently."
+      ],
+      "bullets": [
+        "**Wasteful friction:** repeated data entry, unnecessary waiting or approvals that contribute no relevant judgement.",
+        "**Productive friction:** a meaningful test, challenge, interaction or practice that exposes an assumption or develops capability.",
+        "**Redesign:** move the learning-producing activity to where it matters, rather than preserving every historical step."
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "paragraphs": [
+        "Friction is not automatically beneficial because work is difficult. Nor does a polished output establish that the relevant understanding has been developed. [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput) considers the value of the wider system, including whether a faster task improves the outcome."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "Imagine using AI to create a directory of potential suppliers. Checking candidates may reveal that the team’s initial definition of a suitable supplier was incomplete. Verification therefore contributes to the specification, not only the accuracy of the directory. Once the criteria are well understood and routine checks can be verified reliably, repeated manual work may be unnecessary."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "Ask whether the person or team would know what deserves suspicion in a new situation after the activity is automated. Preserve useful occasions for practice, challenge and learning, while removing avoidable workload. [Cognitive Choreography](https://www.weundo.co/last-mile-knowledge/cognitive-choreography) helps design appropriate moments of challenge; [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction) helps adapt them; [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) considers how learning becomes shared. Test the effects rather than assuming friction is always necessary."
+      ]
+    }
+  ],
+  "evidenceSummary": "The manuscript develops the distinction through practitioner examples and research on cognitive offloading. Reviews describe potential benefits and costs for memory and task performance. Those findings should not be extrapolated to claim that automation necessarily reduces workplace judgement or that deliberate friction always improves outcomes.",
+  "sourceLabel": "Source: The Last Mile of AI, Chapter 15",
+  "furtherReading": [
+    {
+      "name": "Cognitive Choreography",
+      "url": "https://www.weundo.co/last-mile-knowledge/cognitive-choreography"
+    },
+    {
+      "name": "Continuous Correction",
+      "url": "https://www.weundo.co/last-mile-knowledge/continuous-correction"
+    },
+    {
+      "name": "Outcome Throughput",
+      "url": "https://www.weundo.co/last-mile-knowledge/outcome-throughput"
+    },
+    {
+      "name": "Collective Fluency",
+      "url": "https://www.weundo.co/last-mile-knowledge/collective-fluency"
+    }
+  ],
+  "diagram": {
+    "url": "assets/productive-friction.png",
+    "alt": "Two contrasting paths: wasteful friction delays a result with redundant steps; productive friction uses a meaningful question or test to generate learning.",
+    "description": "The comparison distinguishes effort that merely obstructs progress from effort that can generate useful understanding. It is illustrative, not a quantitative comparison or a prescription to add steps."
+  },
+  "citation": "UN/DO (2026). Productive Friction. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/productive-friction"
+}

@@ -81,6 +81,8 @@ The method begins with uncertainty rather than the proposed solution, gathers ev
 - [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration)
 - [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput)
 - [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority)
+- [The Six-Quarter Walk](https://www.weundo.co/last-mile-knowledge/six-quarter-walk)
+- [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction)
 
 ## Evidence and references
 

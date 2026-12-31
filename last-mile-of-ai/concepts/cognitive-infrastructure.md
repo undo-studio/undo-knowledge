@@ -79,6 +79,9 @@ Four interacting design dimensions of the UN/DO Cognitive Infrastructure framewo
 - [Cognitive Role](https://www.weundo.co/last-mile-knowledge/cognitive-role)
 - [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority)
 - [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning)
+- [Cognitive Choreography](https://www.weundo.co/last-mile-knowledge/cognitive-choreography)
+- [Architecture of Attention](https://www.weundo.co/last-mile-knowledge/architecture-of-attention)
+- [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction)
 
 ## Evidence and references
 

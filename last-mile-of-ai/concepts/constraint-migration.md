@@ -9,7 +9,7 @@ publisher: "UN/DO"
 publication: "The Last Mile of AI Knowledge Base"
 language: "en-GB"
 version: "1.0"
-published: null
+published: "2026-12-30"
 last_reviewed: "2026-12-31"
 canonical_url: "https://www.weundo.co/last-mile-knowledge/constraint-migration"
 source_essay_url: "https://www.weundo.co/last-mile-concepts/constraint-migration"
@@ -106,9 +106,9 @@ The essay draws on practitioner work involving a software company, renewable-ene
 
 - Author: UN/DO
 - Concept creators: Jordan Dalladay, Craig Wright
-- First published: Not yet confirmed
+- First published: 2026-12-30
 - Last reviewed: 2026-12-31
 - Version: 1.0
 - Canonical article: https://www.weundo.co/last-mile-knowledge/constraint-migration
 - © 2026 UNDO Studio Ltd. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
-- Suggested citation: UN/DO (n.d.). Constraint Migration. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/constraint-migration
+- Suggested citation: UN/DO (2026). Constraint Migration. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/constraint-migration

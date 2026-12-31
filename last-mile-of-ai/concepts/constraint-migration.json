@@ -196,7 +196,7 @@
   "version": "1.0",
   "language": "en-GB",
   "dates": {
-    "published": null,
+    "published": "2026-12-30",
     "lastReviewed": "2026-12-31"
   },
   "urls": {
@@ -281,5 +281,5 @@
     "alt": "Before-and-after workflow showing the bottleneck moving from production to review and judgement as production becomes faster."
   },
   "short_description": "Why solving one organisational bottleneck can shift the constraint on progress elsewhere.",
-  "citation": "UN/DO (n.d.). Constraint Migration. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/constraint-migration"
+  "citation": "UN/DO (2026). Constraint Migration. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/constraint-migration"
 }

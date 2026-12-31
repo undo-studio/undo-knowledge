@@ -8,7 +8,7 @@ A concise, citable reference collection for the concepts developed in *The Last 
 
 ## Current release
 
-Dataset version: **0.1.9**. Twenty-five knowledge articles. Release 0.1.9 completes the proposed 25-entry foundational corpus with five entries on the adaptive organisation. The Concept Atlas is retained.
+Dataset version: **0.2.0** — Foundational Knowledge Release. Twenty-five knowledge articles, 83 connected pairs and four thematic groups. This release reconciles publication metadata and editorial consistency across the foundational corpus, retaining the existing article versions, relationships and Concept Atlas.
 
 | Knowledge entry | Markdown | JSON | Canonical article |
 |---|---|---|---|

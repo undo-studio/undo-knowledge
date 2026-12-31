@@ -45,7 +45,7 @@ Foundational knowledge article: <https://www.weundo.co/last-mile-knowledge/last-
 
 The Markdown documents provide standalone reference content. JSON records contain definitions, relationships, attribution and evidence references. The collection datasets index the available knowledge and referenced resources.
 
-The public collection contains twenty-five knowledge records (dataset version 0.1.9). Cognitive Infrastructure has a local knowledge entry and a separately linked original framework. Relative links work on the GitHub repository and its GitHub Pages site; for raw machine-readable access, use the Pages versions.
+The public collection contains twenty-five knowledge records (dataset version 0.2.0). Cognitive Infrastructure has a local knowledge entry and a separately linked original framework. Relative links work on the GitHub repository and its GitHub Pages site; for raw machine-readable access, use the Pages versions.
 
 ## Attribution and reuse
 

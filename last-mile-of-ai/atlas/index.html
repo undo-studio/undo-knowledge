@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore the connected concepts, frameworks, principles and methods behind The Last Mile of AI, by UN/DO.">
+<meta name="theme-color" content="#40066d">
+<meta name="color-scheme" content="light">
+<meta property="og:title" content="The Last Mile of AI — Concept Atlas">
+<meta property="og:description" content="Navigate the interconnected ideas behind The Last Mile of AI.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://undo-studio.github.io/undo-knowledge/last-mile-of-ai/atlas/">
+<link rel="canonical" href="https://undo-studio.github.io/undo-knowledge/last-mile-of-ai/atlas/">
+<title>The Last Mile of AI — Concept Atlas | UN/DO</title>
+<link rel="stylesheet" href="atlas.css">
+<script src="atlas.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner"><a class="brand" href="https://www.weundo.co/" aria-label="UN/DO homepage">UN/DO</a><nav aria-label="Site navigation"><a href="../../">Open knowledge</a><a href="https://www.weundo.co/last-mile-of-ai">The book ↗</a></nav></div>
+</header>
+<main>
+  <header class="intro">
+    <p class="eyebrow">THE LAST MILE OF AI</p>
+    <h1>Concept Atlas</h1>
+    <p class="intro-copy">Navigate the interconnected ideas behind The Last Mile of AI. Explore how changing conditions, organisational challenges, design responses and the capacity to evolve fit together.</p>
+    <p class="release" id="release">Loading knowledge dataset…</p>
+  </header>
+  <noscript><p class="notice">This interactive atlas needs JavaScript. Explore the <a href="../../">complete article directory</a> or <a href="../knowledge.json">knowledge dataset</a> instead.</p></noscript>
+  <p id="error" class="notice" role="alert" hidden></p>
+  <section id="atlas" aria-label="Explore the concept atlas" hidden>
+    <div class="toolbar">
+      <label class="search"><span>Search knowledge</span><input id="search" type="search" placeholder="Find a concept, framework or method" autocomplete="off"></label>
+      <label class="type"><span>Resource type</span><select id="type"><option value="">All types</option></select></label>
+      <button id="reset" class="subtle" type="button">Reset view</button>
+    </div>
+    <p id="results" role="status" class="status"></p>
+    <div id="map" class="map" aria-label="Select an entry to see its connections">
+      <svg id="lines" aria-hidden="true" focusable="false"></svg>
+      <div id="groups" class="groups"></div>
+    </div>
+    <div class="map-key"><span><i class="legend-selected"></i> Selected</span><span><i class="legend-related"></i> Directly related</span><span><i class="legend-other"></i> Other entries</span><span><i class="legend-line"></i> Part of (dashed)</span></div>
+    <p class="map-note">The groupings are an editorial navigation layer. Connections express conceptual associations, not proven causal laws. Filters affect the map, not the selected entry’s complete relationship list.</p>
+    <section class="detail" id="detail" aria-labelledby="selected-name">
+      <div class="detail-header">
+        <div><p id="selected-category" class="eyebrow"></p><h2 id="selected-name"></h2></div>
+        <a id="article" class="primary" href="https://www.weundo.co/last-mile-of-ai">Read article ↗</a>
+      </div>
+      <p id="definition" class="definition"></p>
+      <div class="resources"><a id="markdown">Markdown</a><a id="json">JSON</a><button id="share" type="button" class="subtle">Copy concept link</button><span id="share-status" role="status"></span></div>
+      <div class="relations-header"><h3>How it connects</h3><span id="related-count"></span></div>
+      <div id="connections" class="connections"></div>
+    </section>
+    <p class="status" id="selection-status" aria-live="polite"></p>
+  </section>
+  <footer>
+    <p>Explore the <a href="../../">full knowledge directory</a> or download <a href="../knowledge.json">knowledge data</a>, <a href="../relationships.json">relationships</a> and <a href="../publications.json">publications</a>.</p>
+    <p>© 2026 UNDO Studio Ltd. Original knowledge content licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. <a href="../../LICENSE">Licence scope</a>.</p>
+  </footer>
+</main>
+</body>
+</html>

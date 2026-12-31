@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0",
+  "description": "Editorial navigation groups, not a causal sequence or a replacement for resource types.",
+  "defaultSelection": "cognitive-infrastructure",
+  "groups": [
+    {
+      "id": "changing-conditions",
+      "name": "Changing conditions",
+      "members": ["abundant-intelligence", "intelonomics", "constraint-migration"]
+    },
+    {
+      "id": "organisational-challenge",
+      "name": "Organisational challenge",
+      "members": ["last-mile-of-ai", "outcome-throughput", "accountability-and-authority"]
+    },
+    {
+      "id": "design-response",
+      "name": "Design response",
+      "members": ["cognitive-infrastructure", "cognitive-role", "cognitive-choreography", "architecture-of-attention", "productive-friction"]
+    },
+    {
+      "id": "capacity-to-evolve",
+      "name": "Capacity to evolve",
+      "members": ["collective-fluency", "proof-of-learning", "six-quarter-walk", "continuous-correction"]
+    }
+  ]
+}

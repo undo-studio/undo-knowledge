@@ -2,9 +2,13 @@
 
 A concise, citable reference collection for the concepts developed in *The Last Mile of AI*, by UN/DO, edited by Jordan Dalladay and Craig Wright.
 
+## Explore the Concept Atlas
+
+[Open the interactive atlas](https://undo-studio.github.io/undo-knowledge/last-mile-of-ai/atlas/) — browse the knowledge entries through four thematic groups. Select any entry to explore its direct relationships, or search and filter by resource type. The atlas reads the current knowledge and relationship datasets; editorial assignments are maintained in [atlas/groups.json](atlas/groups.json).
+
 ## Current release
 
-Dataset version: **0.1.6**. Fifteen knowledge articles.
+Dataset version: **0.1.7**. Fifteen knowledge articles. Release 0.1.7 adds the Concept Atlas; article content and related links are unchanged.
 
 | Knowledge entry | Markdown | JSON | Canonical article |
 |---|---|---|---|

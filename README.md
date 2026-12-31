@@ -8,6 +8,7 @@ UN/DO’s public knowledge repository — concepts, research and machine-readabl
 
 A reference layer for the ideas behind *The Last Mile of AI*. The condensed knowledge articles complement, rather than replace, the book and original essays.
 
+- [Interactive Concept Atlas](https://undo-studio.github.io/undo-knowledge/last-mile-of-ai/atlas/) — explore thematic groups and direct conceptual connections.
 - [Collection overview](last-mile-of-ai/README.md)
 - [The Last Mile of AI — Markdown](last-mile-of-ai/concepts/last-mile-of-ai.md) · [JSON](last-mile-of-ai/concepts/last-mile-of-ai.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/last-mile-of-ai)
 - [Collective Fluency — Markdown](last-mile-of-ai/concepts/collective-fluency.md) · [JSON](last-mile-of-ai/concepts/collective-fluency.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/collective-fluency)
@@ -34,7 +35,7 @@ Foundational knowledge article: <https://www.weundo.co/last-mile-knowledge/last-
 
 The Markdown documents provide standalone reference content. JSON records contain definitions, relationships, attribution and evidence references. The collection datasets index the available knowledge and referenced resources.
 
-The public collection contains fifteen knowledge records (dataset version 0.1.6). Cognitive Infrastructure has a local knowledge entry and a separately linked original framework. Relative links work on the GitHub repository and its GitHub Pages site; for raw machine-readable access, use the Pages versions.
+The public collection contains fifteen knowledge records (dataset version 0.1.7). Cognitive Infrastructure has a local knowledge entry and a separately linked original framework. Relative links work on the GitHub repository and its GitHub Pages site; for raw machine-readable access, use the Pages versions.
 
 ## Attribution and reuse
 

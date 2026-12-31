@@ -16,6 +16,32 @@
       "editors": [
         "Jordan Dalladay",
         "Craig Wright"
+      ],
+      "publisher": "UN/DO Press",
+      "schemaId": "https://www.weundo.co/last-mile-of-ai#book",
+      "editions": [
+        {
+          "id": "last-mile-book-paperback",
+          "format": "Paperback",
+          "bookFormat": "https://schema.org/Paperback",
+          "isbn": "9781065701200",
+          "numberOfPages": 252,
+          "schemaId": "https://www.weundo.co/last-mile-of-ai#paperback"
+        },
+        {
+          "id": "last-mile-book-ebook",
+          "format": "eBook",
+          "bookFormat": "https://schema.org/EBook",
+          "isbn": "9781065701217",
+          "schemaId": "https://www.weundo.co/last-mile-of-ai#ebook"
+        },
+        {
+          "id": "last-mile-book-audiobook",
+          "format": "Audiobook",
+          "bookFormat": "https://schema.org/AudiobookFormat",
+          "isbn": "9781065701224",
+          "schemaId": "https://www.weundo.co/last-mile-of-ai#audiobook"
+        }
       ]
     },
     {
@@ -104,5 +130,5 @@
       "type": "essay"
     }
   ],
-  "note": "This is a catalogue of referenced resources, not a grant of licensing rights to those resources or a claim of independent empirical support."
+  "note": "This is a catalogue of referenced resources, not a grant of licensing rights to those resources or a claim of independent empirical support. The catalogue licence applies to the original catalogue compilation, not to the book, its editions, or the referenced publications."
 }

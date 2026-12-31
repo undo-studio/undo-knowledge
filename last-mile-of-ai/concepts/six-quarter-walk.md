@@ -76,6 +76,7 @@ The walk holds the strategic direction while the detail of the route becomes les
 - [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration)
 - [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction)
 - [The Last Mile of AI](https://www.weundo.co/last-mile-knowledge/last-mile-of-ai)
+- [Transformative Capability](https://www.weundo.co/last-mile-knowledge/transformative-capability)
 
 ## Evidence and references
 

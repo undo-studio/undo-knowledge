@@ -9,7 +9,8 @@
       "members": [
         "abundant-intelligence",
         "intelonomics",
-        "constraint-migration"
+        "constraint-migration",
+        "new-abundance-old-constraints"
       ]
     },
     {
@@ -20,7 +21,8 @@
         "outcome-throughput",
         "accountability-and-authority",
         "organisational-ontology",
-        "last-mile-diagnosis"
+        "last-mile-diagnosis",
+        "premature-closure"
       ]
     },
     {
@@ -33,7 +35,8 @@
         "architecture-of-attention",
         "productive-friction",
         "judgement-in-the-loop",
-        "outcome-before-use-case"
+        "outcome-before-use-case",
+        "permission-to-redesign"
       ]
     },
     {
@@ -44,7 +47,9 @@
         "proof-of-learning",
         "six-quarter-walk",
         "continuous-correction",
-        "conceptual-cohesion"
+        "conceptual-cohesion",
+        "organisational-memory",
+        "transformative-capability"
       ]
     }
   ]

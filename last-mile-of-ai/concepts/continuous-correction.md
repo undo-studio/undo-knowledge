@@ -79,6 +79,8 @@ The correction loop is complete when a signal changes the conditions of subseque
 - [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning)
 - [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure)
 - [Productive Friction](https://www.weundo.co/last-mile-knowledge/productive-friction)
+- [Organisational Memory](https://www.weundo.co/last-mile-knowledge/organisational-memory)
+- [Transformative Capability](https://www.weundo.co/last-mile-knowledge/transformative-capability)
 
 ## Evidence and references
 

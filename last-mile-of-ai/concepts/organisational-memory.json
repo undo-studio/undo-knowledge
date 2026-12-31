@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "1.0",
+  "id": "organisational-memory",
+  "type": "concept",
+  "name": "Organisational Memory",
+  "subtitle": "Retaining the reasoning and conditions that make experience useful in future work.",
+  "short_description": "Organisational memory preserves the reasoning behind decisions and embeds useful lessons in future work, while allowing obsolete assumptions to expire.",
+  "definition": "Organisational Memory is the capacity of an organisation to retain, transmit and use relevant experience in future decisions and work. In the Last Mile framing, this requires preserving enough reasoning and context to assess whether a lesson, rule or precedent should still apply.",
+  "abstract": "Documents and retrieval systems can preserve traces of activity without explaining why past choices were made. Organisational memory also lives in routines, decision records and changed working conditions. Its value depends on what remains useful, what changes behaviour and what can be retired.",
+  "alternativeTerms": [
+    "Organizational Memory",
+    "Selective persistence"
+  ],
+  "questions": [
+    "What does this rule, workflow or decision remember?",
+    "Is its original rationale available and still relevant?",
+    "What will behave differently next time because we learned this?",
+    "What evidence would justify revisiting or retiring the mechanism?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "continuous-correction",
+      "targetName": "Continuous Correction",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/continuous-correction",
+      "description": "Correction modifies future work; memory helps useful modifications persist and remain open to review.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "collective-fluency",
+      "targetName": "Collective Fluency",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+      "description": "Collective learning depends partly on experience being available to people beyond its original holders.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "productive-friction",
+      "targetName": "Productive Friction",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/productive-friction",
+      "description": "Some inherited practices retain judgement or learning functions that deserve examination before removal.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "transformative-capability",
+      "targetName": "Transformative Capability",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/transformative-capability",
+      "description": "Adaptive organisations need to carry useful lessons forward while revising assumptions that no longer apply.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "conceptualLineage",
+      "label": "Argote and Guo (2016), Routines and Transactive Memory Systems",
+      "sourceUrl": "https://doi.org/10.1016/j.riob.2016.10.002",
+      "limitations": "Reviews how knowledge is created, coordinated, retained and transferred; not specific to organisational AI."
+    },
+    {
+      "type": "research",
+      "label": "Annosi et al. (2020), Learning in an Agile Setting",
+      "sourceUrl": "https://doi.org/10.1016/j.jbusres.2018.05.011",
+      "limitations": "Research on the evolution of organisational routines; not a validation of the Last Mile framing."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapter 15",
+      "chapterTitle": "Designing for Continuous Correction"
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "UN/DO"
+    ],
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-31",
+    "lastReviewed": "2026-12-31"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/organisational-memory",
+    "source": "https://www.weundo.co/last-mile-of-ai",
+    "markdown": "organisational-memory.md",
+    "json": "organisational-memory.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "A policy may survive long after the problem that justified it has changed. People learn how to comply with it, but the organisation loses the rationale needed to judge whether it still serves a useful function. AI can make this kind of history easier to retrieve and reproduce without making it easier to interpret.",
+        "The reverse can also happen: teams discuss valuable learning, store it in a report and then return to the same conditions that created the original problem. Recording experience is valuable, but it is not evidence that future work will reflect it."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Where a decision or lesson is consequential, capture the reason, the conditions under which it applies and the evidence that might call it into question. Identify how the learning should reach the next person or system that encounters the issue."
+      ],
+      "bullets": [
+        "**Rationale:** what purpose or risk did the mechanism address?",
+        "**Carrier:** where should the learning persist — a record, rule, routine, role or practice?",
+        "**Expiry:** what signal would justify reviewing or retiring it?"
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "paragraphs": [
+        "Retrieval concerns access to past information; memory in this framing also concerns interpretation and future behaviour. [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction) describes the capacity to change the system as experience accumulates. Memory helps useful changes remain available over time."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "Imagine a duplicate form introduced to meet a historical reporting requirement. With reliable structured data now available, the form may no longer be needed. If the original reporting purpose has survived, the team can test a simpler mechanism that retains the necessary information. If the purpose is unknown, eliminating the form may inadvertently remove a useful control."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "Memory should preserve context without treating every past decision as binding precedent. [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency) helps knowledge travel between people, while [Productive Friction](https://www.weundo.co/last-mile-knowledge/productive-friction) offers a way to examine which practices carry learning worth retaining. [Transformative Capability](https://www.weundo.co/last-mile-knowledge/transformative-capability) depends partly on being able to reuse experience and revise the system when conditions change. Retention and expiry must respect relevant obligations and risk."
+      ]
+    }
+  ],
+  "evidenceSummary": "Chapter 15 draws on practitioner examples and organisational-learning research about routines and durable carriers of knowledge. The selective-persistence framing extends this lineage; it is not an independent empirical test of an optimal memory architecture.",
+  "sourceLabel": "Source: The Last Mile of AI, Chapter 15",
+  "furtherReading": [],
+  "diagram": {
+    "url": "assets/organisational-memory.png",
+    "alt": "Repeating a retained rule is contrasted with retaining its rationale, testing the underlying assumption and deciding whether to keep, change or retire it.",
+    "description": "Useful memory preserves enough reasoning to reconsider a rule or mechanism in context. Selective persistence can mean keeping, changing or retiring a practice."
+  },
+  "citation": "UN/DO (2026). Organisational Memory. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/organisational-memory"
+}

@@ -8,7 +8,7 @@ A concise, citable reference collection for the concepts developed in *The Last 
 
 ## Current release
 
-Dataset version: **0.1.8**. Twenty knowledge articles. Release 0.1.8 adds five entries on meaning, judgement and diagnosis, reciprocal relationships, and updated publication metadata. The Concept Atlas is retained.
+Dataset version: **0.1.9**. Twenty-five knowledge articles. Release 0.1.9 completes the proposed 25-entry foundational corpus with five entries on the adaptive organisation. The Concept Atlas is retained.
 
 | Knowledge entry | Markdown | JSON | Canonical article |
 |---|---|---|---|
@@ -32,6 +32,11 @@ Dataset version: **0.1.8**. Twenty knowledge articles. Release 0.1.8 adds five e
 | Judgement in the Loop | [Read source](concepts/judgement-in-the-loop.md) | [Structured record](concepts/judgement-in-the-loop.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop) |
 | Outcome Before Use Case | [Read source](concepts/outcome-before-use-case.md) | [Structured record](concepts/outcome-before-use-case.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/outcome-before-use-case) |
 | Last Mile Diagnosis | [Read source](concepts/last-mile-diagnosis.md) | [Structured record](concepts/last-mile-diagnosis.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis) |
+| Premature Closure | [Read source](concepts/premature-closure.md) | [Structured record](concepts/premature-closure.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/premature-closure) |
+| Permission to Redesign | [Read source](concepts/permission-to-redesign.md) | [Structured record](concepts/permission-to-redesign.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/permission-to-redesign) |
+| Organisational Memory | [Read source](concepts/organisational-memory.md) | [Structured record](concepts/organisational-memory.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/organisational-memory) |
+| New Abundance, Old Constraints | [Read source](concepts/new-abundance-old-constraints.md) | [Structured record](concepts/new-abundance-old-constraints.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/new-abundance-old-constraints) |
+| Transformative Capability | [Read source](concepts/transformative-capability.md) | [Structured record](concepts/transformative-capability.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/transformative-capability) |
 
 ## Machine-readable datasets
 

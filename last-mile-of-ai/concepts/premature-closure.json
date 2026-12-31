@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "1.0",
+  "id": "premature-closure",
+  "type": "concept",
+  "name": "Premature Closure",
+  "subtitle": "When an answer looks complete before the organisation has understood the question.",
+  "short_description": "Plausible AI-generated answers can make unresolved questions less visible and lead teams to stop investigating too soon.",
+  "definition": "Premature Closure describes the organisational risk of treating a problem, question or decision as sufficiently resolved before the relevant assumptions and uncertainties have been examined. AI-generated artefacts can contribute to this risk by presenting the appearance of completeness early.",
+  "abstract": "The ability to generate persuasive material can compress the distance between a tentative premise and an apparently finished answer. Premature Closure distinguishes the appearance of resolution from the evidence and understanding needed to justify a consequential decision.",
+  "alternativeTerms": [],
+  "questions": [
+    "What uncertainty has actually been reduced by this answer?",
+    "Which assumptions would materially change the conclusion if wrong?",
+    "Does this artefact make unknowns visible or conceal them?",
+    "What is the smallest useful inquiry before committing?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "conceptual-cohesion",
+      "targetName": "Conceptual Cohesion",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/conceptual-cohesion",
+      "description": "Apparent resolution can conceal disagreements about the meanings and assumptions behind an artefact.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "proof-of-learning",
+      "targetName": "Proof of Learning",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/proof-of-learning",
+      "description": "A proof of learning can preserve a consequential unresolved question until evidence justifies commitment.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "judgement-in-the-loop",
+      "targetName": "Judgement in the Loop",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop",
+      "description": "Timely challenge can reveal unresolved assumptions before an apparently complete answer becomes a decision.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "productive-friction",
+      "targetName": "Productive Friction",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/productive-friction",
+      "description": "Inquiry and challenge can be useful friction when they make uncertainty visible.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "research",
+      "label": "Passi, Dhanorkar and Vorvoreanu (2024), Appropriate Reliance on Generative AI: Research Synthesis",
+      "sourceUrl": "https://www.microsoft.com/en-us/research/publication/appropriate-reliance-on-generative-ai-research-synthesis/",
+      "limitations": "Research synthesis on calibrated reliance, not a test of this particular organisational mechanism."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    },
+    {
+      "id": "before-the-answer-essay",
+      "title": "Before the Answer",
+      "url": "https://medium.com/the-last-mile-of-ai/before-the-answer-77dce91729c1"
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapter 5",
+      "chapterTitle": "Before the Answer"
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "UN/DO"
+    ],
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-31",
+    "lastReviewed": "2026-12-31"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/premature-closure",
+    "source": "https://medium.com/the-last-mile-of-ai/before-the-answer-77dce91729c1",
+    "markdown": "premature-closure.md",
+    "json": "premature-closure.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "An unfinished artefact often makes uncertainty visible. A convincing research report, strategy or requirements document can look ready for action even if important inputs have not been examined. The effort saved in producing the artefact may also remove cues that previously encouraged further inquiry.",
+        "Organisations frequently reward visible movement. If producing a proposal becomes easier than questioning its premise, teams may accumulate actions while the underlying problem remains poorly understood. The issue is not that AI output is always misleading; it is that a completed form and a resolved question are different achievements."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Before committing to a conclusion, distinguish what is known from what has been inferred. Identify the uncertainty that would most materially change the decision. Ask whether the output has reduced that uncertainty or merely made it less apparent."
+      ],
+      "bullets": [
+        "**Frame:** what is the real decision or outcome at stake?",
+        "**Challenge:** which assumptions are necessary for the answer to make sense?",
+        "**Evidence:** what observation would strengthen or undermine the proposed conclusion?"
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "paragraphs": [
+        "An early hypothesis can be useful without being a final answer. Premature closure concerns the decision to stop investigating, while [Conceptual Cohesion](https://www.weundo.co/last-mile-knowledge/conceptual-cohesion) concerns the shared understanding people have around their work. A [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning) can convert an important unresolved assumption into a testable question."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "Imagine a team generating a customer research summary before it has adequately defined whose needs matter. A coherent report may seem to remove the need for interviews, although the uncertainty about the customer has not changed. A constructive response would surface the missing definition and investigate the evidence needed before committing to the proposition."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "Not every routine answer needs prolonged inquiry. The degree of challenge should reflect consequence, uncertainty and reversibility. Use [Judgement in the Loop](https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop) to intervene before commitment where appropriate, and recognise [Productive Friction](https://www.weundo.co/last-mile-knowledge/productive-friction) when questioning is doing useful work. A good stopping rule is explicit about which uncertainty remains and why the decision can reasonably proceed."
+      ]
+    }
+  ],
+  "evidenceSummary": "The book and related essay develop premature closure as an organisational interpretation of AI-assisted knowledge work. Research on appropriate reliance provides supporting context for the narrower risk of over-reliance; it does not establish a general causal effect on organisational decisions.",
+  "sourceLabel": "Related UN/DO essay: Before the Answer",
+  "furtherReading": [],
+  "diagram": {
+    "url": "assets/premature-closure.png",
+    "alt": "A polished answer leading to apparent closure is contrasted with a process that challenges assumptions, gathers evidence and revisits the question before deciding.",
+    "description": "A plausible answer can make an unresolved question look closed. The alternative is to preserve consequential uncertainty and use evidence to inform the decision; both paths are illustrative."
+  },
+  "citation": "UN/DO (2026). Premature Closure. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/premature-closure"
+}

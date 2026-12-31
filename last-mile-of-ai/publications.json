@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.8",
+  "datasetVersion": "0.1.9",
   "publisher": "UN/DO",
   "licence": "CC BY-NC-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -151,6 +151,12 @@
       "id": "diagnosing-last-mile-essay",
       "title": "Diagnosing the Last Mile",
       "url": "https://medium.com/the-last-mile-of-ai/diagnosing-the-last-mile-04279ab4d93c",
+      "type": "essay"
+    },
+    {
+      "id": "before-the-answer-essay",
+      "title": "Before the Answer",
+      "url": "https://medium.com/the-last-mile-of-ai/before-the-answer-77dce91729c1",
       "type": "essay"
     }
   ],

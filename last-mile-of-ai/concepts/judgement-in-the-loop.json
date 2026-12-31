@@ -46,6 +46,16 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "premature-closure",
+      "targetName": "Premature Closure",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/premature-closure",
+      "description": "Timely challenge can reveal unresolved assumptions before an apparently complete answer becomes a decision.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

@@ -95,6 +95,26 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "premature-closure",
+      "targetName": "Premature Closure",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/premature-closure",
+      "description": "A proof of learning can preserve a consequential unresolved question until evidence justifies commitment.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "transformative-capability",
+      "targetName": "Transformative Capability",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/transformative-capability",
+      "description": "Evidence-generating inquiry helps determine which adaptive changes deserve commitment.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

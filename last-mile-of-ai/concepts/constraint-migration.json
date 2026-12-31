@@ -114,6 +114,16 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "new-abundance-old-constraints",
+      "targetName": "New Abundance, Old Constraints",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/new-abundance-old-constraints",
+      "description": "A change in capability may make an inherited organisational limitation more consequential.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

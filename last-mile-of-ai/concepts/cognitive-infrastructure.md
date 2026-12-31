@@ -83,6 +83,8 @@ Four interacting design dimensions of the UN/DO Cognitive Infrastructure framewo
 - [Architecture of Attention](https://www.weundo.co/last-mile-knowledge/architecture-of-attention)
 - [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction)
 - [Organisational Ontology](https://www.weundo.co/last-mile-knowledge/organisational-ontology)
+- [New Abundance, Old Constraints](https://www.weundo.co/last-mile-knowledge/new-abundance-old-constraints)
+- [Transformative Capability](https://www.weundo.co/last-mile-knowledge/transformative-capability)
 
 ## Evidence and references
 

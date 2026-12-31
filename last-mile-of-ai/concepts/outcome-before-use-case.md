@@ -77,6 +77,7 @@ Start with the desired consequence and investigate the constraint before selecti
 - [The Last Mile of AI](https://www.weundo.co/last-mile-knowledge/last-mile-of-ai)
 - [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning)
 - [Last Mile Diagnosis](https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis)
+- [Permission to Redesign](https://www.weundo.co/last-mile-knowledge/permission-to-redesign)
 
 ## Evidence and references
 

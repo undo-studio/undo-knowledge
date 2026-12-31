@@ -75,6 +75,7 @@ Meaningful judgement may need to occur before final approval, with the possibili
 - [Cognitive Choreography](https://www.weundo.co/last-mile-knowledge/cognitive-choreography)
 - [Architecture of Attention](https://www.weundo.co/last-mile-knowledge/architecture-of-attention)
 - [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority)
+- [Premature Closure](https://www.weundo.co/last-mile-knowledge/premature-closure)
 
 ## Evidence and references
 

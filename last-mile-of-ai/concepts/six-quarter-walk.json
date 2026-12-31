@@ -54,6 +54,16 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "transformative-capability",
+      "targetName": "Transformative Capability",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/transformative-capability",
+      "description": "A flexible learning cadence can support adaptation as new constraints and evidence emerge.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

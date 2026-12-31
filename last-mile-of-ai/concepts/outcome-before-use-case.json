@@ -56,6 +56,16 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "permission-to-redesign",
+      "targetName": "Permission to Redesign",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/permission-to-redesign",
+      "description": "An intended outcome helps define which organisational changes the intervention may need permission to test.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

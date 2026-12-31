@@ -75,6 +75,7 @@ Follow the outcome through the system rather than assuming the technology is the
 - [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration)
 - [Intelonomics](https://www.weundo.co/last-mile-knowledge/intelonomics)
 - [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning)
+- [Permission to Redesign](https://www.weundo.co/last-mile-knowledge/permission-to-redesign)
 
 ## Evidence and references
 

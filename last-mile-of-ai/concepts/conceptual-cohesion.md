@@ -75,6 +75,7 @@ Artefact quality and conceptual cohesion are separate dimensions. A high-quality
 - [Organisational Ontology](https://www.weundo.co/last-mile-knowledge/organisational-ontology)
 - [Productive Friction](https://www.weundo.co/last-mile-knowledge/productive-friction)
 - [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency)
+- [Premature Closure](https://www.weundo.co/last-mile-knowledge/premature-closure)
 
 ## Evidence and references
 

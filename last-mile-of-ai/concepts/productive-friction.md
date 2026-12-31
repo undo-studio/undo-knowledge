@@ -77,6 +77,8 @@ The comparison distinguishes effort that merely obstructs progress from effort t
 - [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput)
 - [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency)
 - [Conceptual Cohesion](https://www.weundo.co/last-mile-knowledge/conceptual-cohesion)
+- [Premature Closure](https://www.weundo.co/last-mile-knowledge/premature-closure)
+- [Organisational Memory](https://www.weundo.co/last-mile-knowledge/organisational-memory)
 
 ## Evidence and references
 

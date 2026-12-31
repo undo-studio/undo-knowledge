@@ -81,6 +81,7 @@ The upstream decision or policy influences the downstream result. When the team 
 - [Architecture of Attention](https://www.weundo.co/last-mile-knowledge/architecture-of-attention)
 - [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction)
 - [Judgement in the Loop](https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop)
+- [Permission to Redesign](https://www.weundo.co/last-mile-knowledge/permission-to-redesign)
 
 ## Evidence and references
 

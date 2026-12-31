@@ -114,6 +114,26 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "new-abundance-old-constraints",
+      "targetName": "New Abundance, Old Constraints",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/new-abundance-old-constraints",
+      "description": "The conditions shaping organisational intelligence can remain rooted in older constraints even when tools improve.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "transformative-capability",
+      "targetName": "Transformative Capability",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/transformative-capability",
+      "description": "The conditions governing organisational intelligence must be capable of deliberate revision over time.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

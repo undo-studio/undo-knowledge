@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "1.0",
+  "id": "new-abundance-old-constraints",
+  "type": "principle",
+  "name": "New Abundance, Old Constraints",
+  "subtitle": "Recognising structures designed around earlier scarcities when intelligence becomes easier to produce.",
+  "short_description": "New intelligence can enter organisations whose approvals, incentives and attention structures still reflect the constraints of an earlier era.",
+  "definition": "New Abundance, Old Constraints describes the condition in which a newly abundant capability enters an organisation whose structures, practices and assumptions were shaped by historically different constraints. The principle is to reconsider those structures in light of their functions and present conditions.",
+  "abstract": "AI can make useful cognitive production cheaper without automatically changing the arrangements that determine whether intelligence becomes consequential. The resulting mismatch may expose existing bottlenecks or create new ones. Redesign begins by understanding why a mechanism exists, not by assuming it is obsolete.",
+  "alternativeTerms": [
+    "New abundance inside old constraints"
+  ],
+  "questions": [
+    "Which inherited arrangement is shaped by a scarcity that may have changed?",
+    "What useful function does that arrangement still carry?",
+    "What has become more abundant, and where does it now get stuck?",
+    "What change would preserve the useful function while addressing the current constraint?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "abundant-intelligence",
+      "targetName": "Abundant Intelligence",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/abundant-intelligence",
+      "description": "New cognitive abundance can enter arrangements designed around historically scarce intelligence.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "constraint-migration",
+      "targetName": "Constraint Migration",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
+      "description": "A change in capability may make an inherited organisational limitation more consequential.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-infrastructure",
+      "targetName": "Cognitive Infrastructure",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
+      "description": "The conditions shaping organisational intelligence can remain rooted in older constraints even when tools improve.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "permission-to-redesign",
+      "targetName": "Permission to Redesign",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/permission-to-redesign",
+      "description": "Reconsidering inherited mechanisms may require authorisation beyond the original technology mandate.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "transformative-capability",
+      "targetName": "Transformative Capability",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/transformative-capability",
+      "description": "The ability to redesign in response to changing scarcity is an application of transformative capability.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "conceptualLineage",
+      "label": "Galbraith (1974), Organization Design: An Information Processing View",
+      "sourceUrl": "https://doi.org/10.1287/inte.4.3.28",
+      "limitations": "Describes information-processing requirements and organisational design; not AI-specific."
+    },
+    {
+      "type": "conceptualLineage",
+      "label": "Brynjolfsson, Hitt and Yang (2002), Intangible Assets: Computers and Organizational Capital",
+      "sourceUrl": "https://doi.org/10.1353/eca.2002.0003",
+      "limitations": "Supports the relevance of organisational complements; not a test of the proposed principle."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapters 1 and 16; Conclusion",
+      "chapterTitle": "The Answer Is Becoming the Easy Part; Cognitive Infrastructure; The More Intelligent Organisation"
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "UN/DO"
+    ],
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-31",
+    "lastReviewed": "2026-12-31"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/new-abundance-old-constraints",
+    "source": "https://www.weundo.co/last-mile-of-ai",
+    "markdown": "new-abundance-old-constraints.md",
+    "json": "new-abundance-old-constraints.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Organisations accumulate processes, divisions of work and decision structures in response to real historical problems. Some arrangements once helped manage scarce expertise, expensive communication or limited access to information. A change in technology can alter those conditions faster than the surrounding arrangements adapt.",
+        "Introducing AI into the inherited system may produce more options, analyses and recommendations while the same approvals, incentives or attention limits continue to govern progress. The organisation gains capability but may not yet gain the ability to turn it into consequence."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Investigate a particular outcome and the mechanisms shaping its passage through the organisation. Ask what historical condition each mechanism addressed and whether that condition still applies. Then look for the current limitation rather than assuming that the old one remains decisive."
+      ],
+      "bullets": [
+        "**Original function:** what scarcity, risk or coordination problem did this structure address?",
+        "**Changed condition:** what has become easier, cheaper or more available?",
+        "**Current constraint:** what now limits meaningful progress?"
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "paragraphs": [
+        "[Abundant Intelligence](https://www.weundo.co/last-mile-knowledge/abundant-intelligence) describes the changing supply of useful cognitive capability. [Constraint Migration](https://www.weundo.co/last-mile-knowledge/constraint-migration) explains why another limiting condition may become more consequential when one weakens. This principle focuses attention on the mismatch between the new capability and the inherited arrangements in which it operates."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "A team that previously relied on a small group of specialists can now produce many plausible analyses. The old committee structure may become overloaded if all the additional material still requires review. Yet the committee may also provide valuable coordination and assurance. The design question is how to retain those functions while changing the mechanism where appropriate."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "Use [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure) to examine how decisions, attention and learning are arranged. [Permission to Redesign](https://www.weundo.co/last-mile-knowledge/permission-to-redesign) clarifies whether the mandate can reach the relevant conditions. Distinguish useful control from obsolete procedure; not every historical constraint has disappeared, and not every new capability is reliable. The appropriate response may be addition, subtraction or preservation, depending on evidence."
+      ]
+    }
+  ],
+  "evidenceSummary": "The principle synthesises the book’s account of changing intelligence economics and organisational design. Research on organisational information processing and complementary organisational assets provides intellectual lineage; it does not establish that inherited controls are generally obsolete.",
+  "sourceLabel": "Source: The Last Mile of AI, Chapters 1 and 16 and Conclusion",
+  "furtherReading": [],
+  "diagram": {
+    "url": "assets/new-abundance-old-constraints.png",
+    "alt": "An abundant flow of intelligence narrows through existing approvals, incentives and attention structures before reaching the outcome.",
+    "description": "Where inherited arrangements remain the binding constraint, a larger supply of intelligence need not produce a proportionate change in outcomes. This is an illustrative possibility, not a claim that all such arrangements are restrictive."
+  },
+  "citation": "UN/DO (2026). New Abundance, Old Constraints. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/new-abundance-old-constraints"
+}

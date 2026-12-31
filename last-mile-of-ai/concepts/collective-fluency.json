@@ -114,6 +114,16 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "organisational-memory",
+      "targetName": "Organisational Memory",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/organisational-memory",
+      "description": "Collective learning depends partly on experience being available to people beyond its original holders.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

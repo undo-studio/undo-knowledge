@@ -84,6 +84,26 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "organisational-memory",
+      "targetName": "Organisational Memory",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/organisational-memory",
+      "description": "Correction modifies future work; memory helps useful modifications persist and remain open to review.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "transformative-capability",
+      "targetName": "Transformative Capability",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/transformative-capability",
+      "description": "Continuous correction is a mechanism through which adaptive capacity becomes visible in future behaviour.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "1.0",
+  "id": "permission-to-redesign",
+  "type": "principle",
+  "name": "Permission to Redesign",
+  "subtitle": "Distinguishing permission to deploy a tool from authority to change the system.",
+  "short_description": "Permission to use AI does not necessarily authorise teams to change the policies, incentives or decision rights that limit its value.",
+  "definition": "Permission to Redesign is the principle that an AI intervention should have a mandate commensurate with the organisational conditions it may need to change. Authorisation to introduce technology or improve a task does not automatically include authority to alter the wider system.",
+  "abstract": "AI can reveal a constraint outside the operational scope of a pilot. When that constraint concerns governance, commercial design or decision rights, acting on the insight may require a different authorisation. This principle makes the scope of permission part of transformation design.",
+  "alternativeTerms": [],
+  "questions": [
+    "What is the current mandate, and what is explicitly outside it?",
+    "Which limitation cannot be addressed within the existing permission?",
+    "Who has authority over the conditions that shape this outcome?",
+    "What bounded test or evidence would justify broader authorisation?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "accountability-and-authority",
+      "targetName": "Accountability & Authority",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority",
+      "description": "A mandate to redesign connects responsibility to authority over the conditions producing an outcome.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "last-mile-diagnosis",
+      "targetName": "Last Mile Diagnosis",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis",
+      "description": "Diagnosis can reveal constraints outside the authorised scope of a technical intervention.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "outcome-before-use-case",
+      "targetName": "Outcome Before Use Case",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-before-use-case",
+      "description": "An intended outcome helps define which organisational changes the intervention may need permission to test.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "new-abundance-old-constraints",
+      "targetName": "New Abundance, Old Constraints",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/new-abundance-old-constraints",
+      "description": "Reconsidering inherited mechanisms may require authorisation beyond the original technology mandate.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "conceptualLineage",
+      "label": "Alonso, Dessein and Matouschek (2008), When Does Coordination Require Centralization?",
+      "sourceUrl": "https://doi.org/10.1257/aer.98.1.145",
+      "limitations": "Models trade-offs between local adaptation and coordination; not a test of this principle."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    },
+    {
+      "id": "accountability-and-authority-essay",
+      "title": "Who Owns the Last Mile?",
+      "url": "https://medium.com/the-last-mile-of-ai/who-owns-the-last-mile-0958ac622fea"
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapter 8",
+      "chapterTitle": "Accountability Is Not Authority"
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "UN/DO"
+    ],
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-31",
+    "lastReviewed": "2026-12-31"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/permission-to-redesign",
+    "source": "https://medium.com/the-last-mile-of-ai/who-owns-the-last-mile-0958ac622fea",
+    "markdown": "permission-to-redesign.md",
+    "json": "permission-to-redesign.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "An initiative can be authorised to automate a process while the process itself is treated as fixed. A successful intervention might expose a limitation elsewhere, such as a policy that prevents decisions moving, an incentive that rewards local activity or a commercial arrangement that creates unnecessary complexity.",
+        "The team may be both technically capable of demonstrating the issue and accountable for the result. Yet its mandate may not reach the conditions creating the issue. Another round of automation could then improve the team’s local work without changing the organisational outcome."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Treat permission as a design question. Establish which conditions the team can legitimately alter, what needs approval and how evidence about a wider constraint can be brought to the people able to act."
+      ],
+      "bullets": [
+        "**Scope:** which tasks, processes and organisational arrangements are within the mandate?",
+        "**Consequence:** which boundary becomes relevant when evidence points to a constraint outside that scope?",
+        "**Authorisation:** who can approve a bounded test or change, and what evidence would justify it?"
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "paragraphs": [
+        "[Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority) distinguishes responsibility for an outcome from the ability to change its causes. Permission to redesign applies that distinction to the mandate of an intervention. It is not a licence to bypass controls or assume that local teams should always decide."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "Consider a team using AI to process bespoke orders faster. It discovers that many delays arise from variations agreed upstream. The team can improve processing but cannot alter the commercial terms. An appropriately authorised inquiry might test whether different arrangements improve the outcome while preserving valuable flexibility. The claim remains provisional until tested."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "Let [Last Mile Diagnosis](https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis) guide which permission matters and [Outcome Before Use Case](https://www.weundo.co/last-mile-knowledge/outcome-before-use-case) clarify why it is needed. A change in scope should be proportionate to consequence, risk and evidence. Some controls legitimately protect wider coordination or safety. The aim is to make a relevant change possible through accountable authorisation, not to remove governance indiscriminately."
+      ]
+    }
+  ],
+  "evidenceSummary": "The book’s Chapter 8 and related essay develop the mandate distinction through practitioner cases. Organisational-economics research on coordination and centralisation supplies intellectual lineage; it does not establish that broader delegation is universally preferable.",
+  "sourceLabel": "Related UN/DO essay: Who Owns the Last Mile?",
+  "furtherReading": [],
+  "diagram": {
+    "url": "assets/permission-to-redesign.png",
+    "alt": "Faster work sits inside a technology-use mandate, while changes to decision rights, incentives and policy sit outside that boundary and require further permission.",
+    "description": "A technology mandate may not reach the organisational conditions shaping its value. The wider boundary represents authorised redesign, not bypassing the existing controls."
+  },
+  "citation": "UN/DO (2026). Permission to Redesign. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/permission-to-redesign"
+}

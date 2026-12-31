@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.8",
+  "datasetVersion": "0.1.9",
   "publisher": "UN/DO",
   "title": "The Last Mile of AI Knowledge Base",
   "language": "en-GB",
@@ -229,6 +229,61 @@
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis",
       "markdown": "concepts/last-mile-diagnosis.md",
       "record": "concepts/last-mile-diagnosis.json"
+    },
+    {
+      "id": "premature-closure",
+      "name": "Premature Closure",
+      "type": "concept",
+      "definition": "Premature Closure describes the organisational risk of treating a problem, question or decision as sufficiently resolved before the relevant assumptions and uncertainties have been examined. AI-generated artefacts can contribute to this risk by presenting the appearance of completeness early.",
+      "short_description": "Plausible AI-generated answers can make unresolved questions less visible and lead teams to stop investigating too soon.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/premature-closure",
+      "markdown": "concepts/premature-closure.md",
+      "record": "concepts/premature-closure.json"
+    },
+    {
+      "id": "permission-to-redesign",
+      "name": "Permission to Redesign",
+      "type": "principle",
+      "definition": "Permission to Redesign is the principle that an AI intervention should have a mandate commensurate with the organisational conditions it may need to change. Authorisation to introduce technology or improve a task does not automatically include authority to alter the wider system.",
+      "short_description": "Permission to use AI does not necessarily authorise teams to change the policies, incentives or decision rights that limit its value.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/permission-to-redesign",
+      "markdown": "concepts/permission-to-redesign.md",
+      "record": "concepts/permission-to-redesign.json"
+    },
+    {
+      "id": "organisational-memory",
+      "name": "Organisational Memory",
+      "type": "concept",
+      "definition": "Organisational Memory is the capacity of an organisation to retain, transmit and use relevant experience in future decisions and work. In the Last Mile framing, this requires preserving enough reasoning and context to assess whether a lesson, rule or precedent should still apply.",
+      "short_description": "Organisational memory preserves the reasoning behind decisions and embeds useful lessons in future work, while allowing obsolete assumptions to expire.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/organisational-memory",
+      "markdown": "concepts/organisational-memory.md",
+      "record": "concepts/organisational-memory.json"
+    },
+    {
+      "id": "new-abundance-old-constraints",
+      "name": "New Abundance, Old Constraints",
+      "type": "principle",
+      "definition": "New Abundance, Old Constraints describes the condition in which a newly abundant capability enters an organisation whose structures, practices and assumptions were shaped by historically different constraints. The principle is to reconsider those structures in light of their functions and present conditions.",
+      "short_description": "New intelligence can enter organisations whose approvals, incentives and attention structures still reflect the constraints of an earlier era.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/new-abundance-old-constraints",
+      "markdown": "concepts/new-abundance-old-constraints.md",
+      "record": "concepts/new-abundance-old-constraints.json"
+    },
+    {
+      "id": "transformative-capability",
+      "name": "Transformative Capability",
+      "type": "concept",
+      "definition": "Transformative Capability is the organisational capacity to recognise when the conditions governing its intelligence and action no longer fit, learn what needs to change, and alter those conditions without depending on a separate transformation programme each time.",
+      "short_description": "The capacity to notice when organisational conditions no longer fit, learn what needs to change and alter them continuously.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/transformative-capability",
+      "markdown": "concepts/transformative-capability.md",
+      "record": "concepts/transformative-capability.json"
     }
   ],
   "referencedResources": [],

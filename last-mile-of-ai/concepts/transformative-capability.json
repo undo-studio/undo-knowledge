@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "1.0",
+  "id": "transformative-capability",
+  "type": "concept",
+  "name": "Transformative Capability",
+  "subtitle": "Becoming able to continually reconsider and redesign the conditions for organisational intelligence.",
+  "short_description": "The capacity to notice when organisational conditions no longer fit, learn what needs to change and alter them continuously.",
+  "definition": "Transformative Capability is the organisational capacity to recognise when the conditions governing its intelligence and action no longer fit, learn what needs to change, and alter those conditions without depending on a separate transformation programme each time.",
+  "abstract": "The Last Mile of AI concludes by shifting the ambition from a finished AI-enabled operating model to an organisation capable of discovering what it needs to become next. Transformative Capability connects changing constraints, deliberate redesign and durable mechanisms for learning.",
+  "alternativeTerms": [],
+  "questions": [
+    "How does the organisation recognise when its arrangements no longer fit?",
+    "Can new evidence materially change the way the system works?",
+    "What capability remains when the current transformation programme ends?",
+    "Which conditions support adaptive change without undermining stability or accountability?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "organisational-memory",
+      "targetName": "Organisational Memory",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/organisational-memory",
+      "description": "Adaptive organisations need to carry useful lessons forward while revising assumptions that no longer apply.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-infrastructure",
+      "targetName": "Cognitive Infrastructure",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
+      "description": "The conditions governing organisational intelligence must be capable of deliberate revision over time.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "continuous-correction",
+      "targetName": "Continuous Correction",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/continuous-correction",
+      "description": "Continuous correction is a mechanism through which adaptive capacity becomes visible in future behaviour.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "six-quarter-walk",
+      "targetName": "The Six-Quarter Walk",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/six-quarter-walk",
+      "description": "A flexible learning cadence can support adaptation as new constraints and evidence emerge.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "proof-of-learning",
+      "targetName": "Proof of Learning",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/proof-of-learning",
+      "description": "Evidence-generating inquiry helps determine which adaptive changes deserve commitment.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "new-abundance-old-constraints",
+      "targetName": "New Abundance, Old Constraints",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/new-abundance-old-constraints",
+      "description": "The ability to redesign in response to changing scarcity is an application of transformative capability.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "conceptualLineage",
+      "label": "Easterby-Smith, Lyles and Peteraf (2009), Dynamic Capabilities: Current Debates and Future Directions",
+      "sourceUrl": "https://doi.org/10.1111/j.1467-8551.2008.00609.x",
+      "limitations": "Research lineage on organisational adaptation; not a validation of the proposed Last Mile concept."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Conclusion",
+      "chapterTitle": "The More Intelligent Organisation"
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "UN/DO"
+    ],
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-31",
+    "lastReviewed": "2026-12-31"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/transformative-capability",
+    "source": "https://www.weundo.co/last-mile-of-ai",
+    "markdown": "transformative-capability.md",
+    "json": "transformative-capability.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Transformation is often conceived as reaching a specified future state. That approach is useful when the desired state and route are sufficiently stable. But evolving capabilities, customer expectations and organisational experience can change the conditions that made a target operating model sensible.",
+        "A better immediate configuration can matter greatly without remaining appropriate indefinitely. The more enduring capability is the organisation’s ability to recognise a mismatch and learn how to respond, rather than waiting for an exceptional intervention to redesign its work."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Transformative capability involves a repeating capacity for inquiry and change. It depends on signals reaching people who can interpret them, evidence informing a decision and the resulting change becoming part of the system."
+      ],
+      "bullets": [
+        "**Notice:** recognise changes in outcomes, constraints or relevant conditions.",
+        "**Learn:** investigate plausible explanations and consequential uncertainties.",
+        "**Redesign:** authorise and test changes to the arrangements shaping the outcome.",
+        "**Reassess:** observe what changed, retain useful experience and reconsider the next problem."
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "paragraphs": [
+        "Transformation is an episode of change; transformative capability concerns the ability to change appropriately over time. [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure) provides the conditions through which an organisation thinks and acts. [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction) describes how experience can modify those conditions, while [Organisational Memory](https://www.weundo.co/last-mile-knowledge/organisational-memory) supports their continuity and review."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "Suppose a team improves how AI-generated insights reach decision-makers and discovers that its next constraint is the ability to test recommendations. Rather than treat this as evidence that the earlier change failed, it investigates the new limitation and considers an appropriately authorised response. The programme’s initial deliverable becomes a starting point for learning, rather than its final measure of value."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "[The Six-Quarter Walk](https://www.weundo.co/last-mile-knowledge/six-quarter-walk) offers a cadence for acting under uncertainty, while [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning) helps determine what deserves commitment. Change itself is not the outcome, and continuous redesign should not mean perpetual disruption. The aim is to retain what works, revise what no longer fits and build the ability to make those judgements responsibly."
+      ]
+    }
+  ],
+  "evidenceSummary": "The formulation is the book’s culminating conceptual proposition. Dynamic-capabilities research provides related intellectual lineage, rather than evidence that the book’s specific formulation or an associated maturity measure has been empirically validated.",
+  "sourceLabel": "Source: The Last Mile of AI, Conclusion",
+  "furtherReading": [],
+  "diagram": {
+    "url": "assets/transformative-capability.png",
+    "alt": "A repeating cycle of noticing, learning, redesigning and reassessing surrounds organisational intelligence.",
+    "description": "Transformative capability is a continuing capacity to recognise changing conditions, learn and make responsible changes. The cycle is illustrative, not a prescriptive process or maturity model."
+  },
+  "citation": "UN/DO (2026). Transformative Capability. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/transformative-capability"
+}

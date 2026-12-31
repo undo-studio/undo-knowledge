@@ -6,22 +6,46 @@
     {
       "id": "changing-conditions",
       "name": "Changing conditions",
-      "members": ["abundant-intelligence", "intelonomics", "constraint-migration"]
+      "members": [
+        "abundant-intelligence",
+        "intelonomics",
+        "constraint-migration"
+      ]
     },
     {
       "id": "organisational-challenge",
       "name": "Organisational challenge",
-      "members": ["last-mile-of-ai", "outcome-throughput", "accountability-and-authority"]
+      "members": [
+        "last-mile-of-ai",
+        "outcome-throughput",
+        "accountability-and-authority",
+        "organisational-ontology",
+        "last-mile-diagnosis"
+      ]
     },
     {
       "id": "design-response",
       "name": "Design response",
-      "members": ["cognitive-infrastructure", "cognitive-role", "cognitive-choreography", "architecture-of-attention", "productive-friction"]
+      "members": [
+        "cognitive-infrastructure",
+        "cognitive-role",
+        "cognitive-choreography",
+        "architecture-of-attention",
+        "productive-friction",
+        "judgement-in-the-loop",
+        "outcome-before-use-case"
+      ]
     },
     {
       "id": "capacity-to-evolve",
       "name": "Capacity to evolve",
-      "members": ["collective-fluency", "proof-of-learning", "six-quarter-walk", "continuous-correction"]
+      "members": [
+        "collective-fluency",
+        "proof-of-learning",
+        "six-quarter-walk",
+        "continuous-correction",
+        "conceptual-cohesion"
+      ]
     }
   ]
 }

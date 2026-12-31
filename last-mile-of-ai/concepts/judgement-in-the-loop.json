@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "1.0",
+  "id": "judgement-in-the-loop",
+  "type": "principle",
+  "name": "Judgement in the Loop",
+  "subtitle": "Designing for meaningful judgement rather than nominal human involvement.",
+  "short_description": "A human approval step is valuable only when the person can recognise consequential uncertainty and meaningfully influence what happens next.",
+  "definition": "Judgement in the Loop is the principle that human or machine involvement should be designed around the cognitive work required to recognise, challenge and resolve consequential uncertainty. A human checkpoint alone does not establish that effective judgement is occurring.",
+  "abstract": "As AI expands the ability to produce plausible output, the ability to evaluate that output may not expand at the same rate. Judgement in the Loop asks where challenge belongs, what makes it effective and when a process should continue, pause or return responsibility to a person.",
+  "alternativeTerms": [
+    "Judgment in the Loop"
+  ],
+  "questions": [
+    "Which judgement could change the outcome, rather than simply check the output?",
+    "Does the reviewer have the context, time and expertise needed?",
+    "When should uncertainty cause work to pause or return to an earlier stage?",
+    "Who can actually change the decision after an issue is recognised?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-choreography",
+      "targetName": "Cognitive Choreography",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-choreography",
+      "description": "Effective judgement depends on where and how cognitive responsibilities are arranged.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "architecture-of-attention",
+      "targetName": "Architecture of Attention",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/architecture-of-attention",
+      "description": "Meaningful intervention requires allocating the right attention to consequential uncertainty.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "accountability-and-authority",
+      "targetName": "Accountability & Authority",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority",
+      "description": "Recognising uncertainty is useful only when someone can act on it or escalate it.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "research",
+      "label": "Passi, Dhanorkar and Vorvoreanu (2024), Appropriate Reliance on Generative AI: Research Synthesis",
+      "sourceUrl": "https://www.microsoft.com/en-us/research/publication/appropriate-reliance-on-generative-ai-research-synthesis/",
+      "limitations": "Research synthesis about calibrated reliance; not a test of this particular principle."
+    },
+    {
+      "type": "conceptualLineage",
+      "label": "Toyota Production System",
+      "sourceUrl": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+      "limitations": "Historical analogy for exposing abnormalities and enabling interruption; not AI-specific causal evidence."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    },
+    {
+      "id": "andon-cord-essay",
+      "title": "Does AI need an Andon Cord?",
+      "url": "https://medium.com/the-last-mile-of-ai/does-ai-need-an-andon-cord-875e9b23e327"
+    },
+    {
+      "id": "cognitive-role-essay",
+      "title": "Designing the Cognitive Role of AI",
+      "url": "https://medium.com/the-last-mile-of-ai/designing-the-cognitive-role-of-ai-e5e36d0db62d"
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapter 7",
+      "chapterTitle": "Human in the Loop Is Not Judgement in the Loop"
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "UN/DO"
+    ],
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-31",
+    "lastReviewed": "2026-12-31"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop",
+    "source": "https://medium.com/the-last-mile-of-ai/does-ai-need-an-andon-cord-875e9b23e327",
+    "markdown": "judgement-in-the-loop.md",
+    "json": "judgement-in-the-loop.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "A review process may contain a person at every formal approval point and still fail to expose the assumptions that shaped the work. Reviewers may have too little context, too little time or insufficient expertise to identify the consequential problem. Their presence can become a proxy for a capability the process does not actually contain.",
+        "The opportunity is to place useful judgement at the point when it can still change the direction of work. Sometimes that means earlier challenge, rather than another inspection at the end."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Identify the decisions and uncertainties that could materially affect the outcome. Ask what kind of judgement is needed, which participant can supply it and whether they can influence the next action."
+      ],
+      "bullets": [
+        "**Context:** does the reviewer understand the purpose and assumptions?",
+        "**Capability:** can they recognise when the output or framing deserves challenge?",
+        "**Agency:** can they pause, redirect or escalate the work in practice?"
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "paragraphs": [
+        "Human in the loop describes participation; judgement in the loop describes a function. AI may contribute by surfacing contradictions or missing evidence, without being authorised to make the consequential decision. [Cognitive Choreography](https://www.weundo.co/last-mile-knowledge/cognitive-choreography) concerns the arrangement of these contributions across work; [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority) concerns the right to act on them."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "Imagine an AI-assisted research guide. A final reviewer can check spelling and the quality of individual questions, yet never see that the investigation addresses the wrong decision. Earlier scrutiny of the purpose and uncertainty may be more useful. For a routine, bounded formatting task, extensive human review may instead produce little additional value."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "Match the degree and timing of intervention to consequence, uncertainty and reversibility. Use [Architecture of Attention](https://www.weundo.co/last-mile-knowledge/architecture-of-attention) to avoid sending every routine output to scarce experts. Different domains have different oversight obligations, and escalation is not a substitute for domain-specific governance. The goal is effective judgement, not maximum autonomy or maximum human involvement."
+      ]
+    }
+  ],
+  "evidenceSummary": "The book develops the principle from practitioner observations, research on appropriate human–AI reliance and the historical example of Toyota’s interruption mechanism. These sources motivate designing for effective review; they do not establish a universal allocation of judgement.",
+  "sourceLabel": "Related UN/DO essay: Does AI need an Andon Cord?",
+  "furtherReading": [],
+  "diagram": {
+    "url": "assets/judgement-in-the-loop.png",
+    "alt": "A final approval checkpoint contrasted with an arrangement that challenges assumptions earlier, allows reconsideration and then supports a decision.",
+    "description": "Meaningful judgement may need to occur before final approval, with the possibility of revisiting earlier assumptions. The lanes are illustrative rather than a prescribed workflow."
+  },
+  "citation": "UN/DO (2026). Judgement in the Loop. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop"
+}

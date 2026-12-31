@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "1.0",
+  "id": "outcome-before-use-case",
+  "type": "principle",
+  "name": "Outcome Before Use Case",
+  "subtitle": "Keeping the intended consequence firm while the choice of intervention remains open.",
+  "short_description": "Start with the consequence that matters and the constraint on it, not the AI capability or task you plan to deploy.",
+  "definition": "Outcome Before Use Case is the principle of defining the organisational consequence an intervention should improve, investigating what currently limits that consequence, and choosing an intervention in response rather than presupposing an AI solution.",
+  "abstract": "Use-case-led transformation can improve an available task without improving the outcome that matters. An outcome-first approach holds the intended change steady while keeping the means provisional. AI may be central to the intervention, or the relevant constraint may sit elsewhere.",
+  "alternativeTerms": [
+    "Outcome-first transformation"
+  ],
+  "questions": [
+    "What consequence would justify this intervention, and for whom?",
+    "Which task outputs or metrics might misrepresent that consequence?",
+    "What evidence suggests the proposed intervention addresses the constraint?",
+    "What would we choose if AI were not the predetermined answer?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "outcome-throughput",
+      "targetName": "Outcome Throughput",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
+      "description": "Outcome-led inquiry distinguishes local task speed from the rate of meaningful progress.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "last-mile-of-ai",
+      "targetName": "The Last Mile of AI",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-of-ai",
+      "description": "An intended consequence provides a starting point for tracing the Last Mile.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "proof-of-learning",
+      "targetName": "Proof of Learning",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/proof-of-learning",
+      "description": "The evidence needed to justify a proposed intervention follows from its desired consequence.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "last-mile-diagnosis",
+      "targetName": "Last Mile Diagnosis",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis",
+      "description": "An outcome provides the direction for diagnosis; diagnosis examines what currently limits it.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "conceptualLineage",
+      "label": "Galbraith (1974), Organization Design: An Information Processing View",
+      "sourceUrl": "https://doi.org/10.1287/inte.4.3.28",
+      "limitations": "Background on organisational information-processing requirements; not a test of the outcome-first principle."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    },
+    {
+      "id": "start-with-last-mile-essay",
+      "title": "Start with the Last Mile",
+      "url": "https://medium.com/the-last-mile-of-ai/start-with-the-last-mile-e30d4271f373"
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapter 9",
+      "chapterTitle": "Start with the Outcome"
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "UN/DO"
+    ],
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-31",
+    "lastReviewed": "2026-12-31"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/outcome-before-use-case",
+    "source": "https://medium.com/the-last-mile-of-ai/start-with-the-last-mile-e30d4271f373",
+    "markdown": "outcome-before-use-case.md",
+    "json": "outcome-before-use-case.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "Use cases are easy to list and compare. A team can describe an assistant, automation or new dashboard before agreeing what material consequence it should create. Once a solution has attracted investment and attention, its deployment can become the programme’s measure of success.",
+        "An outcome keeps a different question alive: what should become better for whom? It allows the technology to be selected or reconsidered according to its contribution to that change, rather than its ability to fit existing work."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Describe the intended consequence with enough specificity to orient a decision. Follow the work that produces it and consider where the outcome is currently constrained. Only then evaluate candidate interventions and the evidence required to justify them."
+      ],
+      "bullets": [
+        "**Consequence:** what should change, for whom and over what period?",
+        "**Constraint:** what currently prevents that change?",
+        "**Intervention:** which change is most likely to address that limitation?",
+        "**Evidence:** what would demonstrate that the consequence improved?"
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "paragraphs": [
+        "An outcome is not merely a KPI, an output or a deployment milestone. A metric can represent a consequence imperfectly, and the local task may not govern [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput). A use case remains useful as a description of a proposed intervention, rather than as the starting definition of value."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "Suppose a service team wants to automate responses to reduce handling time. The intended outcome may instead be fewer repeated customer contacts. Faster first replies can be useful if they help resolve problems, but could also leave customers needing another interaction. An outcome-first inquiry would test what limits resolution before committing to a specific assistant or workflow."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "Keep the outcome under review when evidence reveals trade-offs or changing priorities. [Last Mile Diagnosis](https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis) helps examine the constraint, while [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning) makes the next commitment conditional on what is learned. Where the capability, constraint and consequence are already well understood, a straightforward use case may be entirely appropriate."
+      ]
+    }
+  ],
+  "evidenceSummary": "The principle is grounded in practitioner synthesis in the book and related essay, with organisation-design literature providing broader lineage. The examples are illustrative; they do not prove that every outcome-first initiative outperforms every use-case-led one.",
+  "sourceLabel": "Related UN/DO essay: Start with the Last Mile",
+  "furtherReading": [],
+  "diagram": {
+    "url": "assets/outcome-before-use-case.png",
+    "alt": "A capability-led path from AI through task and output contrasted with an outcome-led path from consequence through constraint and intervention, with evidence feeding back.",
+    "description": "Start with the desired consequence and investigate the constraint before selecting an intervention. Evidence tests the connection between intervention and outcome; the diagram does not imply guaranteed progress."
+  },
+  "citation": "UN/DO (2026). Outcome Before Use Case. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/outcome-before-use-case"
+}

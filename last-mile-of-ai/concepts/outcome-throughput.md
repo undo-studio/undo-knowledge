@@ -87,6 +87,7 @@ A practitioner example compares the time required for research and analysis befo
 - [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority)
 - [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning)
 - [Productive Friction](https://www.weundo.co/last-mile-knowledge/productive-friction)
+- [Outcome Before Use Case](https://www.weundo.co/last-mile-knowledge/outcome-before-use-case)
 
 ## Evidence and references
 

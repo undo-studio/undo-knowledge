@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.7",
+  "datasetVersion": "0.1.8",
   "publisher": "UN/DO",
   "title": "The Last Mile of AI Knowledge Base",
   "language": "en-GB",
@@ -174,6 +174,61 @@
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/productive-friction",
       "markdown": "concepts/productive-friction.md",
       "record": "concepts/productive-friction.json"
+    },
+    {
+      "id": "organisational-ontology",
+      "name": "Organisational Ontology",
+      "type": "concept",
+      "definition": "Organisational Ontology is the set of concepts, meanings and assumptions through which an organisation describes what exists, what matters and what counts as a valid outcome. These meanings may be shared, contested or implicit.",
+      "short_description": "Shared organisational language can conceal different meanings, which AI may amplify rather than resolve.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/organisational-ontology",
+      "markdown": "concepts/organisational-ontology.md",
+      "record": "concepts/organisational-ontology.json"
+    },
+    {
+      "id": "conceptual-cohesion",
+      "name": "Conceptual Cohesion",
+      "type": "concept",
+      "definition": "Conceptual Cohesion is the degree to which people share enough understanding of the purpose, concepts and assumptions around a piece of work to interpret it and act together. It does not require identical views or agreement on every detail.",
+      "short_description": "A polished document can coexist with weak shared understanding; producing the artefact is not the same as building conceptual cohesion.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/conceptual-cohesion",
+      "markdown": "concepts/conceptual-cohesion.md",
+      "record": "concepts/conceptual-cohesion.json"
+    },
+    {
+      "id": "judgement-in-the-loop",
+      "name": "Judgement in the Loop",
+      "type": "principle",
+      "definition": "Judgement in the Loop is the principle that human or machine involvement should be designed around the cognitive work required to recognise, challenge and resolve consequential uncertainty. A human checkpoint alone does not establish that effective judgement is occurring.",
+      "short_description": "A human approval step is valuable only when the person can recognise consequential uncertainty and meaningfully influence what happens next.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop",
+      "markdown": "concepts/judgement-in-the-loop.md",
+      "record": "concepts/judgement-in-the-loop.json"
+    },
+    {
+      "id": "outcome-before-use-case",
+      "name": "Outcome Before Use Case",
+      "type": "principle",
+      "definition": "Outcome Before Use Case is the principle of defining the organisational consequence an intervention should improve, investigating what currently limits that consequence, and choosing an intervention in response rather than presupposing an AI solution.",
+      "short_description": "Start with the consequence that matters and the constraint on it, not the AI capability or task you plan to deploy.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/outcome-before-use-case",
+      "markdown": "concepts/outcome-before-use-case.md",
+      "record": "concepts/outcome-before-use-case.json"
+    },
+    {
+      "id": "last-mile-diagnosis",
+      "name": "Last Mile Diagnosis",
+      "type": "method",
+      "definition": "Last Mile Diagnosis is a hypothesis-led inquiry into why available intelligence is not becoming the intended organisational consequence. It traces work across functions, tests plausible limiting conditions and identifies evidence that could change the explanation.",
+      "short_description": "Follow an outcome through work, compare plausible constraints and use evidence to inform the next decision rather than assigning a maturity score.",
+      "version": "1.0",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis",
+      "markdown": "concepts/last-mile-diagnosis.md",
+      "record": "concepts/last-mile-diagnosis.json"
     }
   ],
   "referencedResources": [],

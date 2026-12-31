@@ -86,6 +86,7 @@ The three interconnected territories of AI transformation: the First Mile makes 
 - [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure)
 - [Abundant Intelligence](https://www.weundo.co/last-mile-knowledge/abundant-intelligence)
 - [The Six-Quarter Walk](https://www.weundo.co/last-mile-knowledge/six-quarter-walk)
+- [Outcome Before Use Case](https://www.weundo.co/last-mile-knowledge/outcome-before-use-case)
 
 ## Evidence and references
 

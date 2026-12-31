@@ -8,7 +8,7 @@ A concise, citable reference collection for the concepts developed in *The Last 
 
 ## Current release
 
-Dataset version: **0.1.7**. Fifteen knowledge articles. Release 0.1.7 adds the Concept Atlas; article content and related links are unchanged.
+Dataset version: **0.1.8**. Twenty knowledge articles. Release 0.1.8 adds five entries on meaning, judgement and diagnosis, reciprocal relationships, and updated publication metadata. The Concept Atlas is retained.
 
 | Knowledge entry | Markdown | JSON | Canonical article |
 |---|---|---|---|
@@ -27,6 +27,11 @@ Dataset version: **0.1.7**. Fifteen knowledge articles. Release 0.1.7 adds the C
 | Architecture of Attention | [Read source](concepts/architecture-of-attention.md) | [Structured record](concepts/architecture-of-attention.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/architecture-of-attention) |
 | Continuous Correction | [Read source](concepts/continuous-correction.md) | [Structured record](concepts/continuous-correction.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/continuous-correction) |
 | Productive Friction | [Read source](concepts/productive-friction.md) | [Structured record](concepts/productive-friction.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/productive-friction) |
+| Organisational Ontology | [Read source](concepts/organisational-ontology.md) | [Structured record](concepts/organisational-ontology.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/organisational-ontology) |
+| Conceptual Cohesion | [Read source](concepts/conceptual-cohesion.md) | [Structured record](concepts/conceptual-cohesion.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/conceptual-cohesion) |
+| Judgement in the Loop | [Read source](concepts/judgement-in-the-loop.md) | [Structured record](concepts/judgement-in-the-loop.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop) |
+| Outcome Before Use Case | [Read source](concepts/outcome-before-use-case.md) | [Structured record](concepts/outcome-before-use-case.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/outcome-before-use-case) |
+| Last Mile Diagnosis | [Read source](concepts/last-mile-diagnosis.md) | [Structured record](concepts/last-mile-diagnosis.json) | [UN/DO](https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis) |
 
 ## Machine-readable datasets
 

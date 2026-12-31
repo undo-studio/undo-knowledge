@@ -89,6 +89,7 @@ Illustrative comparison of two workflows: before AI intervention, production is 
 - [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning)
 - [The Six-Quarter Walk](https://www.weundo.co/last-mile-knowledge/six-quarter-walk)
 - [Architecture of Attention](https://www.weundo.co/last-mile-knowledge/architecture-of-attention)
+- [Last Mile Diagnosis](https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis)
 
 ## Evidence and references
 

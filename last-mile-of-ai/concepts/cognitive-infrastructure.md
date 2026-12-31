@@ -82,6 +82,7 @@ Four interacting design dimensions of the UN/DO Cognitive Infrastructure framewo
 - [Cognitive Choreography](https://www.weundo.co/last-mile-knowledge/cognitive-choreography)
 - [Architecture of Attention](https://www.weundo.co/last-mile-knowledge/architecture-of-attention)
 - [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction)
+- [Organisational Ontology](https://www.weundo.co/last-mile-knowledge/organisational-ontology)
 
 ## Evidence and references
 

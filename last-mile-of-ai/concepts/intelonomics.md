@@ -84,6 +84,7 @@ The three interconnected economic layers of intelligence: production cost is the
 - [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency)
 - [The Last Mile of AI](https://www.weundo.co/last-mile-knowledge/last-mile-of-ai)
 - [Abundant Intelligence](https://www.weundo.co/last-mile-knowledge/abundant-intelligence)
+- [Last Mile Diagnosis](https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis)
 
 ## Evidence and references
 

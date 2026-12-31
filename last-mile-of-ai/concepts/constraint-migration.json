@@ -104,6 +104,16 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "last-mile-diagnosis",
+      "targetName": "Last Mile Diagnosis",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis",
+      "description": "Diagnosis must be reconsidered when a change exposes a different limiting condition.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

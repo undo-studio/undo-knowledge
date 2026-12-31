@@ -96,6 +96,16 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "judgement-in-the-loop",
+      "targetName": "Judgement in the Loop",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop",
+      "description": "Recognising uncertainty is useful only when someone can act on it or escalate it.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

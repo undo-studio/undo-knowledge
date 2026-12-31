@@ -64,6 +64,16 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "last-mile-diagnosis",
+      "targetName": "Last Mile Diagnosis",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis",
+      "description": "Producing, absorbing and acting on intelligence can impose different costs and constraints.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

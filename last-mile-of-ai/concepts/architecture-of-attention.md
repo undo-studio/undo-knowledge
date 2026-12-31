@@ -78,6 +78,7 @@ An illustrative attention-routing design. Purpose and decision rules help distin
 - [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority)
 - [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction)
 - [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure)
+- [Judgement in the Loop](https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop)
 
 ## Evidence and references
 

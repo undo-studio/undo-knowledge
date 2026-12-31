@@ -54,6 +54,16 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "conceptual-cohesion",
+      "targetName": "Conceptual Cohesion",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/conceptual-cohesion",
+      "description": "Conversation and challenge can be valuable friction when they produce shared understanding.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

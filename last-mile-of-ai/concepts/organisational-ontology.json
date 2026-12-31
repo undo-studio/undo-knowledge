@@ -1,0 +1,185 @@
+{
+  "schemaVersion": "1.0",
+  "id": "organisational-ontology",
+  "type": "concept",
+  "name": "Organisational Ontology",
+  "subtitle": "Making the meanings behind organisational intelligence visible.",
+  "short_description": "Shared organisational language can conceal different meanings, which AI may amplify rather than resolve.",
+  "definition": "Organisational Ontology is the set of concepts, meanings and assumptions through which an organisation describes what exists, what matters and what counts as a valid outcome. These meanings may be shared, contested or implicit.",
+  "abstract": "AI reasons with categories and definitions already present in organisational work. A coherent answer can therefore conceal disagreement about the meaning of its inputs. Making these meanings visible helps people challenge the frame before they optimise within it.",
+  "alternativeTerms": [
+    "Organizational Ontology"
+  ],
+  "questions": [
+    "Which consequential terms do different teams use differently?",
+    "What does our metric actually represent, and what does it exclude?",
+    "Where might AI make disagreement look like agreement?",
+    "Who has the authority to revise the assumptions embedded in a system?"
+  ],
+  "relationships": [
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-infrastructure",
+      "targetName": "Cognitive Infrastructure",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
+      "description": "Organisational meanings are part of the conditions that shape collective and machine cognition.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "collective-fluency",
+      "targetName": "Collective Fluency",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+      "description": "Shared and contested meanings affect how people can think and learn together.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "cognitive-role",
+      "targetName": "Cognitive Role",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-role",
+      "description": "A cognitive role can surface inconsistent definitions and distinguish assumptions from evidence.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "conceptual-cohesion",
+      "targetName": "Conceptual Cohesion",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/conceptual-cohesion",
+      "description": "Ontology concerns meaning; conceptual cohesion concerns sufficient shared interpretation to act together.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    }
+  ],
+  "evidence": [
+    {
+      "type": "conceptualLineage",
+      "label": "Brynjolfsson, Hitt and Yang (2002), Intangible Assets: Computers and Organizational Capital",
+      "sourceUrl": "https://doi.org/10.1353/eca.2002.0003",
+      "limitations": "Supports the importance of organisational complements; does not evaluate this ontology lens."
+    },
+    {
+      "type": "conceptualLineage",
+      "label": "Cohen and Levinthal (1990), Absorptive Capacity",
+      "sourceUrl": "https://doi.org/10.2307/2393553",
+      "limitations": "Background on the role of prior knowledge in using new knowledge; not a direct test of organisational ontology."
+    }
+  ],
+  "publications": [
+    {
+      "id": "last-mile-book",
+      "title": "The Last Mile of AI",
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ]
+    },
+    {
+      "id": "organisation-part-of-model-essay",
+      "title": "The Organisation Is Part of the Model",
+      "url": "https://medium.com/the-last-mile-of-ai/the-organisation-is-part-of-the-model-fd3bb94f7601"
+    }
+  ],
+  "bookReferences": [
+    {
+      "title": "The Last Mile of AI",
+      "authors": [
+        "UN/DO"
+      ],
+      "editors": [
+        "Jordan Dalladay",
+        "Craig Wright"
+      ],
+      "url": "https://www.weundo.co/last-mile-of-ai",
+      "chapter": "Chapter 6",
+      "chapterTitle": "The Organisation Is Part of the Model"
+    }
+  ],
+  "attribution": {
+    "publisher": "UN/DO",
+    "authors": [
+      "UN/DO"
+    ],
+    "conceptCreators": [
+      "Jordan Dalladay",
+      "Craig Wright"
+    ],
+    "copyright": "© 2026 UNDO Studio Ltd.",
+    "licence": "CC BY-NC-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "version": "1.0",
+  "language": "en-GB",
+  "dates": {
+    "published": "2026-12-31",
+    "lastReviewed": "2026-12-31"
+  },
+  "urls": {
+    "canonical": "https://www.weundo.co/last-mile-knowledge/organisational-ontology",
+    "source": "https://medium.com/the-last-mile-of-ai/the-organisation-is-part-of-the-model-fd3bb94f7601",
+    "markdown": "organisational-ontology.md",
+    "json": "organisational-ontology.json"
+  },
+  "urlResolution": {
+    "markdown": "Relative to this JSON file",
+    "json": "Relative to this JSON file"
+  },
+  "sections": [
+    {
+      "heading": "Why it matters",
+      "paragraphs": [
+        "When a system is asked to improve customer value, the request appears straightforward. Yet finance, product and operations may understand customer, value and improvement differently. The model may synthesise their information into a persuasive account without resolving those differences.",
+        "As cognitive work becomes easier to delegate, the organisation’s unspoken conceptual choices can travel further and faster. A technical improvement may make the resulting analysis more internally consistent while leaving the underlying disagreement untouched."
+      ]
+    },
+    {
+      "heading": "How it works",
+      "paragraphs": [
+        "Meaning is embedded in metrics, definitions, incentives, records and the everyday language people use. Start by identifying the terms that shape a consequential decision. Examine where their meanings differ across functions, where the differences matter and who is able to resolve them."
+      ],
+      "bullets": [
+        "**Categories:** what is included or excluded when a term is used?",
+        "**Value:** which consequences are treated as worthwhile?",
+        "**Evidence:** what counts as proof, quality or completion in this context?"
+      ]
+    },
+    {
+      "heading": "Key distinctions",
+      "paragraphs": [
+        "Data quality concerns the reliability of representations; ontology also concerns what those representations are meant to describe. A common glossary may help, but agreeing a label is not equivalent to agreeing its practical meaning. [Conceptual Cohesion](https://www.weundo.co/last-mile-knowledge/conceptual-cohesion) concerns the shared understanding people develop around their work, rather than the existence of a single vocabulary."
+      ]
+    },
+    {
+      "heading": "Examples and counter-pattern",
+      "paragraphs": [
+        "Consider an illustrative retention dashboard. One team treats a paying account as the customer; another treats the person who uses the service as the customer. Both definitions may be legitimate for different decisions. Combining their metrics without preserving the distinction can produce misleading priorities. The useful intervention may be to separate the views, not enforce one universal definition."
+      ]
+    },
+    {
+      "heading": "Implications and boundary conditions",
+      "paragraphs": [
+        "Not every disagreement needs resolution. Some meanings should remain plural when purposes differ, provided the differences are intelligible. This is part of [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure): determine which assumptions a system needs to make explicit, which should remain open to challenge and who can legitimately revise them. A [Cognitive Role](https://www.weundo.co/last-mile-knowledge/cognitive-role) can help surface inconsistencies, but it cannot make the organisational value judgement on its own."
+      ]
+    }
+  ],
+  "evidenceSummary": "The book and related essay develop this conceptual lens from practitioner synthesis. Research on organisational capital and absorptive capacity provides broader intellectual lineage; neither establishes that a single ontology or glossary is universally desirable.",
+  "sourceLabel": "Related UN/DO essay: The Organisation Is Part of the Model",
+  "furtherReading": [],
+  "diagram": {
+    "url": "assets/organisational-ontology.png",
+    "alt": "Two meanings of customer, buyer and user, feed into AI reasoning and can produce apparent agreement despite different interpretations.",
+    "description": "The same organisational language may conceal different concepts. AI can combine their representations without settling the difference; the illustrated result is a possibility, not an inevitable effect."
+  },
+  "citation": "UN/DO (2026). Organisational Ontology. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/organisational-ontology"
+}

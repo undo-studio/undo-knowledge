@@ -76,6 +76,7 @@ The comparison distinguishes effort that merely obstructs progress from effort t
 - [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction)
 - [Outcome Throughput](https://www.weundo.co/last-mile-knowledge/outcome-throughput)
 - [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency)
+- [Conceptual Cohesion](https://www.weundo.co/last-mile-knowledge/conceptual-cohesion)
 
 ## Evidence and references
 

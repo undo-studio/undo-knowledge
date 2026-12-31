@@ -87,6 +87,8 @@ Individual AI capability becomes collective organisational capability through th
 - [Cognitive Role](https://www.weundo.co/last-mile-knowledge/cognitive-role)
 - [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction)
 - [Productive Friction](https://www.weundo.co/last-mile-knowledge/productive-friction)
+- [Organisational Ontology](https://www.weundo.co/last-mile-knowledge/organisational-ontology)
+- [Conceptual Cohesion](https://www.weundo.co/last-mile-knowledge/conceptual-cohesion)
 
 ## Evidence and references
 

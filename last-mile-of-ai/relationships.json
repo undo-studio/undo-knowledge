@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.7",
+  "datasetVersion": "0.1.8",
   "publisher": "UN/DO",
   "licence": "CC BY-NC-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -93,6 +93,36 @@
       "id": "productive-friction",
       "name": "Productive Friction",
       "url": "https://www.weundo.co/last-mile-knowledge/productive-friction",
+      "status": "knowledge record"
+    },
+    {
+      "id": "organisational-ontology",
+      "name": "Organisational Ontology",
+      "url": "https://www.weundo.co/last-mile-knowledge/organisational-ontology",
+      "status": "knowledge record"
+    },
+    {
+      "id": "conceptual-cohesion",
+      "name": "Conceptual Cohesion",
+      "url": "https://www.weundo.co/last-mile-knowledge/conceptual-cohesion",
+      "status": "knowledge record"
+    },
+    {
+      "id": "judgement-in-the-loop",
+      "name": "Judgement in the Loop",
+      "url": "https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop",
+      "status": "knowledge record"
+    },
+    {
+      "id": "outcome-before-use-case",
+      "name": "Outcome Before Use Case",
+      "url": "https://www.weundo.co/last-mile-knowledge/outcome-before-use-case",
+      "status": "knowledge record"
+    },
+    {
+      "id": "last-mile-diagnosis",
+      "name": "Last Mile Diagnosis",
+      "url": "https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis",
       "status": "knowledge record"
     }
   ],
@@ -1127,6 +1157,358 @@
       "targetName": "Productive Friction",
       "targetUrl": "https://www.weundo.co/last-mile-knowledge/productive-friction",
       "description": "Shared challenge and practice can support collective judgement and learning.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "organisational-ontology",
+      "type": "relatedTo",
+      "targetId": "cognitive-infrastructure",
+      "targetName": "Cognitive Infrastructure",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
+      "description": "Organisational meanings are part of the conditions that shape collective and machine cognition.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "cognitive-infrastructure",
+      "type": "relatedTo",
+      "targetId": "organisational-ontology",
+      "targetName": "Organisational Ontology",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/organisational-ontology",
+      "description": "Organisational meanings are part of the conditions that shape collective and machine cognition.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "organisational-ontology",
+      "type": "relatedTo",
+      "targetId": "collective-fluency",
+      "targetName": "Collective Fluency",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+      "description": "Shared and contested meanings affect how people can think and learn together.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "collective-fluency",
+      "type": "relatedTo",
+      "targetId": "organisational-ontology",
+      "targetName": "Organisational Ontology",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/organisational-ontology",
+      "description": "Shared and contested meanings affect how people can think and learn together.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "organisational-ontology",
+      "type": "relatedTo",
+      "targetId": "cognitive-role",
+      "targetName": "Cognitive Role",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-role",
+      "description": "A cognitive role can surface inconsistent definitions and distinguish assumptions from evidence.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "cognitive-role",
+      "type": "relatedTo",
+      "targetId": "organisational-ontology",
+      "targetName": "Organisational Ontology",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/organisational-ontology",
+      "description": "A cognitive role can surface inconsistent definitions and distinguish assumptions from evidence.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "organisational-ontology",
+      "type": "relatedTo",
+      "targetId": "conceptual-cohesion",
+      "targetName": "Conceptual Cohesion",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/conceptual-cohesion",
+      "description": "Ontology concerns meaning; conceptual cohesion concerns sufficient shared interpretation to act together.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "conceptual-cohesion",
+      "type": "relatedTo",
+      "targetId": "organisational-ontology",
+      "targetName": "Organisational Ontology",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/organisational-ontology",
+      "description": "Ontology concerns meaning; conceptual cohesion concerns sufficient shared interpretation to act together.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "conceptual-cohesion",
+      "type": "relatedTo",
+      "targetId": "productive-friction",
+      "targetName": "Productive Friction",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/productive-friction",
+      "description": "Conversation and challenge can be valuable friction when they produce shared understanding.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "productive-friction",
+      "type": "relatedTo",
+      "targetId": "conceptual-cohesion",
+      "targetName": "Conceptual Cohesion",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/conceptual-cohesion",
+      "description": "Conversation and challenge can be valuable friction when they produce shared understanding.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "conceptual-cohesion",
+      "type": "relatedTo",
+      "targetId": "collective-fluency",
+      "targetName": "Collective Fluency",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+      "description": "Shared understanding supports collective judgement without requiring identical individual practices.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "collective-fluency",
+      "type": "relatedTo",
+      "targetId": "conceptual-cohesion",
+      "targetName": "Conceptual Cohesion",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/conceptual-cohesion",
+      "description": "Shared understanding supports collective judgement without requiring identical individual practices.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "judgement-in-the-loop",
+      "type": "relatedTo",
+      "targetId": "cognitive-choreography",
+      "targetName": "Cognitive Choreography",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-choreography",
+      "description": "Effective judgement depends on where and how cognitive responsibilities are arranged.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "cognitive-choreography",
+      "type": "relatedTo",
+      "targetId": "judgement-in-the-loop",
+      "targetName": "Judgement in the Loop",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop",
+      "description": "Effective judgement depends on where and how cognitive responsibilities are arranged.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "judgement-in-the-loop",
+      "type": "relatedTo",
+      "targetId": "architecture-of-attention",
+      "targetName": "Architecture of Attention",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/architecture-of-attention",
+      "description": "Meaningful intervention requires allocating the right attention to consequential uncertainty.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "architecture-of-attention",
+      "type": "relatedTo",
+      "targetId": "judgement-in-the-loop",
+      "targetName": "Judgement in the Loop",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop",
+      "description": "Meaningful intervention requires allocating the right attention to consequential uncertainty.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "judgement-in-the-loop",
+      "type": "relatedTo",
+      "targetId": "accountability-and-authority",
+      "targetName": "Accountability & Authority",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority",
+      "description": "Recognising uncertainty is useful only when someone can act on it or escalate it.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "accountability-and-authority",
+      "type": "relatedTo",
+      "targetId": "judgement-in-the-loop",
+      "targetName": "Judgement in the Loop",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop",
+      "description": "Recognising uncertainty is useful only when someone can act on it or escalate it.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "outcome-before-use-case",
+      "type": "relatedTo",
+      "targetId": "outcome-throughput",
+      "targetName": "Outcome Throughput",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
+      "description": "Outcome-led inquiry distinguishes local task speed from the rate of meaningful progress.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "outcome-throughput",
+      "type": "relatedTo",
+      "targetId": "outcome-before-use-case",
+      "targetName": "Outcome Before Use Case",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-before-use-case",
+      "description": "Outcome-led inquiry distinguishes local task speed from the rate of meaningful progress.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "outcome-before-use-case",
+      "type": "relatedTo",
+      "targetId": "last-mile-of-ai",
+      "targetName": "The Last Mile of AI",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-of-ai",
+      "description": "An intended consequence provides a starting point for tracing the Last Mile.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "last-mile-of-ai",
+      "type": "relatedTo",
+      "targetId": "outcome-before-use-case",
+      "targetName": "Outcome Before Use Case",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-before-use-case",
+      "description": "An intended consequence provides a starting point for tracing the Last Mile.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "outcome-before-use-case",
+      "type": "relatedTo",
+      "targetId": "proof-of-learning",
+      "targetName": "Proof of Learning",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/proof-of-learning",
+      "description": "The evidence needed to justify a proposed intervention follows from its desired consequence.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "proof-of-learning",
+      "type": "relatedTo",
+      "targetId": "outcome-before-use-case",
+      "targetName": "Outcome Before Use Case",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-before-use-case",
+      "description": "The evidence needed to justify a proposed intervention follows from its desired consequence.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "outcome-before-use-case",
+      "type": "relatedTo",
+      "targetId": "last-mile-diagnosis",
+      "targetName": "Last Mile Diagnosis",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis",
+      "description": "An outcome provides the direction for diagnosis; diagnosis examines what currently limits it.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "last-mile-diagnosis",
+      "type": "relatedTo",
+      "targetId": "outcome-before-use-case",
+      "targetName": "Outcome Before Use Case",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-before-use-case",
+      "description": "An outcome provides the direction for diagnosis; diagnosis examines what currently limits it.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "last-mile-diagnosis",
+      "type": "relatedTo",
+      "targetId": "constraint-migration",
+      "targetName": "Constraint Migration",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
+      "description": "Diagnosis must be reconsidered when a change exposes a different limiting condition.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "constraint-migration",
+      "type": "relatedTo",
+      "targetId": "last-mile-diagnosis",
+      "targetName": "Last Mile Diagnosis",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis",
+      "description": "Diagnosis must be reconsidered when a change exposes a different limiting condition.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "last-mile-diagnosis",
+      "type": "relatedTo",
+      "targetId": "intelonomics",
+      "targetName": "Intelonomics",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/intelonomics",
+      "description": "Producing, absorbing and acting on intelligence can impose different costs and constraints.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "intelonomics",
+      "type": "relatedTo",
+      "targetId": "last-mile-diagnosis",
+      "targetName": "Last Mile Diagnosis",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis",
+      "description": "Producing, absorbing and acting on intelligence can impose different costs and constraints.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "last-mile-diagnosis",
+      "type": "relatedTo",
+      "targetId": "proof-of-learning",
+      "targetName": "Proof of Learning",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/proof-of-learning",
+      "description": "A provisional constraint hypothesis can guide what evidence to generate before committing to a response.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "sourceId": "proof-of-learning",
+      "type": "relatedTo",
+      "targetId": "last-mile-diagnosis",
+      "targetName": "Last Mile Diagnosis",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis",
+      "description": "A provisional constraint hypothesis can guide what evidence to generate before committing to a response.",
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"

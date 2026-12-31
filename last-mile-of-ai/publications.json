@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.1.7",
+  "datasetVersion": "0.1.8",
   "publisher": "UN/DO",
   "licence": "CC BY-NC-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -127,6 +127,30 @@
       "authors": [
         "Charlene Li"
       ],
+      "type": "essay"
+    },
+    {
+      "id": "organisation-part-of-model-essay",
+      "title": "The Organisation Is Part of the Model",
+      "url": "https://medium.com/the-last-mile-of-ai/the-organisation-is-part-of-the-model-fd3bb94f7601",
+      "type": "essay"
+    },
+    {
+      "id": "andon-cord-essay",
+      "title": "Does AI need an Andon Cord?",
+      "url": "https://medium.com/the-last-mile-of-ai/does-ai-need-an-andon-cord-875e9b23e327",
+      "type": "essay"
+    },
+    {
+      "id": "start-with-last-mile-essay",
+      "title": "Start with the Last Mile",
+      "url": "https://medium.com/the-last-mile-of-ai/start-with-the-last-mile-e30d4271f373",
+      "type": "essay"
+    },
+    {
+      "id": "diagnosing-last-mile-essay",
+      "title": "Diagnosing the Last Mile",
+      "url": "https://medium.com/the-last-mile-of-ai/diagnosing-the-last-mile-04279ab4d93c",
       "type": "essay"
     }
   ],

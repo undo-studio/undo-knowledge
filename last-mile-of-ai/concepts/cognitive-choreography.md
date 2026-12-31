@@ -77,6 +77,7 @@ Cognitive Choreography places the relevant human and machine contributions aroun
 - [Architecture of Attention](https://www.weundo.co/last-mile-knowledge/architecture-of-attention)
 - [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority)
 - [Productive Friction](https://www.weundo.co/last-mile-knowledge/productive-friction)
+- [Judgement in the Loop](https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop)
 
 ## Evidence and references
 

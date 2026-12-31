@@ -75,6 +75,26 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "outcome-before-use-case",
+      "targetName": "Outcome Before Use Case",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-before-use-case",
+      "description": "The evidence needed to justify a proposed intervention follows from its desired consequence.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "last-mile-diagnosis",
+      "targetName": "Last Mile Diagnosis",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis",
+      "description": "A provisional constraint hypothesis can guide what evidence to generate before committing to a response.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

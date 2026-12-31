@@ -84,6 +84,16 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "outcome-before-use-case",
+      "targetName": "Outcome Before Use Case",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/outcome-before-use-case",
+      "description": "Outcome-led inquiry distinguishes local task speed from the rate of meaningful progress.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

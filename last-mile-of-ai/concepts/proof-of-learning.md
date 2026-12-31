@@ -83,6 +83,8 @@ The method begins with uncertainty rather than the proposed solution, gathers ev
 - [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority)
 - [The Six-Quarter Walk](https://www.weundo.co/last-mile-knowledge/six-quarter-walk)
 - [Continuous Correction](https://www.weundo.co/last-mile-knowledge/continuous-correction)
+- [Outcome Before Use Case](https://www.weundo.co/last-mile-knowledge/outcome-before-use-case)
+- [Last Mile Diagnosis](https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis)
 
 ## Evidence and references
 

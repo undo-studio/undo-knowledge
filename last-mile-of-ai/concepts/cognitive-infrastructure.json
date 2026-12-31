@@ -104,6 +104,16 @@
       "basis": "book and editorial cross-reference",
       "status": "proposed encoding",
       "targetAvailability": "knowledge record"
+    },
+    {
+      "type": "relatedTo",
+      "targetId": "organisational-ontology",
+      "targetName": "Organisational Ontology",
+      "targetUrl": "https://www.weundo.co/last-mile-knowledge/organisational-ontology",
+      "description": "Organisational meanings are part of the conditions that shape collective and machine cognition.",
+      "basis": "book and editorial cross-reference",
+      "status": "proposed encoding",
+      "targetAvailability": "knowledge record"
     }
   ],
   "evidence": [

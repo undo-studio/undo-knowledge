@@ -25,6 +25,11 @@ A reference layer for the ideas behind *The Last Mile of AI*. The condensed know
 - [Architecture of Attention — Markdown](last-mile-of-ai/concepts/architecture-of-attention.md) · [JSON](last-mile-of-ai/concepts/architecture-of-attention.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/architecture-of-attention)
 - [Continuous Correction — Markdown](last-mile-of-ai/concepts/continuous-correction.md) · [JSON](last-mile-of-ai/concepts/continuous-correction.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/continuous-correction)
 - [Productive Friction — Markdown](last-mile-of-ai/concepts/productive-friction.md) · [JSON](last-mile-of-ai/concepts/productive-friction.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/productive-friction)
+- [Organisational Ontology — Markdown](last-mile-of-ai/concepts/organisational-ontology.md) · [JSON](last-mile-of-ai/concepts/organisational-ontology.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/organisational-ontology)
+- [Conceptual Cohesion — Markdown](last-mile-of-ai/concepts/conceptual-cohesion.md) · [JSON](last-mile-of-ai/concepts/conceptual-cohesion.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/conceptual-cohesion)
+- [Judgement in the Loop — Markdown](last-mile-of-ai/concepts/judgement-in-the-loop.md) · [JSON](last-mile-of-ai/concepts/judgement-in-the-loop.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop)
+- [Outcome Before Use Case — Markdown](last-mile-of-ai/concepts/outcome-before-use-case.md) · [JSON](last-mile-of-ai/concepts/outcome-before-use-case.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/outcome-before-use-case)
+- [Last Mile Diagnosis — Markdown](last-mile-of-ai/concepts/last-mile-diagnosis.md) · [JSON](last-mile-of-ai/concepts/last-mile-diagnosis.json) · [Canonical article](https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis)
 - [Knowledge dataset](last-mile-of-ai/knowledge.json)
 - [Conceptual relationships](last-mile-of-ai/relationships.json)
 - [Publication catalogue](last-mile-of-ai/publications.json)
@@ -35,7 +40,7 @@ Foundational knowledge article: <https://www.weundo.co/last-mile-knowledge/last-
 
 The Markdown documents provide standalone reference content. JSON records contain definitions, relationships, attribution and evidence references. The collection datasets index the available knowledge and referenced resources.
 
-The public collection contains fifteen knowledge records (dataset version 0.1.7). Cognitive Infrastructure has a local knowledge entry and a separately linked original framework. Relative links work on the GitHub repository and its GitHub Pages site; for raw machine-readable access, use the Pages versions.
+The public collection contains twenty knowledge records (dataset version 0.1.8). Cognitive Infrastructure has a local knowledge entry and a separately linked original framework. Relative links work on the GitHub repository and its GitHub Pages site; for raw machine-readable access, use the Pages versions.
 
 ## Attribution and reuse
 

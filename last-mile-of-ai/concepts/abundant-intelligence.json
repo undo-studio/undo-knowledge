@@ -223,5 +223,22 @@
     "alt": "Comparison of scarce production and abundant production, showing how judgement and action can become the limiting conditions.",
     "description": "An illustrative comparison of two organisational conditions: when producing useful output constrains progress, and when easier production exposes limits in judgement and action. The diagram shows a possible shift in relative scarcity, not a universal sequence."
   },
-  "citation": "UN/DO (2026). Abundant Intelligence. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/abundant-intelligence"
+  "citation": "UN/DO (2026). Abundant Intelligence. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/abundant-intelligence",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-023",
+      "title": "The advice is not the decision",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-advice-is-not-the-decision"
+    },
+    {
+      "id": "LM100-034",
+      "title": "When good advice finds a farmer",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-good-advice-finds-a-farmer"
+    },
+    {
+      "id": "LM100-040",
+      "title": "When the knowledge commons loses contributors",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-the-knowledge-commons-loses-contributors"
+    }
+  ]
 }

@@ -88,6 +88,16 @@ The method begins with uncertainty rather than the proposed solution, gathers ev
 - [Premature Closure](https://www.weundo.co/last-mile-knowledge/premature-closure)
 - [Transformative Capability](https://www.weundo.co/last-mile-knowledge/transformative-capability)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [From trial to routine control](https://www.weundo.co/last-mile-100/from-trial-to-routine-control) — LM100-022
+- [Stopping a pilot is also learning](https://www.weundo.co/last-mile-100/stopping-a-pilot-is-also-learning) — LM100-063
+- [The local validation that changes the choice](https://www.weundo.co/last-mile-100/the-local-validation-that-changes-the-choice) — LM100-093
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 Proof of Learning and minimum viable certainty are UN/DO practitioner frameworks developed in Chapter 11 and the public essay. The book identifies exploration and dynamic capabilities research as intellectual lineage. The method is not presented as a universally validated experimental protocol.

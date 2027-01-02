@@ -78,6 +78,16 @@ Where inherited arrangements remain the binding constraint, a larger supply of i
 - [Permission to Redesign](https://www.weundo.co/last-mile-knowledge/permission-to-redesign)
 - [Transformative Capability](https://www.weundo.co/last-mile-knowledge/transformative-capability)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [The route is not the delivery](https://www.weundo.co/last-mile-100/the-route-is-not-the-delivery) — LM100-017
+- [The channel changes, not necessarily the incentive](https://www.weundo.co/last-mile-100/the-channel-changes-not-the-incentive) — LM100-024
+- [When language stops being a trade barrier](https://www.weundo.co/last-mile-100/when-language-stops-being-a-trade-barrier) — LM100-051
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The principle synthesises the book’s account of changing intelligence economics and organisational design. Research on organisational information processing and complementary organisational assets provides intellectual lineage; it does not establish that inherited controls are generally obsolete.

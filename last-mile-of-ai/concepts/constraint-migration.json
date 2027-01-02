@@ -281,5 +281,22 @@
     "alt": "Before-and-after workflow showing the bottleneck moving from production to review and judgement as production becomes faster."
   },
   "short_description": "Why solving one organisational bottleneck can shift the constraint on progress elsewhere.",
-  "citation": "UN/DO (2026). Constraint Migration. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/constraint-migration"
+  "citation": "UN/DO (2026). Constraint Migration. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/constraint-migration",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-008",
+      "title": "Change beneath the surface",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/change-beneath-the-surface"
+    },
+    {
+      "id": "LM100-030",
+      "title": "The clinic is part of the model",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-clinic-is-part-of-the-model"
+    },
+    {
+      "id": "LM100-058",
+      "title": "The pull request has to land",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-pull-request-has-to-land"
+    }
+  ]
 }

@@ -8,7 +8,7 @@ A concise, citable reference collection for the concepts developed in *The Last 
 
 ## Current release
 
-Dataset version: **0.2.0** — Foundational Knowledge Release. Twenty-five knowledge articles, 83 connected pairs and four thematic groups. This release reconciles publication metadata and editorial consistency across the foundational corpus, retaining the existing article versions, relationships and Concept Atlas.
+Dataset version: **0.2.1** — Last Mile 100 cross-link release. Twenty-five knowledge articles, 83 connected conceptual pairs and four thematic groups. Adds 74 curated story links across all 25 articles and a separate index of the 100 observations, including links from stories to relevant UN/DO case studies, practices and interventions. Reciprocal links from case studies to stories are deferred. Existing article versions, the conceptual graph and the Concept Atlas are unchanged.
 
 | Knowledge entry | Markdown | JSON | Canonical article |
 |---|---|---|---|
@@ -43,6 +43,7 @@ Dataset version: **0.2.0** — Foundational Knowledge Release. Twenty-five knowl
 - [knowledge.json](knowledge.json) — index of local knowledge and referenced resources.
 - [relationships.json](relationships.json) — typed relationships; contextual propositions, not universal causal laws.
 - [publications.json](publications.json) — referenced publications and frameworks.
+- [last-mile-100-links.json](last-mile-100-links.json) — link index for [The Last Mile 100](https://www.weundo.co/the-last-mile-100), connecting knowledge, observations and UN/DO practice. The full stories are available on their canonical pages; the index records editorial associations, not empirical validation.
 
 The source essay and other linked works remain distinct publications.
 

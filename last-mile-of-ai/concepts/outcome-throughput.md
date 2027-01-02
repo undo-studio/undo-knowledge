@@ -89,6 +89,16 @@ A practitioner example compares the time required for research and analysis befo
 - [Productive Friction](https://www.weundo.co/last-mile-knowledge/productive-friction)
 - [Outcome Before Use Case](https://www.weundo.co/last-mile-knowledge/outcome-before-use-case)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [When faster feels faster, but isn't](https://www.weundo.co/last-mile-100/when-faster-feels-faster) — LM100-001
+- [The leak is not fixed by finding it](https://www.weundo.co/last-mile-100/the-leak-is-not-fixed-by-finding-it) — LM100-046
+- [Worse at the task, better for the system](https://www.weundo.co/last-mile-100/worse-at-the-task-better-for-the-system) — LM100-052
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The original essay presents three anonymised practitioner accounts, including approximate productivity and decision timings, an estimated throughput improvement and a customer-persona engagement. It relates the concept to systems thinking but does not cite controlled studies or underlying datasets. The examples illustrate possible mechanisms and should not be interpreted as generalisable AI performance estimates.

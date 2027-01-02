@@ -181,5 +181,22 @@
     "alt": "Two meanings of customer, buyer and user, feed into AI reasoning and can produce apparent agreement despite different interpretations.",
     "description": "The same organisational language may conceal different concepts. AI can combine their representations without settling the difference; the illustrated result is a possibility, not an inevitable effect."
   },
-  "citation": "UN/DO (2026). Organisational Ontology. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/organisational-ontology"
+  "citation": "UN/DO (2026). Organisational Ontology. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/organisational-ontology",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-015",
+      "title": "When the proxy becomes the purpose",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-the-proxy-becomes-the-purpose"
+    },
+    {
+      "id": "LM100-061",
+      "title": "A common language for plant intelligence",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-common-language-for-plant-intelligence"
+    },
+    {
+      "id": "LM100-082",
+      "title": "A common language for public spending",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-common-language-for-public-spending"
+    }
+  ]
 }

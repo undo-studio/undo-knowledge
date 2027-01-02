@@ -79,6 +79,16 @@ Cognitive Choreography places the relevant human and machine contributions aroun
 - [Productive Friction](https://www.weundo.co/last-mile-knowledge/productive-friction)
 - [Judgement in the Loop](https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [When AI changes team boundaries](https://www.weundo.co/last-mile-100/when-ai-changes-team-boundaries) — LM100-004
+- [Redesigning the reading work](https://www.weundo.co/last-mile-100/redesigning-the-reading-work) — LM100-006
+- [The cost of following good advice](https://www.weundo.co/last-mile-100/the-cost-of-following-good-advice) — LM100-012
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The book and UN/DO essay develop a design proposition supported by practitioner observations and research on appropriate reliance. Toyota’s approach to making abnormalities visible supplies an analogy for interruption and correction. These sources do not establish one universally optimal distribution of human and machine cognition.

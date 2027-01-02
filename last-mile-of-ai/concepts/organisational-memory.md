@@ -77,6 +77,16 @@ Useful memory preserves enough reasoning to reconsider a rule or mechanism in co
 - [Productive Friction](https://www.weundo.co/last-mile-knowledge/productive-friction)
 - [Transformative Capability](https://www.weundo.co/last-mile-knowledge/transformative-capability)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [When the knowledge commons loses contributors](https://www.weundo.co/last-mile-100/when-the-knowledge-commons-loses-contributors) — LM100-040
+- [A client meeting becomes institutional memory](https://www.weundo.co/last-mile-100/a-client-meeting-becomes-institutional-memory) — LM100-059
+- [The note is not the clinical record until checked](https://www.weundo.co/last-mile-100/the-note-is-not-the-clinical-record-until-checked) — LM100-074
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 Chapter 15 draws on practitioner examples and organisational-learning research about routines and durable carriers of knowledge. The selective-persistence framing extends this lineage; it is not an independent empirical test of an optimal memory architecture.

@@ -79,6 +79,16 @@ An illustrative comparison of two organisational conditions: when producing usef
 - [Architecture of Attention](https://www.weundo.co/last-mile-knowledge/architecture-of-attention)
 - [New Abundance, Old Constraints](https://www.weundo.co/last-mile-knowledge/new-abundance-old-constraints)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [The advice is not the decision](https://www.weundo.co/last-mile-100/the-advice-is-not-the-decision) — LM100-023
+- [When good advice finds a farmer](https://www.weundo.co/last-mile-100/when-good-advice-finds-a-farmer) — LM100-034
+- [When the knowledge commons loses contributors](https://www.weundo.co/last-mile-100/when-the-knowledge-commons-loses-contributors) — LM100-040
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The book synthesises evidence of gains on some bounded writing, consulting and customer-support tasks alongside reports of slower performance in some software-development work. These task-specific findings support a qualified supply-side proposition, not a universal claim that all intelligence is abundant.

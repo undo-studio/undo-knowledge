@@ -221,5 +221,22 @@
     "alt": "Two contrasting paths: wasteful friction delays a result with redundant steps; productive friction uses a meaningful question or test to generate learning.",
     "description": "The comparison distinguishes effort that merely obstructs progress from effort that can generate useful understanding. It is illustrative, not a quantitative comparison or a prescription to add steps."
   },
-  "citation": "UN/DO (2026). Productive Friction. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/productive-friction"
+  "citation": "UN/DO (2026). Productive Friction. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/productive-friction",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-007",
+      "title": "The summary is not the planning decision",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-summary-is-not-the-planning-decision"
+    },
+    {
+      "id": "LM100-025",
+      "title": "What the student learns, not what AI solves",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/what-the-student-learns-not-what-ai-solves"
+    },
+    {
+      "id": "LM100-062",
+      "title": "A citation must be earned",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-citation-must-be-earned"
+    }
+  ]
 }

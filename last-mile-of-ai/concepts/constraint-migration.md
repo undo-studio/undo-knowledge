@@ -92,6 +92,16 @@ Illustrative comparison of two workflows: before AI intervention, production is 
 - [Last Mile Diagnosis](https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis)
 - [New Abundance, Old Constraints](https://www.weundo.co/last-mile-knowledge/new-abundance-old-constraints)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [Change beneath the surface](https://www.weundo.co/last-mile-100/change-beneath-the-surface) — LM100-008
+- [The clinic is part of the model](https://www.weundo.co/last-mile-100/the-clinic-is-part-of-the-model) — LM100-030
+- [The pull request has to land](https://www.weundo.co/last-mile-100/the-pull-request-has-to-land) — LM100-058
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The essay draws on practitioner work involving a software company, renewable-energy asset optimisation and further reported productivity examples. It situates the concept in systems thinking and constraint-based management, but does not provide formal citations, controlled studies or independently verified empirical results. The examples illustrate possible mechanisms rather than establish universal effects.

@@ -175,5 +175,22 @@
     "alt": "A polished document above disconnected people contrasted with a document beside a group connected through shared understanding.",
     "description": "Artefact quality and conceptual cohesion are separate dimensions. A high-quality document can coexist with weak shared understanding; the comparison illustrates why the surrounding cognitive work matters."
   },
-  "citation": "UN/DO (2026). Conceptual Cohesion. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/conceptual-cohesion"
+  "citation": "UN/DO (2026). Conceptual Cohesion. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/conceptual-cohesion",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-061",
+      "title": "A common language for plant intelligence",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-common-language-for-plant-intelligence"
+    },
+    {
+      "id": "LM100-082",
+      "title": "A common language for public spending",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-common-language-for-public-spending"
+    },
+    {
+      "id": "LM100-004",
+      "title": "When AI changes team boundaries",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-ai-changes-team-boundaries"
+    }
+  ]
 }

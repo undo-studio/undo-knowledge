@@ -186,5 +186,22 @@
     "alt": "A final approval checkpoint contrasted with an arrangement that challenges assumptions earlier, allows reconsideration and then supports a decision.",
     "description": "Meaningful judgement may need to occur before final approval, with the possibility of revisiting earlier assumptions. The lanes are illustrative rather than a prescribed workflow."
   },
-  "citation": "UN/DO (2026). Judgement in the Loop. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop"
+  "citation": "UN/DO (2026). Judgement in the Loop. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-002",
+      "title": "The hidden boundary of AI capability",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-hidden-boundary-of-ai-capability"
+    },
+    {
+      "id": "LM100-054",
+      "title": "The right to override is a design choice",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-right-to-override-is-a-design-choice"
+    },
+    {
+      "id": "LM100-099",
+      "title": "When AI agreement feels like confirmation",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-ai-agreement-feels-like-confirmation"
+    }
+  ]
 }

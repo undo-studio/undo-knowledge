@@ -189,5 +189,22 @@
     "alt": "A repeating cycle of noticing, learning, redesigning and reassessing surrounds organisational intelligence.",
     "description": "Transformative capability is a continuing capacity to recognise changing conditions, learn and make responsible changes. The cycle is illustrative, not a prescriptive process or maturity model."
   },
-  "citation": "UN/DO (2026). Transformative Capability. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/transformative-capability"
+  "citation": "UN/DO (2026). Transformative Capability. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/transformative-capability",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-020",
+      "title": "Permission to experiment",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/permission-to-experiment"
+    },
+    {
+      "id": "LM100-038",
+      "title": "Build the team while building the model",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/build-the-team-while-building-the-model"
+    },
+    {
+      "id": "LM100-090",
+      "title": "Making product variety operationally possible",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/making-product-variety-operationally-possible"
+    }
+  ]
 }

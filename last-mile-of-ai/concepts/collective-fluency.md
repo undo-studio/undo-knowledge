@@ -91,6 +91,16 @@ Individual AI capability becomes collective organisational capability through th
 - [Conceptual Cohesion](https://www.weundo.co/last-mile-knowledge/conceptual-cohesion)
 - [Organisational Memory](https://www.weundo.co/last-mile-knowledge/organisational-memory)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [Expertise that can travel](https://www.weundo.co/last-mile-100/expertise-that-can-travel) — LM100-003
+- [When AI changes team boundaries](https://www.weundo.co/last-mile-100/when-ai-changes-team-boundaries) — LM100-004
+- [The pull request has to land](https://www.weundo.co/last-mile-100/the-pull-request-has-to-land) — LM100-058
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The essay draws on three anonymised practitioner observations: a new ventures team, an innovation sprint with a commercial strategy team, and a technology team. These illustrate the proposed concept and counter-patterns; the article does not present a controlled study or independent empirical references.

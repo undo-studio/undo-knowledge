@@ -77,6 +77,16 @@ Meaningful judgement may need to occur before final approval, with the possibili
 - [Accountability & Authority](https://www.weundo.co/last-mile-knowledge/accountability-and-authority)
 - [Premature Closure](https://www.weundo.co/last-mile-knowledge/premature-closure)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [The hidden boundary of AI capability](https://www.weundo.co/last-mile-100/the-hidden-boundary-of-ai-capability) — LM100-002
+- [The right to override is a design choice](https://www.weundo.co/last-mile-100/the-right-to-override-is-a-design-choice) — LM100-054
+- [When AI agreement feels like confirmation](https://www.weundo.co/last-mile-100/when-ai-agreement-feels-like-confirmation) — LM100-099
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The book develops the principle from practitioner observations, research on appropriate human–AI reliance and the historical example of Toyota’s interruption mechanism. These sources motivate designing for effective review; they do not establish a universal allocation of judgement.

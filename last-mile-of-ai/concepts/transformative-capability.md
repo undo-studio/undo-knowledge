@@ -80,6 +80,16 @@ Transformative capability is a continuing capacity to recognise changing conditi
 - [Proof of Learning](https://www.weundo.co/last-mile-knowledge/proof-of-learning)
 - [New Abundance, Old Constraints](https://www.weundo.co/last-mile-knowledge/new-abundance-old-constraints)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [Permission to experiment](https://www.weundo.co/last-mile-100/permission-to-experiment) — LM100-020
+- [Build the team while building the model](https://www.weundo.co/last-mile-100/build-the-team-while-building-the-model) — LM100-038
+- [Making product variety operationally possible](https://www.weundo.co/last-mile-100/making-product-variety-operationally-possible) — LM100-090
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The formulation is the book’s culminating conceptual proposition. Dynamic-capabilities research provides related intellectual lineage, rather than evidence that the book’s specific formulation or an associated maturity measure has been empirically validated.

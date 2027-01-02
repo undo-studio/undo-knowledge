@@ -88,6 +88,16 @@ The three interconnected territories of AI transformation: the First Mile makes 
 - [The Six-Quarter Walk](https://www.weundo.co/last-mile-knowledge/six-quarter-walk)
 - [Outcome Before Use Case](https://www.weundo.co/last-mile-knowledge/outcome-before-use-case)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [When faster feels faster, but isn't](https://www.weundo.co/last-mile-100/when-faster-feels-faster) — LM100-001
+- [When a procurement alert has teeth](https://www.weundo.co/last-mile-100/when-a-procurement-alert-has-teeth) — LM100-026
+- [Redesigning the reading work](https://www.weundo.co/last-mile-100/redesigning-the-reading-work) — LM100-006
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The foundational essay presents UN/DO’s conceptual framework and uses research-to-decision and renewable-energy scenarios to illustrate possible organisational constraints. It does not supply controlled studies, supporting datasets or independent empirical validation. The three territories and links between concepts are analytical distinctions rather than universal stages or proven causal laws.

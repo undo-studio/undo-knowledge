@@ -254,5 +254,22 @@
     "alt": "Two comparisons show research and analysis falling from around eight days to under two with AI, while decision elapsed time remains around four weeks."
   },
   "short_description": "Why faster individual tasks don't necessarily translate into better or faster organisational outcomes.",
-  "citation": "UN/DO (2026). Outcome Throughput. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/outcome-throughput"
+  "citation": "UN/DO (2026). Outcome Throughput. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/outcome-throughput",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-001",
+      "title": "When faster feels faster, but isn't",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-faster-feels-faster"
+    },
+    {
+      "id": "LM100-046",
+      "title": "The leak is not fixed by finding it",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-leak-is-not-fixed-by-finding-it"
+    },
+    {
+      "id": "LM100-052",
+      "title": "Worse at the task, better for the system",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/worse-at-the-task-better-for-the-system"
+    }
+  ]
 }

@@ -284,5 +284,22 @@
     "alt": "Individual AI capability feeds shared inquiry, visible reasoning and collective learning, towards collective organisational capability."
   },
   "short_description": "How individual AI proficiency becomes a collective capacity to think, judge and learn together.",
-  "citation": "UN/DO (2026). Collective Fluency. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/collective-fluency"
+  "citation": "UN/DO (2026). Collective Fluency. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/collective-fluency",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-003",
+      "title": "Expertise that can travel",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/expertise-that-can-travel"
+    },
+    {
+      "id": "LM100-004",
+      "title": "When AI changes team boundaries",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-ai-changes-team-boundaries"
+    },
+    {
+      "id": "LM100-058",
+      "title": "The pull request has to land",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-pull-request-has-to-land"
+    }
+  ]
 }

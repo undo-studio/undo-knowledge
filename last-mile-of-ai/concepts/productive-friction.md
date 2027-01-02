@@ -80,6 +80,16 @@ The comparison distinguishes effort that merely obstructs progress from effort t
 - [Premature Closure](https://www.weundo.co/last-mile-knowledge/premature-closure)
 - [Organisational Memory](https://www.weundo.co/last-mile-knowledge/organisational-memory)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [The summary is not the planning decision](https://www.weundo.co/last-mile-100/the-summary-is-not-the-planning-decision) — LM100-007
+- [What the student learns, not what AI solves](https://www.weundo.co/last-mile-100/what-the-student-learns-not-what-ai-solves) — LM100-025
+- [A citation must be earned](https://www.weundo.co/last-mile-100/a-citation-must-be-earned) — LM100-062
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The manuscript develops the distinction through practitioner examples and research on cognitive offloading. Reviews describe potential benefits and costs for memory and task performance. Those findings should not be extrapolated to claim that automation necessarily reduces workplace judgement or that deliberate friction always improves outcomes.

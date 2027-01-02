@@ -1,0 +1,2453 @@
+{
+  "schemaVersion": "1.0",
+  "datasetVersion": "0.2.1",
+  "publisher": "UN/DO",
+  "title": "The Last Mile 100 — editorial cross-links",
+  "language": "en-GB",
+  "canonicalUrl": "https://www.weundo.co/the-last-mile-100",
+  "note": "Link index only. The canonical story pages contain the observations, interpretation, source references and limitations. Relationships are editorial associations, not independent empirical support, causal claims or validation of UN/DO case studies. The curated concept-to-story and story-to-concept selections may intentionally differ. Story-to-case links are retained; case-to-story links are deferred and are not represented in this release.",
+  "licenceNote": "The repository licence applies to the original knowledge content and catalogue compilation, not the linked story pages or third-party sources.",
+  "stories": [
+    {
+      "id": "LM100-001",
+      "title": "When faster feels faster, but isn't",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-faster-feels-faster",
+      "slug": "when-faster-feels-faster",
+      "primaryKnowledgeId": "outcome-throughput",
+      "relatedKnowledgeIds": [
+        "outcome-throughput",
+        "intelonomics",
+        "constraint-migration",
+        "last-mile-diagnosis"
+      ],
+      "relatedCaseId": "multiplayer-intelligence",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-052",
+        "LM100-058",
+        "LM100-070"
+      ]
+    },
+    {
+      "id": "LM100-002",
+      "title": "The hidden boundary of AI capability",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-hidden-boundary-of-ai-capability",
+      "slug": "the-hidden-boundary-of-ai-capability",
+      "primaryKnowledgeId": "judgement-in-the-loop",
+      "relatedKnowledgeIds": [
+        "judgement-in-the-loop",
+        "cognitive-choreography",
+        "productive-friction",
+        "premature-closure"
+      ],
+      "relatedCaseId": "designing-what-to-leave-undone",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-023",
+        "LM100-087",
+        "LM100-093"
+      ]
+    },
+    {
+      "id": "LM100-003",
+      "title": "Expertise that can travel",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/expertise-that-can-travel",
+      "slug": "expertise-that-can-travel",
+      "primaryKnowledgeId": "collective-fluency",
+      "relatedKnowledgeIds": [
+        "collective-fluency",
+        "organisational-memory",
+        "outcome-throughput"
+      ],
+      "relatedCaseId": "when-learning-becomes-infrastructure",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-060",
+        "LM100-098",
+        "LM100-004"
+      ]
+    },
+    {
+      "id": "LM100-004",
+      "title": "When AI changes team boundaries",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-ai-changes-team-boundaries",
+      "slug": "when-ai-changes-team-boundaries",
+      "primaryKnowledgeId": "cognitive-choreography",
+      "relatedKnowledgeIds": [
+        "cognitive-choreography",
+        "collective-fluency",
+        "cognitive-role",
+        "conceptual-cohesion"
+      ],
+      "relatedCaseId": "one-ai-many-minds",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-003",
+        "LM100-061",
+        "LM100-098"
+      ]
+    },
+    {
+      "id": "LM100-005",
+      "title": "The 26-minute question",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-26-minute-question",
+      "slug": "the-26-minute-question",
+      "primaryKnowledgeId": "outcome-throughput",
+      "relatedKnowledgeIds": [
+        "outcome-throughput",
+        "intelonomics",
+        "architecture-of-attention"
+      ],
+      "relatedCaseId": "undoing-the-ritual",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-001",
+        "LM100-039",
+        "LM100-007"
+      ]
+    },
+    {
+      "id": "LM100-006",
+      "title": "Redesigning the reading work",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/redesigning-the-reading-work",
+      "slug": "redesigning-the-reading-work",
+      "primaryKnowledgeId": "cognitive-choreography",
+      "relatedKnowledgeIds": [
+        "cognitive-choreography",
+        "judgement-in-the-loop",
+        "proof-of-learning",
+        "outcome-throughput"
+      ],
+      "relatedCaseId": "scarce-expert-judgement",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-030",
+        "LM100-077",
+        "LM100-087"
+      ]
+    },
+    {
+      "id": "LM100-007",
+      "title": "The summary is not the planning decision",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-summary-is-not-the-planning-decision",
+      "slug": "the-summary-is-not-the-planning-decision",
+      "primaryKnowledgeId": "productive-friction",
+      "relatedKnowledgeIds": [
+        "productive-friction",
+        "outcome-throughput",
+        "judgement-in-the-loop"
+      ],
+      "relatedCaseId": "designing-what-to-leave-undone",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-036",
+        "LM100-062",
+        "LM100-082"
+      ]
+    },
+    {
+      "id": "LM100-008",
+      "title": "Change beneath the surface",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/change-beneath-the-surface",
+      "slug": "change-beneath-the-surface",
+      "primaryKnowledgeId": "constraint-migration",
+      "relatedKnowledgeIds": [
+        "constraint-migration",
+        "intelonomics",
+        "outcome-throughput"
+      ],
+      "relatedCaseId": "multiplayer-intelligence",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-005",
+        "LM100-039",
+        "LM100-069"
+      ]
+    },
+    {
+      "id": "LM100-009",
+      "title": "Less planning, more teaching?",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/less-planning-more-teaching",
+      "slug": "less-planning-more-teaching",
+      "primaryKnowledgeId": "outcome-throughput",
+      "relatedKnowledgeIds": [
+        "outcome-throughput",
+        "proof-of-learning",
+        "productive-friction"
+      ],
+      "relatedCaseId": "scarce-expert-judgement",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-025",
+        "LM100-076",
+        "LM100-005"
+      ]
+    },
+    {
+      "id": "LM100-010",
+      "title": "The evidence has to survive review",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-evidence-has-to-survive-review",
+      "slug": "the-evidence-has-to-survive-review",
+      "primaryKnowledgeId": "judgement-in-the-loop",
+      "relatedKnowledgeIds": [
+        "judgement-in-the-loop",
+        "proof-of-learning",
+        "cognitive-choreography"
+      ],
+      "relatedCaseId": "designing-what-to-leave-undone",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-062",
+        "LM100-049",
+        "LM100-079"
+      ]
+    },
+    {
+      "id": "LM100-011",
+      "title": "When forecasting becomes a balance sheet",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-forecasting-becomes-a-balance-sheet",
+      "slug": "when-forecasting-becomes-a-balance-sheet",
+      "primaryKnowledgeId": "constraint-migration",
+      "relatedKnowledgeIds": [
+        "constraint-migration",
+        "intelonomics",
+        "accountability-and-authority",
+        "outcome-before-use-case"
+      ],
+      "relatedCaseId": "beyond-asset-optimisation",
+      "relatedPracticeId": "futures",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-013",
+        "LM100-052",
+        "LM100-064"
+      ]
+    },
+    {
+      "id": "LM100-012",
+      "title": "The cost of following good advice",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-cost-of-following-good-advice",
+      "slug": "the-cost-of-following-good-advice",
+      "primaryKnowledgeId": "cognitive-choreography",
+      "relatedKnowledgeIds": [
+        "cognitive-choreography",
+        "architecture-of-attention",
+        "judgement-in-the-loop",
+        "constraint-migration"
+      ],
+      "relatedCaseId": "designing-what-to-leave-undone",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-022",
+        "LM100-083",
+        "LM100-045"
+      ]
+    },
+    {
+      "id": "LM100-013",
+      "title": "A forecast is worth a commitment",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-forecast-is-worth-a-commitment",
+      "slug": "a-forecast-is-worth-a-commitment",
+      "primaryKnowledgeId": "intelonomics",
+      "relatedKnowledgeIds": [
+        "intelonomics",
+        "accountability-and-authority",
+        "constraint-migration",
+        "outcome-throughput"
+      ],
+      "relatedCaseId": "beyond-asset-optimisation",
+      "relatedPracticeId": "futures",
+      "relatedInterventionId": "future-value-chain",
+      "relatedStoryIds": [
+        "LM100-011",
+        "LM100-051",
+        "LM100-091"
+      ]
+    },
+    {
+      "id": "LM100-014",
+      "title": "Optimising for whom?",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/optimising-for-whom",
+      "slug": "optimising-for-whom",
+      "primaryKnowledgeId": "accountability-and-authority",
+      "relatedKnowledgeIds": [
+        "accountability-and-authority",
+        "intelonomics",
+        "outcome-throughput",
+        "organisational-ontology"
+      ],
+      "relatedCaseId": "what-people-learn-to-live-with",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-024",
+        "LM100-070",
+        "LM100-073"
+      ]
+    },
+    {
+      "id": "LM100-015",
+      "title": "When the proxy becomes the purpose",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-the-proxy-becomes-the-purpose",
+      "slug": "when-the-proxy-becomes-the-purpose",
+      "primaryKnowledgeId": "outcome-before-use-case",
+      "relatedKnowledgeIds": [
+        "outcome-before-use-case",
+        "organisational-ontology",
+        "accountability-and-authority",
+        "judgement-in-the-loop"
+      ],
+      "relatedCaseId": "beyond-replatforming",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-024",
+        "LM100-065",
+        "LM100-044"
+      ]
+    },
+    {
+      "id": "LM100-016",
+      "title": "An alert is not attention",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/an-alert-is-not-attention",
+      "slug": "an-alert-is-not-attention",
+      "primaryKnowledgeId": "architecture-of-attention",
+      "relatedKnowledgeIds": [
+        "architecture-of-attention",
+        "judgement-in-the-loop",
+        "proof-of-learning",
+        "cognitive-role"
+      ],
+      "relatedCaseId": "scarce-expert-judgement",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-087",
+        "LM100-078",
+        "LM100-093"
+      ]
+    },
+    {
+      "id": "LM100-017",
+      "title": "The route is not the delivery",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-route-is-not-the-delivery",
+      "slug": "the-route-is-not-the-delivery",
+      "primaryKnowledgeId": "cognitive-infrastructure",
+      "relatedKnowledgeIds": [
+        "cognitive-infrastructure",
+        "outcome-throughput",
+        "new-abundance-old-constraints",
+        "cognitive-choreography"
+      ],
+      "relatedCaseId": "beyond-replatforming",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-048",
+        "LM100-096",
+        "LM100-095"
+      ]
+    },
+    {
+      "id": "LM100-018",
+      "title": "Saving inputs, not the future?",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/saving-inputs-not-the-future",
+      "slug": "saving-inputs-not-the-future",
+      "primaryKnowledgeId": "continuous-correction",
+      "relatedKnowledgeIds": [
+        "continuous-correction",
+        "intelonomics",
+        "proof-of-learning",
+        "outcome-throughput"
+      ],
+      "relatedCaseId": "when-learning-becomes-infrastructure",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-073",
+        "LM100-081",
+        "LM100-079"
+      ]
+    },
+    {
+      "id": "LM100-019",
+      "title": "Finding the risk sooner",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/finding-the-risk-sooner",
+      "slug": "finding-the-risk-sooner",
+      "primaryKnowledgeId": "architecture-of-attention",
+      "relatedKnowledgeIds": [
+        "architecture-of-attention",
+        "cognitive-role",
+        "outcome-before-use-case",
+        "judgement-in-the-loop"
+      ],
+      "relatedCaseId": "scarce-expert-judgement",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-016",
+        "LM100-030",
+        "LM100-044"
+      ]
+    },
+    {
+      "id": "LM100-020",
+      "title": "Permission to experiment",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/permission-to-experiment",
+      "slug": "permission-to-experiment",
+      "primaryKnowledgeId": "transformative-capability",
+      "relatedKnowledgeIds": [
+        "transformative-capability",
+        "permission-to-redesign",
+        "collective-fluency",
+        "proof-of-learning"
+      ],
+      "relatedCaseId": "when-learning-becomes-infrastructure",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "forward-deployed",
+      "relatedStoryIds": [
+        "LM100-038",
+        "LM100-088",
+        "LM100-063"
+      ]
+    },
+    {
+      "id": "LM100-021",
+      "title": "Prediction has to reach the kitchen",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/prediction-has-to-reach-the-kitchen",
+      "slug": "prediction-has-to-reach-the-kitchen",
+      "primaryKnowledgeId": "outcome-throughput",
+      "relatedKnowledgeIds": [
+        "outcome-throughput",
+        "cognitive-choreography",
+        "constraint-migration"
+      ],
+      "relatedCaseId": "beyond-asset-optimisation",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-053",
+        "LM100-046",
+        "LM100-080"
+      ]
+    },
+    {
+      "id": "LM100-022",
+      "title": "From trial to routine control",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/from-trial-to-routine-control",
+      "slug": "from-trial-to-routine-control",
+      "primaryKnowledgeId": "proof-of-learning",
+      "relatedKnowledgeIds": [
+        "proof-of-learning",
+        "continuous-correction",
+        "cognitive-choreography",
+        "transformative-capability"
+      ],
+      "relatedCaseId": "when-learning-becomes-infrastructure",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-012",
+        "LM100-083",
+        "LM100-081"
+      ]
+    },
+    {
+      "id": "LM100-023",
+      "title": "The advice is not the decision",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-advice-is-not-the-decision",
+      "slug": "the-advice-is-not-the-decision",
+      "primaryKnowledgeId": "judgement-in-the-loop",
+      "relatedKnowledgeIds": [
+        "judgement-in-the-loop",
+        "abundant-intelligence",
+        "intelonomics",
+        "cognitive-role"
+      ],
+      "relatedCaseId": "beyond-banking",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-002",
+        "LM100-034",
+        "LM100-097"
+      ]
+    },
+    {
+      "id": "LM100-024",
+      "title": "The channel changes, not necessarily the incentive",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-channel-changes-not-the-incentive",
+      "slug": "the-channel-changes-not-the-incentive",
+      "primaryKnowledgeId": "accountability-and-authority",
+      "relatedKnowledgeIds": [
+        "accountability-and-authority",
+        "new-abundance-old-constraints",
+        "outcome-throughput",
+        "organisational-ontology"
+      ],
+      "relatedCaseId": "beyond-banking",
+      "relatedPracticeId": "futures",
+      "relatedInterventionId": "future-value-chain",
+      "relatedStoryIds": [
+        "LM100-014",
+        "LM100-015",
+        "LM100-091"
+      ]
+    },
+    {
+      "id": "LM100-025",
+      "title": "What the student learns, not what AI solves",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/what-the-student-learns-not-what-ai-solves",
+      "slug": "what-the-student-learns-not-what-ai-solves",
+      "primaryKnowledgeId": "productive-friction",
+      "relatedKnowledgeIds": [
+        "productive-friction",
+        "collective-fluency",
+        "cognitive-role",
+        "continuous-correction"
+      ],
+      "relatedCaseId": "designing-what-to-leave-undone",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-057",
+        "LM100-076",
+        "LM100-056"
+      ]
+    },
+    {
+      "id": "LM100-026",
+      "title": "When a procurement alert has teeth",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-a-procurement-alert-has-teeth",
+      "slug": "when-a-procurement-alert-has-teeth",
+      "primaryKnowledgeId": "accountability-and-authority",
+      "relatedKnowledgeIds": [
+        "accountability-and-authority",
+        "outcome-throughput",
+        "cognitive-choreography"
+      ],
+      "relatedCaseId": "when-governance-gets-in-the-way",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-043",
+        "LM100-085",
+        "LM100-092"
+      ]
+    },
+    {
+      "id": "LM100-027",
+      "title": "The forest alert needs a guardian",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-forest-alert-needs-a-guardian",
+      "slug": "the-forest-alert-needs-a-guardian",
+      "primaryKnowledgeId": "accountability-and-authority",
+      "relatedKnowledgeIds": [
+        "accountability-and-authority",
+        "collective-fluency",
+        "cognitive-role"
+      ],
+      "relatedCaseId": "when-governance-gets-in-the-way",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-032",
+        "LM100-043",
+        "LM100-050"
+      ]
+    },
+    {
+      "id": "LM100-028",
+      "title": "More copper from the same rock",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/more-copper-from-the-same-rock",
+      "slug": "more-copper-from-the-same-rock",
+      "primaryKnowledgeId": "intelonomics",
+      "relatedKnowledgeIds": [
+        "intelonomics",
+        "outcome-before-use-case",
+        "transformative-capability",
+        "constraint-migration"
+      ],
+      "relatedCaseId": "beyond-asset-optimisation",
+      "relatedPracticeId": "futures",
+      "relatedInterventionId": "future-value-chain",
+      "relatedStoryIds": [
+        "LM100-083",
+        "LM100-084",
+        "LM100-100"
+      ]
+    },
+    {
+      "id": "LM100-029",
+      "title": "A tutor in the student’s pocket",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-tutor-in-the-students-pocket",
+      "slug": "a-tutor-in-the-students-pocket",
+      "primaryKnowledgeId": "proof-of-learning",
+      "relatedKnowledgeIds": [
+        "proof-of-learning",
+        "productive-friction",
+        "cognitive-role"
+      ],
+      "relatedCaseId": "designing-what-to-leave-undone",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-025",
+        "LM100-076",
+        "LM100-009"
+      ]
+    },
+    {
+      "id": "LM100-030",
+      "title": "The clinic is part of the model",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-clinic-is-part-of-the-model",
+      "slug": "the-clinic-is-part-of-the-model",
+      "primaryKnowledgeId": "constraint-migration",
+      "relatedKnowledgeIds": [
+        "constraint-migration",
+        "cognitive-choreography",
+        "judgement-in-the-loop"
+      ],
+      "relatedCaseId": "scarce-expert-judgement",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-006",
+        "LM100-077",
+        "LM100-093"
+      ]
+    },
+    {
+      "id": "LM100-031",
+      "title": "The cheaper pathway is not the same pathway",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-cheaper-pathway-is-not-the-same-pathway",
+      "slug": "the-cheaper-pathway-is-not-the-same-pathway",
+      "primaryKnowledgeId": "intelonomics",
+      "relatedKnowledgeIds": [
+        "intelonomics",
+        "outcome-throughput",
+        "outcome-before-use-case",
+        "judgement-in-the-loop"
+      ],
+      "relatedCaseId": "beyond-replatforming",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-006",
+        "LM100-095",
+        "LM100-093"
+      ]
+    },
+    {
+      "id": "LM100-032",
+      "title": "A warning is not an evacuation",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-warning-is-not-an-evacuation",
+      "slug": "a-warning-is-not-an-evacuation",
+      "primaryKnowledgeId": "cognitive-choreography",
+      "relatedKnowledgeIds": [
+        "cognitive-choreography",
+        "collective-fluency",
+        "constraint-migration"
+      ],
+      "relatedCaseId": "when-governance-gets-in-the-way",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-027",
+        "LM100-037",
+        "LM100-085"
+      ]
+    },
+    {
+      "id": "LM100-033",
+      "title": "The turnaround is a team sport",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-turnaround-is-a-team-sport",
+      "slug": "the-turnaround-is-a-team-sport",
+      "primaryKnowledgeId": "cognitive-choreography",
+      "relatedKnowledgeIds": [
+        "cognitive-choreography",
+        "collective-fluency",
+        "outcome-throughput"
+      ],
+      "relatedCaseId": "a-new-product-a-new-partner-a-new-market",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-048",
+        "LM100-017",
+        "LM100-072"
+      ]
+    },
+    {
+      "id": "LM100-034",
+      "title": "When good advice finds a farmer",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-good-advice-finds-a-farmer",
+      "slug": "when-good-advice-finds-a-farmer",
+      "primaryKnowledgeId": "abundant-intelligence",
+      "relatedKnowledgeIds": [
+        "abundant-intelligence",
+        "constraint-migration",
+        "transformative-capability"
+      ],
+      "relatedCaseId": "the-confidence-to-go",
+      "relatedPracticeId": "futures",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-023",
+        "LM100-042",
+        "LM100-079"
+      ]
+    },
+    {
+      "id": "LM100-035",
+      "title": "A conversation is not a care visit",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-conversation-is-not-a-care-visit",
+      "slug": "a-conversation-is-not-a-care-visit",
+      "primaryKnowledgeId": "cognitive-role",
+      "relatedKnowledgeIds": [
+        "cognitive-role",
+        "architecture-of-attention",
+        "cognitive-choreography",
+        "judgement-in-the-loop"
+      ],
+      "relatedCaseId": "when-ai-deepened-empathy",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-052",
+        "LM100-087",
+        "LM100-074"
+      ]
+    },
+    {
+      "id": "LM100-036",
+      "title": "Search is not judgement",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/search-is-not-judgement",
+      "slug": "search-is-not-judgement",
+      "primaryKnowledgeId": "accountability-and-authority",
+      "relatedKnowledgeIds": [
+        "accountability-and-authority",
+        "judgement-in-the-loop",
+        "cognitive-role"
+      ],
+      "relatedCaseId": "designing-what-to-leave-undone",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-062",
+        "LM100-086",
+        "LM100-092"
+      ]
+    },
+    {
+      "id": "LM100-037",
+      "title": "When the crowd becomes a shared map",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-the-crowd-becomes-a-shared-map",
+      "slug": "when-the-crowd-becomes-a-shared-map",
+      "primaryKnowledgeId": "collective-fluency",
+      "relatedKnowledgeIds": [
+        "collective-fluency",
+        "cognitive-infrastructure",
+        "cognitive-choreography"
+      ],
+      "relatedCaseId": "one-ai-many-minds",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-032",
+        "LM100-050",
+        "LM100-082"
+      ]
+    },
+    {
+      "id": "LM100-038",
+      "title": "Build the team while building the model",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/build-the-team-while-building-the-model",
+      "slug": "build-the-team-while-building-the-model",
+      "primaryKnowledgeId": "transformative-capability",
+      "relatedKnowledgeIds": [
+        "transformative-capability",
+        "cognitive-infrastructure",
+        "collective-fluency",
+        "proof-of-learning"
+      ],
+      "relatedCaseId": "when-learning-becomes-infrastructure",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "forward-deployed",
+      "relatedStoryIds": [
+        "LM100-020",
+        "LM100-088",
+        "LM100-090"
+      ]
+    },
+    {
+      "id": "LM100-039",
+      "title": "Less email, same work?",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/less-email-same-work",
+      "slug": "less-email-same-work",
+      "primaryKnowledgeId": "collective-fluency",
+      "relatedKnowledgeIds": [
+        "collective-fluency",
+        "constraint-migration",
+        "cognitive-choreography",
+        "outcome-throughput"
+      ],
+      "relatedCaseId": "multiplayer-intelligence",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-005",
+        "LM100-004",
+        "LM100-058"
+      ]
+    },
+    {
+      "id": "LM100-040",
+      "title": "When the knowledge commons loses contributors",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-the-knowledge-commons-loses-contributors",
+      "slug": "when-the-knowledge-commons-loses-contributors",
+      "primaryKnowledgeId": "organisational-memory",
+      "relatedKnowledgeIds": [
+        "organisational-memory",
+        "cognitive-infrastructure",
+        "collective-fluency",
+        "abundant-intelligence"
+      ],
+      "relatedCaseId": "when-a-book-becomes-infrastructure",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-003",
+        "LM100-059",
+        "LM100-069"
+      ]
+    },
+    {
+      "id": "LM100-041",
+      "title": "Customer service is more than a short chat",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/customer-service-is-more-than-a-short-chat",
+      "slug": "customer-service-is-more-than-a-short-chat",
+      "primaryKnowledgeId": "intelonomics",
+      "relatedKnowledgeIds": [
+        "intelonomics",
+        "cognitive-role",
+        "outcome-before-use-case"
+      ],
+      "relatedCaseId": "designing-what-to-leave-undone",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-003",
+        "LM100-052",
+        "LM100-071"
+      ]
+    },
+    {
+      "id": "LM100-042",
+      "title": "The right day to plant",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-right-day-to-plant",
+      "slug": "the-right-day-to-plant",
+      "primaryKnowledgeId": "accountability-and-authority",
+      "relatedKnowledgeIds": [
+        "accountability-and-authority",
+        "outcome-before-use-case",
+        "constraint-migration"
+      ],
+      "relatedCaseId": "what-people-learn-to-live-with",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-034",
+        "LM100-079",
+        "LM100-013"
+      ]
+    },
+    {
+      "id": "LM100-043",
+      "title": "Evidence that stops at the border of authority",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/evidence-that-stops-at-the-border-of-authority",
+      "slug": "evidence-that-stops-at-the-border-of-authority",
+      "primaryKnowledgeId": "accountability-and-authority",
+      "relatedKnowledgeIds": [
+        "accountability-and-authority",
+        "cognitive-infrastructure",
+        "organisational-ontology"
+      ],
+      "relatedCaseId": "when-governance-gets-in-the-way",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-026",
+        "LM100-027",
+        "LM100-085"
+      ]
+    },
+    {
+      "id": "LM100-044",
+      "title": "Scarcity makes the forecast a choice",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/scarcity-makes-the-forecast-a-choice",
+      "slug": "scarcity-makes-the-forecast-a-choice",
+      "primaryKnowledgeId": "accountability-and-authority",
+      "relatedKnowledgeIds": [
+        "accountability-and-authority",
+        "outcome-before-use-case",
+        "judgement-in-the-loop"
+      ],
+      "relatedCaseId": "scarce-expert-judgement",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-015",
+        "LM100-027",
+        "LM100-032"
+      ]
+    },
+    {
+      "id": "LM100-045",
+      "title": "Maintenance is a system, not an alert",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/maintenance-is-a-system-not-an-alert",
+      "slug": "maintenance-is-a-system-not-an-alert",
+      "primaryKnowledgeId": "constraint-migration",
+      "relatedKnowledgeIds": [
+        "constraint-migration",
+        "cognitive-choreography",
+        "permission-to-redesign",
+        "outcome-throughput"
+      ],
+      "relatedCaseId": "beyond-asset-optimisation",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-012",
+        "LM100-072",
+        "LM100-084"
+      ]
+    },
+    {
+      "id": "LM100-046",
+      "title": "The leak is not fixed by finding it",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-leak-is-not-fixed-by-finding-it",
+      "slug": "the-leak-is-not-fixed-by-finding-it",
+      "primaryKnowledgeId": "outcome-throughput",
+      "relatedKnowledgeIds": [
+        "outcome-throughput",
+        "constraint-migration",
+        "cognitive-choreography"
+      ],
+      "relatedCaseId": "beyond-asset-optimisation",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-085",
+        "LM100-021",
+        "LM100-095"
+      ]
+    },
+    {
+      "id": "LM100-047",
+      "title": "A review task is not a decision",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-review-task-is-not-a-decision",
+      "slug": "a-review-task-is-not-a-decision",
+      "primaryKnowledgeId": "accountability-and-authority",
+      "relatedKnowledgeIds": [
+        "accountability-and-authority",
+        "judgement-in-the-loop",
+        "architecture-of-attention"
+      ],
+      "relatedCaseId": "when-governance-gets-in-the-way",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-026",
+        "LM100-092",
+        "LM100-036"
+      ]
+    },
+    {
+      "id": "LM100-048",
+      "title": "The delay is in the network",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-delay-is-in-the-network",
+      "slug": "the-delay-is-in-the-network",
+      "primaryKnowledgeId": "cognitive-choreography",
+      "relatedKnowledgeIds": [
+        "cognitive-choreography",
+        "collective-fluency",
+        "outcome-throughput"
+      ],
+      "relatedCaseId": "a-new-product-a-new-partner-a-new-market",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-033",
+        "LM100-017",
+        "LM100-096"
+      ]
+    },
+    {
+      "id": "LM100-049",
+      "title": "New to the model is not new to science",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/new-to-the-model-is-not-new-to-science",
+      "slug": "new-to-the-model-is-not-new-to-science",
+      "primaryKnowledgeId": "continuous-correction",
+      "relatedKnowledgeIds": [
+        "continuous-correction",
+        "productive-friction",
+        "proof-of-learning",
+        "conceptual-cohesion"
+      ],
+      "relatedCaseId": "making-space-to-think",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-010",
+        "LM100-075",
+        "LM100-062"
+      ]
+    },
+    {
+      "id": "LM100-050",
+      "title": "The shared view of a fire",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-shared-view-of-a-fire",
+      "slug": "the-shared-view-of-a-fire",
+      "primaryKnowledgeId": "collective-fluency",
+      "relatedKnowledgeIds": [
+        "collective-fluency",
+        "cognitive-choreography",
+        "judgement-in-the-loop",
+        "proof-of-learning"
+      ],
+      "relatedCaseId": "one-ai-many-minds",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-037",
+        "LM100-027",
+        "LM100-032"
+      ]
+    },
+    {
+      "id": "LM100-051",
+      "title": "When language stops being a trade barrier",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-language-stops-being-a-trade-barrier",
+      "slug": "when-language-stops-being-a-trade-barrier",
+      "primaryKnowledgeId": "intelonomics",
+      "relatedKnowledgeIds": [
+        "intelonomics",
+        "new-abundance-old-constraints",
+        "transformative-capability"
+      ],
+      "relatedCaseId": "when-transparency-isnt-the-answer",
+      "relatedPracticeId": "futures",
+      "relatedInterventionId": "future-value-chain",
+      "relatedStoryIds": [
+        "LM100-013",
+        "LM100-091",
+        "LM100-097"
+      ]
+    },
+    {
+      "id": "LM100-052",
+      "title": "Worse at the task, better for the system",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/worse-at-the-task-better-for-the-system",
+      "slug": "worse-at-the-task-better-for-the-system",
+      "primaryKnowledgeId": "outcome-throughput",
+      "relatedKnowledgeIds": [
+        "outcome-throughput",
+        "intelonomics",
+        "constraint-migration",
+        "cognitive-role"
+      ],
+      "relatedCaseId": "scarce-expert-judgement",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-001",
+        "LM100-041",
+        "LM100-070"
+      ]
+    },
+    {
+      "id": "LM100-053",
+      "title": "Old rules make new intelligence deployable",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/old-rules-make-new-intelligence-deployable",
+      "slug": "old-rules-make-new-intelligence-deployable",
+      "primaryKnowledgeId": "intelonomics",
+      "relatedKnowledgeIds": [
+        "intelonomics",
+        "organisational-memory",
+        "cognitive-infrastructure",
+        "outcome-throughput"
+      ],
+      "relatedCaseId": "making-space-to-think",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-054",
+        "LM100-061",
+        "LM100-089"
+      ]
+    },
+    {
+      "id": "LM100-054",
+      "title": "The right to override is a design choice",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-right-to-override-is-a-design-choice",
+      "slug": "the-right-to-override-is-a-design-choice",
+      "primaryKnowledgeId": "judgement-in-the-loop",
+      "relatedKnowledgeIds": [
+        "judgement-in-the-loop",
+        "productive-friction",
+        "architecture-of-attention",
+        "cognitive-role"
+      ],
+      "relatedCaseId": "when-governance-gets-in-the-way",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-055",
+        "LM100-087",
+        "LM100-099"
+      ]
+    },
+    {
+      "id": "LM100-055",
+      "title": "An adjustment is not an improvement",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/an-adjustment-is-not-an-improvement",
+      "slug": "an-adjustment-is-not-an-improvement",
+      "primaryKnowledgeId": "judgement-in-the-loop",
+      "relatedKnowledgeIds": [
+        "judgement-in-the-loop",
+        "continuous-correction",
+        "architecture-of-attention"
+      ],
+      "relatedCaseId": "scarce-expert-judgement",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-054",
+        "LM100-056",
+        "LM100-099"
+      ]
+    },
+    {
+      "id": "LM100-056",
+      "title": "Less feedback can teach more",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/less-feedback-can-teach-more",
+      "slug": "less-feedback-can-teach-more",
+      "primaryKnowledgeId": "architecture-of-attention",
+      "relatedKnowledgeIds": [
+        "architecture-of-attention",
+        "productive-friction",
+        "proof-of-learning",
+        "cognitive-role"
+      ],
+      "relatedCaseId": "when-learning-becomes-infrastructure",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-025",
+        "LM100-055",
+        "LM100-057"
+      ]
+    },
+    {
+      "id": "LM100-057",
+      "title": "Doing the work is not learning the work",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/doing-the-work-is-not-learning-the-work",
+      "slug": "doing-the-work-is-not-learning-the-work",
+      "primaryKnowledgeId": "productive-friction",
+      "relatedKnowledgeIds": [
+        "productive-friction",
+        "proof-of-learning",
+        "judgement-in-the-loop"
+      ],
+      "relatedCaseId": "designing-what-to-leave-undone",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-025",
+        "LM100-001",
+        "LM100-076"
+      ]
+    },
+    {
+      "id": "LM100-058",
+      "title": "The pull request has to land",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-pull-request-has-to-land",
+      "slug": "the-pull-request-has-to-land",
+      "primaryKnowledgeId": "collective-fluency",
+      "relatedKnowledgeIds": [
+        "collective-fluency",
+        "constraint-migration",
+        "organisational-memory",
+        "outcome-throughput"
+      ],
+      "relatedCaseId": "multiplayer-intelligence",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-001",
+        "LM100-039",
+        "LM100-004"
+      ]
+    },
+    {
+      "id": "LM100-059",
+      "title": "A client meeting becomes institutional memory",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-client-meeting-becomes-institutional-memory",
+      "slug": "a-client-meeting-becomes-institutional-memory",
+      "primaryKnowledgeId": "organisational-memory",
+      "relatedKnowledgeIds": [
+        "organisational-memory",
+        "cognitive-infrastructure",
+        "cognitive-choreography"
+      ],
+      "relatedCaseId": "when-a-book-becomes-infrastructure",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-003",
+        "LM100-040",
+        "LM100-074"
+      ]
+    },
+    {
+      "id": "LM100-060",
+      "title": "When a technician’s experience becomes shared",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-a-technicians-experience-becomes-shared",
+      "slug": "when-a-technicians-experience-becomes-shared",
+      "primaryKnowledgeId": "organisational-memory",
+      "relatedKnowledgeIds": [
+        "organisational-memory",
+        "cognitive-infrastructure",
+        "proof-of-learning"
+      ],
+      "relatedCaseId": "when-a-book-becomes-infrastructure",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-098",
+        "LM100-081",
+        "LM100-003"
+      ]
+    },
+    {
+      "id": "LM100-061",
+      "title": "A common language for plant intelligence",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-common-language-for-plant-intelligence",
+      "slug": "a-common-language-for-plant-intelligence",
+      "primaryKnowledgeId": "conceptual-cohesion",
+      "relatedKnowledgeIds": [
+        "conceptual-cohesion",
+        "organisational-ontology",
+        "organisational-memory",
+        "cognitive-infrastructure"
+      ],
+      "relatedCaseId": "when-a-book-becomes-infrastructure",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-082",
+        "LM100-072",
+        "LM100-098"
+      ]
+    },
+    {
+      "id": "LM100-062",
+      "title": "A citation must be earned",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-citation-must-be-earned",
+      "slug": "a-citation-must-be-earned",
+      "primaryKnowledgeId": "productive-friction",
+      "relatedKnowledgeIds": [
+        "productive-friction",
+        "judgement-in-the-loop",
+        "accountability-and-authority",
+        "premature-closure"
+      ],
+      "relatedCaseId": "making-space-to-think",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-036",
+        "LM100-049",
+        "LM100-075"
+      ]
+    },
+    {
+      "id": "LM100-063",
+      "title": "Stopping a pilot is also learning",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/stopping-a-pilot-is-also-learning",
+      "slug": "stopping-a-pilot-is-also-learning",
+      "primaryKnowledgeId": "proof-of-learning",
+      "relatedKnowledgeIds": [
+        "proof-of-learning",
+        "six-quarter-walk",
+        "continuous-correction",
+        "permission-to-redesign"
+      ],
+      "relatedCaseId": "when-learning-becomes-infrastructure",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-064",
+        "LM100-067",
+        "LM100-020"
+      ]
+    },
+    {
+      "id": "LM100-064",
+      "title": "A model cannot procure its way into care",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-model-cannot-procure-its-way-into-care",
+      "slug": "a-model-cannot-procure-its-way-into-care",
+      "primaryKnowledgeId": "last-mile-diagnosis",
+      "relatedKnowledgeIds": [
+        "last-mile-diagnosis",
+        "permission-to-redesign",
+        "six-quarter-walk",
+        "proof-of-learning"
+      ],
+      "relatedCaseId": "beyond-replatforming",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-063",
+        "LM100-077",
+        "LM100-038"
+      ]
+    },
+    {
+      "id": "LM100-065",
+      "title": "When a risk model loses its mandate",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-a-risk-model-loses-its-mandate",
+      "slug": "when-a-risk-model-loses-its-mandate",
+      "primaryKnowledgeId": "continuous-correction",
+      "relatedKnowledgeIds": [
+        "continuous-correction",
+        "accountability-and-authority",
+        "last-mile-diagnosis",
+        "judgement-in-the-loop"
+      ],
+      "relatedCaseId": "when-governance-gets-in-the-way",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-015",
+        "LM100-066",
+        "LM100-094"
+      ]
+    },
+    {
+      "id": "LM100-066",
+      "title": "A rule that cannot hear an objection",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-rule-that-cannot-hear-an-objection",
+      "slug": "a-rule-that-cannot-hear-an-objection",
+      "primaryKnowledgeId": "accountability-and-authority",
+      "relatedKnowledgeIds": [
+        "accountability-and-authority",
+        "continuous-correction",
+        "productive-friction",
+        "organisational-ontology"
+      ],
+      "relatedCaseId": "undoing-the-ritual",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-065",
+        "LM100-094",
+        "LM100-068"
+      ]
+    },
+    {
+      "id": "LM100-067",
+      "title": "Permission to operate is not permanent",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/permission-to-operate-is-not-permanent",
+      "slug": "permission-to-operate-is-not-permanent",
+      "primaryKnowledgeId": "continuous-correction",
+      "relatedKnowledgeIds": [
+        "continuous-correction",
+        "permission-to-redesign",
+        "accountability-and-authority",
+        "proof-of-learning"
+      ],
+      "relatedCaseId": "when-governance-gets-in-the-way",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-063",
+        "LM100-065",
+        "LM100-068"
+      ]
+    },
+    {
+      "id": "LM100-068",
+      "title": "A match is not an identification",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-match-is-not-an-identification",
+      "slug": "a-match-is-not-an-identification",
+      "primaryKnowledgeId": "premature-closure",
+      "relatedKnowledgeIds": [
+        "premature-closure",
+        "judgement-in-the-loop",
+        "productive-friction",
+        "accountability-and-authority"
+      ],
+      "relatedCaseId": "designing-what-to-leave-undone",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-099",
+        "LM100-015",
+        "LM100-036"
+      ]
+    },
+    {
+      "id": "LM100-069",
+      "title": "When a cover letter stops signalling effort",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-a-cover-letter-stops-signalling-effort",
+      "slug": "when-a-cover-letter-stops-signalling-effort",
+      "primaryKnowledgeId": "organisational-memory",
+      "relatedKnowledgeIds": [
+        "organisational-memory",
+        "productive-friction",
+        "intelonomics",
+        "conceptual-cohesion"
+      ],
+      "relatedCaseId": "when-transparency-isnt-the-answer",
+      "relatedPracticeId": "futures",
+      "relatedInterventionId": "future-value-chain",
+      "relatedStoryIds": [
+        "LM100-070",
+        "LM100-040",
+        "LM100-073"
+      ]
+    },
+    {
+      "id": "LM100-070",
+      "title": "More job posts, not more jobs",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/more-job-posts-not-more-jobs",
+      "slug": "more-job-posts-not-more-jobs",
+      "primaryKnowledgeId": "outcome-throughput",
+      "relatedKnowledgeIds": [
+        "outcome-throughput",
+        "intelonomics",
+        "constraint-migration",
+        "productive-friction"
+      ],
+      "relatedCaseId": "multiplayer-intelligence",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-001",
+        "LM100-052",
+        "LM100-069"
+      ]
+    },
+    {
+      "id": "LM100-071",
+      "title": "What counts is the marginal contribution",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/what-counts-is-the-marginal-contribution",
+      "slug": "what-counts-is-the-marginal-contribution",
+      "primaryKnowledgeId": "intelonomics",
+      "relatedKnowledgeIds": [
+        "intelonomics",
+        "outcome-before-use-case",
+        "last-mile-diagnosis",
+        "outcome-throughput"
+      ],
+      "relatedCaseId": "beyond-replatforming",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "value-hacking-sprint",
+      "relatedStoryIds": [
+        "LM100-052",
+        "LM100-041",
+        "LM100-089"
+      ]
+    },
+    {
+      "id": "LM100-072",
+      "title": "A plant needs shared situational awareness",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-plant-needs-shared-situational-awareness",
+      "slug": "a-plant-needs-shared-situational-awareness",
+      "primaryKnowledgeId": "cognitive-choreography",
+      "relatedKnowledgeIds": [
+        "cognitive-choreography",
+        "collective-fluency",
+        "architecture-of-attention",
+        "organisational-memory"
+      ],
+      "relatedCaseId": "multiplayer-intelligence",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-045",
+        "LM100-061",
+        "LM100-084"
+      ]
+    },
+    {
+      "id": "LM100-073",
+      "title": "A model changes the behaviour it measures",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-model-changes-the-behaviour-it-measures",
+      "slug": "a-model-changes-the-behaviour-it-measures",
+      "primaryKnowledgeId": "continuous-correction",
+      "relatedKnowledgeIds": [
+        "continuous-correction",
+        "organisational-ontology",
+        "proof-of-learning",
+        "accountability-and-authority"
+      ],
+      "relatedCaseId": "when-transparency-isnt-the-answer",
+      "relatedPracticeId": "futures",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-018",
+        "LM100-069",
+        "LM100-097"
+      ]
+    },
+    {
+      "id": "LM100-074",
+      "title": "The note is not the clinical record until checked",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-note-is-not-the-clinical-record-until-checked",
+      "slug": "the-note-is-not-the-clinical-record-until-checked",
+      "primaryKnowledgeId": "organisational-memory",
+      "relatedKnowledgeIds": [
+        "organisational-memory",
+        "judgement-in-the-loop",
+        "productive-friction",
+        "cognitive-role"
+      ],
+      "relatedCaseId": "making-space-to-think",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-059",
+        "LM100-062",
+        "LM100-075"
+      ]
+    },
+    {
+      "id": "LM100-075",
+      "title": "Publishing faster can create an editing debt",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/publishing-faster-can-create-an-editing-debt",
+      "slug": "publishing-faster-can-create-an-editing-debt",
+      "primaryKnowledgeId": "continuous-correction",
+      "relatedKnowledgeIds": [
+        "continuous-correction",
+        "organisational-memory",
+        "productive-friction",
+        "proof-of-learning"
+      ],
+      "relatedCaseId": "multiplayer-intelligence",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-062",
+        "LM100-049",
+        "LM100-074"
+      ]
+    },
+    {
+      "id": "LM100-076",
+      "title": "The teacher designs the AI learning experience",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-teacher-designs-the-ai-learning-experience",
+      "slug": "the-teacher-designs-the-ai-learning-experience",
+      "primaryKnowledgeId": "proof-of-learning",
+      "relatedKnowledgeIds": [
+        "proof-of-learning",
+        "productive-friction",
+        "cognitive-choreography",
+        "collective-fluency"
+      ],
+      "relatedCaseId": "designing-what-to-leave-undone",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-025",
+        "LM100-029",
+        "LM100-057"
+      ]
+    },
+    {
+      "id": "LM100-077",
+      "title": "A protocol is part of the screening system",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-protocol-is-part-of-the-screening-system",
+      "slug": "a-protocol-is-part-of-the-screening-system",
+      "primaryKnowledgeId": "cognitive-choreography",
+      "relatedKnowledgeIds": [
+        "cognitive-choreography",
+        "continuous-correction",
+        "proof-of-learning",
+        "last-mile-diagnosis"
+      ],
+      "relatedCaseId": "beyond-replatforming",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-030",
+        "LM100-006",
+        "LM100-093"
+      ]
+    },
+    {
+      "id": "LM100-078",
+      "title": "The critical alert needs a clinical response",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-critical-alert-needs-a-clinical-response",
+      "slug": "the-critical-alert-needs-a-clinical-response",
+      "primaryKnowledgeId": "architecture-of-attention",
+      "relatedKnowledgeIds": [
+        "architecture-of-attention",
+        "judgement-in-the-loop",
+        "cognitive-role"
+      ],
+      "relatedCaseId": "scarce-expert-judgement",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-016",
+        "LM100-087",
+        "LM100-035"
+      ]
+    },
+    {
+      "id": "LM100-079",
+      "title": "The right sample changes the answer",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-right-sample-changes-the-answer",
+      "slug": "the-right-sample-changes-the-answer",
+      "primaryKnowledgeId": "judgement-in-the-loop",
+      "relatedKnowledgeIds": [
+        "judgement-in-the-loop",
+        "productive-friction",
+        "cognitive-role",
+        "proof-of-learning"
+      ],
+      "relatedCaseId": "designing-what-to-leave-undone",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-034",
+        "LM100-030",
+        "LM100-093"
+      ]
+    },
+    {
+      "id": "LM100-080",
+      "title": "Rehabilitation begins before extraction ends",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/rehabilitation-begins-before-extraction-ends",
+      "slug": "rehabilitation-begins-before-extraction-ends",
+      "primaryKnowledgeId": "outcome-throughput",
+      "relatedKnowledgeIds": [
+        "outcome-throughput",
+        "constraint-migration",
+        "outcome-before-use-case"
+      ],
+      "relatedCaseId": "beyond-asset-optimisation",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-028",
+        "LM100-046",
+        "LM100-027"
+      ]
+    },
+    {
+      "id": "LM100-081",
+      "title": "Quality control becomes the learning loop",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/quality-control-becomes-the-learning-loop",
+      "slug": "quality-control-becomes-the-learning-loop",
+      "primaryKnowledgeId": "continuous-correction",
+      "relatedKnowledgeIds": [
+        "continuous-correction",
+        "cognitive-infrastructure",
+        "organisational-memory",
+        "outcome-throughput"
+      ],
+      "relatedCaseId": "when-learning-becomes-infrastructure",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-022",
+        "LM100-060",
+        "LM100-018"
+      ]
+    },
+    {
+      "id": "LM100-082",
+      "title": "A common language for public spending",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-common-language-for-public-spending",
+      "slug": "a-common-language-for-public-spending",
+      "primaryKnowledgeId": "conceptual-cohesion",
+      "relatedKnowledgeIds": [
+        "conceptual-cohesion",
+        "organisational-ontology",
+        "collective-fluency",
+        "cognitive-infrastructure"
+      ],
+      "relatedCaseId": "when-a-book-becomes-infrastructure",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-061",
+        "LM100-007",
+        "LM100-037"
+      ]
+    },
+    {
+      "id": "LM100-083",
+      "title": "Less intervention, more stable operation",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/less-intervention-more-stable-operation",
+      "slug": "less-intervention-more-stable-operation",
+      "primaryKnowledgeId": "intelonomics",
+      "relatedKnowledgeIds": [
+        "intelonomics",
+        "cognitive-role",
+        "outcome-throughput",
+        "judgement-in-the-loop"
+      ],
+      "relatedCaseId": "beyond-asset-optimisation",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-022",
+        "LM100-012",
+        "LM100-028"
+      ]
+    },
+    {
+      "id": "LM100-084",
+      "title": "Lost production is the real cost",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/lost-production-is-the-real-cost",
+      "slug": "lost-production-is-the-real-cost",
+      "primaryKnowledgeId": "outcome-throughput",
+      "relatedKnowledgeIds": [
+        "outcome-throughput",
+        "intelonomics",
+        "cognitive-choreography",
+        "constraint-migration"
+      ],
+      "relatedCaseId": "beyond-asset-optimisation",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-045",
+        "LM100-072",
+        "LM100-100"
+      ]
+    },
+    {
+      "id": "LM100-085",
+      "title": "The utility sees a fault, but someone must fix it",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-utility-sees-a-fault-but-someone-must-fix-it",
+      "slug": "the-utility-sees-a-fault-but-someone-must-fix-it",
+      "primaryKnowledgeId": "accountability-and-authority",
+      "relatedKnowledgeIds": [
+        "accountability-and-authority",
+        "cognitive-choreography",
+        "outcome-throughput"
+      ],
+      "relatedCaseId": "when-governance-gets-in-the-way",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-046",
+        "LM100-026",
+        "LM100-032"
+      ]
+    },
+    {
+      "id": "LM100-086",
+      "title": "Prometea redesigns the judicial workflow",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/prometea-redesigns-the-judicial-workflow",
+      "slug": "prometea-redesigns-the-judicial-workflow",
+      "primaryKnowledgeId": "permission-to-redesign",
+      "relatedKnowledgeIds": [
+        "permission-to-redesign",
+        "outcome-throughput",
+        "accountability-and-authority"
+      ],
+      "relatedCaseId": "undoing-the-ritual",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-036",
+        "LM100-062",
+        "LM100-092"
+      ]
+    },
+    {
+      "id": "LM100-087",
+      "title": "Better detection does not guarantee better recognition",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/better-detection-does-not-guarantee-better-recognition",
+      "slug": "better-detection-does-not-guarantee-better-recognition",
+      "primaryKnowledgeId": "architecture-of-attention",
+      "relatedKnowledgeIds": [
+        "architecture-of-attention",
+        "judgement-in-the-loop",
+        "productive-friction"
+      ],
+      "relatedCaseId": "scarce-expert-judgement",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-016",
+        "LM100-078",
+        "LM100-054"
+      ]
+    },
+    {
+      "id": "LM100-088",
+      "title": "The bank reorganises around analytics",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-bank-reorganises-around-analytics",
+      "slug": "the-bank-reorganises-around-analytics",
+      "primaryKnowledgeId": "cognitive-role",
+      "relatedKnowledgeIds": [
+        "cognitive-role",
+        "cognitive-infrastructure",
+        "continuous-correction",
+        "intelonomics"
+      ],
+      "relatedCaseId": "beyond-replatforming",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "forward-deployed",
+      "relatedStoryIds": [
+        "LM100-038",
+        "LM100-020",
+        "LM100-061"
+      ]
+    },
+    {
+      "id": "LM100-089",
+      "title": "Supply-chain economics beyond the factory",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/supply-chain-economics-beyond-the-factory",
+      "slug": "supply-chain-economics-beyond-the-factory",
+      "primaryKnowledgeId": "intelonomics",
+      "relatedKnowledgeIds": [
+        "intelonomics",
+        "outcome-throughput",
+        "constraint-migration"
+      ],
+      "relatedCaseId": "a-new-product-a-new-partner-a-new-market",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-090",
+        "LM100-053",
+        "LM100-096"
+      ]
+    },
+    {
+      "id": "LM100-090",
+      "title": "Making product variety operationally possible",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/making-product-variety-operationally-possible",
+      "slug": "making-product-variety-operationally-possible",
+      "primaryKnowledgeId": "cognitive-infrastructure",
+      "relatedKnowledgeIds": [
+        "cognitive-infrastructure",
+        "permission-to-redesign",
+        "transformative-capability"
+      ],
+      "relatedCaseId": "beyond-replatforming",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-089",
+        "LM100-061",
+        "LM100-038"
+      ]
+    },
+    {
+      "id": "LM100-091",
+      "title": "Credit decisions at the individual economics level",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/credit-decisions-at-the-individual-economics-level",
+      "slug": "credit-decisions-at-the-individual-economics-level",
+      "primaryKnowledgeId": "intelonomics",
+      "relatedKnowledgeIds": [
+        "intelonomics",
+        "transformative-capability",
+        "accountability-and-authority"
+      ],
+      "relatedCaseId": "beyond-banking",
+      "relatedPracticeId": "futures",
+      "relatedInterventionId": "future-value-chain",
+      "relatedStoryIds": [
+        "LM100-051",
+        "LM100-097",
+        "LM100-024"
+      ]
+    },
+    {
+      "id": "LM100-092",
+      "title": "Faster eligibility with retained officer authority",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/faster-eligibility-with-retained-officer-authority",
+      "slug": "faster-eligibility-with-retained-officer-authority",
+      "primaryKnowledgeId": "accountability-and-authority",
+      "relatedKnowledgeIds": [
+        "accountability-and-authority",
+        "judgement-in-the-loop",
+        "outcome-throughput"
+      ],
+      "relatedCaseId": "when-governance-gets-in-the-way",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-036",
+        "LM100-047",
+        "LM100-026"
+      ]
+    },
+    {
+      "id": "LM100-093",
+      "title": "The local validation that changes the choice",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-local-validation-that-changes-the-choice",
+      "slug": "the-local-validation-that-changes-the-choice",
+      "primaryKnowledgeId": "judgement-in-the-loop",
+      "relatedKnowledgeIds": [
+        "judgement-in-the-loop",
+        "proof-of-learning",
+        "productive-friction"
+      ],
+      "relatedCaseId": "when-learning-becomes-infrastructure",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-030",
+        "LM100-079",
+        "LM100-016"
+      ]
+    },
+    {
+      "id": "LM100-094",
+      "title": "When digital proof becomes an access barrier",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-digital-proof-becomes-an-access-barrier",
+      "slug": "when-digital-proof-becomes-an-access-barrier",
+      "primaryKnowledgeId": "accountability-and-authority",
+      "relatedKnowledgeIds": [
+        "accountability-and-authority",
+        "productive-friction",
+        "last-mile-diagnosis"
+      ],
+      "relatedCaseId": "when-governance-gets-in-the-way",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-066",
+        "LM100-065",
+        "LM100-092"
+      ]
+    },
+    {
+      "id": "LM100-095",
+      "title": "Blood delivery changes the inventory economics",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/blood-delivery-changes-the-inventory-economics",
+      "slug": "blood-delivery-changes-the-inventory-economics",
+      "primaryKnowledgeId": "intelonomics",
+      "relatedKnowledgeIds": [
+        "intelonomics",
+        "outcome-throughput",
+        "constraint-migration"
+      ],
+      "relatedCaseId": "beyond-asset-optimisation",
+      "relatedPracticeId": "futures",
+      "relatedInterventionId": "future-value-chain",
+      "relatedStoryIds": [
+        "LM100-017",
+        "LM100-031",
+        "LM100-089"
+      ]
+    },
+    {
+      "id": "LM100-096",
+      "title": "One logistics view for several departments",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/one-logistics-view-for-several-departments",
+      "slug": "one-logistics-view-for-several-departments",
+      "primaryKnowledgeId": "collective-fluency",
+      "relatedKnowledgeIds": [
+        "collective-fluency",
+        "cognitive-choreography",
+        "organisational-memory"
+      ],
+      "relatedCaseId": "a-new-product-a-new-partner-a-new-market",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-017",
+        "LM100-048",
+        "LM100-089"
+      ]
+    },
+    {
+      "id": "LM100-097",
+      "title": "The economic value of serving marginal borrowers",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-economic-value-of-serving-marginal-borrowers",
+      "slug": "the-economic-value-of-serving-marginal-borrowers",
+      "primaryKnowledgeId": "intelonomics",
+      "relatedKnowledgeIds": [
+        "intelonomics",
+        "transformative-capability",
+        "outcome-before-use-case"
+      ],
+      "relatedCaseId": "beyond-banking",
+      "relatedPracticeId": "futures",
+      "relatedInterventionId": "proof-of-learning",
+      "relatedStoryIds": [
+        "LM100-023",
+        "LM100-091",
+        "LM100-051"
+      ]
+    },
+    {
+      "id": "LM100-098",
+      "title": "Engineering knowledge becomes shared infrastructure",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/engineering-knowledge-becomes-shared-infrastructure",
+      "slug": "engineering-knowledge-becomes-shared-infrastructure",
+      "primaryKnowledgeId": "organisational-memory",
+      "relatedKnowledgeIds": [
+        "organisational-memory",
+        "cognitive-choreography",
+        "collective-fluency"
+      ],
+      "relatedCaseId": "when-a-book-becomes-infrastructure",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-060",
+        "LM100-061",
+        "LM100-004"
+      ]
+    },
+    {
+      "id": "LM100-099",
+      "title": "When AI agreement feels like confirmation",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-ai-agreement-feels-like-confirmation",
+      "slug": "when-ai-agreement-feels-like-confirmation",
+      "primaryKnowledgeId": "judgement-in-the-loop",
+      "relatedKnowledgeIds": [
+        "judgement-in-the-loop",
+        "premature-closure",
+        "productive-friction"
+      ],
+      "relatedCaseId": "designing-what-to-leave-undone",
+      "relatedPracticeId": "intelligence",
+      "relatedInterventionId": "cognitive-design",
+      "relatedStoryIds": [
+        "LM100-054",
+        "LM100-068",
+        "LM100-087"
+      ]
+    },
+    {
+      "id": "LM100-100",
+      "title": "Measuring the portfolio, not the LLM",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/measuring-the-portfolio-not-the-llm",
+      "slug": "measuring-the-portfolio-not-the-llm",
+      "primaryKnowledgeId": "intelonomics",
+      "relatedKnowledgeIds": [
+        "intelonomics",
+        "outcome-throughput",
+        "outcome-before-use-case"
+      ],
+      "relatedCaseId": "beyond-replatforming",
+      "relatedPracticeId": "evolution",
+      "relatedInterventionId": "last-mile-diagnostic",
+      "relatedStoryIds": [
+        "LM100-028",
+        "LM100-084",
+        "LM100-071"
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "collective-fluency",
+      "name": "Collective Fluency",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
+      "relatedLastMile100Ids": [
+        "LM100-003",
+        "LM100-004",
+        "LM100-058"
+      ]
+    },
+    {
+      "id": "constraint-migration",
+      "name": "Constraint Migration",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
+      "relatedLastMile100Ids": [
+        "LM100-008",
+        "LM100-030",
+        "LM100-058"
+      ]
+    },
+    {
+      "id": "outcome-throughput",
+      "name": "Outcome Throughput",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
+      "relatedLastMile100Ids": [
+        "LM100-001",
+        "LM100-046",
+        "LM100-052"
+      ]
+    },
+    {
+      "id": "intelonomics",
+      "name": "Intelonomics",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/intelonomics",
+      "relatedLastMile100Ids": [
+        "LM100-013",
+        "LM100-031",
+        "LM100-071"
+      ]
+    },
+    {
+      "id": "last-mile-of-ai",
+      "name": "The Last Mile of AI",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-of-ai",
+      "relatedLastMile100Ids": [
+        "LM100-001",
+        "LM100-026",
+        "LM100-006"
+      ]
+    },
+    {
+      "id": "cognitive-infrastructure",
+      "name": "Cognitive Infrastructure",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
+      "relatedLastMile100Ids": [
+        "LM100-017",
+        "LM100-061",
+        "LM100-090"
+      ]
+    },
+    {
+      "id": "abundant-intelligence",
+      "name": "Abundant Intelligence",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/abundant-intelligence",
+      "relatedLastMile100Ids": [
+        "LM100-023",
+        "LM100-034",
+        "LM100-040"
+      ]
+    },
+    {
+      "id": "cognitive-role",
+      "name": "Cognitive Role",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-role",
+      "relatedLastMile100Ids": [
+        "LM100-035",
+        "LM100-036",
+        "LM100-088"
+      ]
+    },
+    {
+      "id": "accountability-and-authority",
+      "name": "Accountability & Authority",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority",
+      "relatedLastMile100Ids": [
+        "LM100-026",
+        "LM100-043",
+        "LM100-014"
+      ]
+    },
+    {
+      "id": "proof-of-learning",
+      "name": "Proof of Learning",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/proof-of-learning",
+      "relatedLastMile100Ids": [
+        "LM100-022",
+        "LM100-063",
+        "LM100-093"
+      ]
+    },
+    {
+      "id": "cognitive-choreography",
+      "name": "Cognitive Choreography",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-choreography",
+      "relatedLastMile100Ids": [
+        "LM100-004",
+        "LM100-006",
+        "LM100-012"
+      ]
+    },
+    {
+      "id": "six-quarter-walk",
+      "name": "The Six-Quarter Walk",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/six-quarter-walk",
+      "relatedLastMile100Ids": [
+        "LM100-063",
+        "LM100-064"
+      ]
+    },
+    {
+      "id": "continuous-correction",
+      "name": "Continuous Correction",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/continuous-correction",
+      "relatedLastMile100Ids": [
+        "LM100-049",
+        "LM100-067",
+        "LM100-081"
+      ]
+    },
+    {
+      "id": "architecture-of-attention",
+      "name": "Architecture of Attention",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/architecture-of-attention",
+      "relatedLastMile100Ids": [
+        "LM100-016",
+        "LM100-056",
+        "LM100-087"
+      ]
+    },
+    {
+      "id": "productive-friction",
+      "name": "Productive Friction",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/productive-friction",
+      "relatedLastMile100Ids": [
+        "LM100-007",
+        "LM100-025",
+        "LM100-062"
+      ]
+    },
+    {
+      "id": "conceptual-cohesion",
+      "name": "Conceptual Cohesion",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/conceptual-cohesion",
+      "relatedLastMile100Ids": [
+        "LM100-061",
+        "LM100-082",
+        "LM100-004"
+      ]
+    },
+    {
+      "id": "organisational-ontology",
+      "name": "Organisational Ontology",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/organisational-ontology",
+      "relatedLastMile100Ids": [
+        "LM100-015",
+        "LM100-061",
+        "LM100-082"
+      ]
+    },
+    {
+      "id": "outcome-before-use-case",
+      "name": "Outcome Before Use Case",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/outcome-before-use-case",
+      "relatedLastMile100Ids": [
+        "LM100-015",
+        "LM100-041",
+        "LM100-100"
+      ]
+    },
+    {
+      "id": "judgement-in-the-loop",
+      "name": "Judgement in the Loop",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop",
+      "relatedLastMile100Ids": [
+        "LM100-002",
+        "LM100-054",
+        "LM100-099"
+      ]
+    },
+    {
+      "id": "last-mile-diagnosis",
+      "name": "Last Mile Diagnosis",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis",
+      "relatedLastMile100Ids": [
+        "LM100-001",
+        "LM100-064",
+        "LM100-077"
+      ]
+    },
+    {
+      "id": "permission-to-redesign",
+      "name": "Permission to Redesign",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/permission-to-redesign",
+      "relatedLastMile100Ids": [
+        "LM100-020",
+        "LM100-086",
+        "LM100-090"
+      ]
+    },
+    {
+      "id": "premature-closure",
+      "name": "Premature Closure",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/premature-closure",
+      "relatedLastMile100Ids": [
+        "LM100-068",
+        "LM100-062",
+        "LM100-099"
+      ]
+    },
+    {
+      "id": "new-abundance-old-constraints",
+      "name": "New Abundance, Old Constraints",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/new-abundance-old-constraints",
+      "relatedLastMile100Ids": [
+        "LM100-017",
+        "LM100-024",
+        "LM100-051"
+      ]
+    },
+    {
+      "id": "organisational-memory",
+      "name": "Organisational Memory",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/organisational-memory",
+      "relatedLastMile100Ids": [
+        "LM100-040",
+        "LM100-059",
+        "LM100-074"
+      ]
+    },
+    {
+      "id": "transformative-capability",
+      "name": "Transformative Capability",
+      "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/transformative-capability",
+      "relatedLastMile100Ids": [
+        "LM100-020",
+        "LM100-038",
+        "LM100-090"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "beyond-asset-optimisation",
+      "name": "When better intelligence reveals a bigger opportunity",
+      "canonicalUrl": "https://www.weundo.co/cases/beyond-asset-optimisation"
+    },
+    {
+      "id": "beyond-banking",
+      "name": "Beyond banking",
+      "canonicalUrl": "https://www.weundo.co/cases/beyond-banking"
+    },
+    {
+      "id": "a-new-product-a-new-partner-a-new-market",
+      "name": "A new product, a new partner, a new market",
+      "canonicalUrl": "https://www.weundo.co/cases/a-new-product-a-new-partner-a-new-market"
+    },
+    {
+      "id": "one-ai-many-minds",
+      "name": "One AI, many minds",
+      "canonicalUrl": "https://www.weundo.co/cases/one-ai-many-minds"
+    },
+    {
+      "id": "multiplayer-intelligence",
+      "name": "From single-player to multiplayer intelligence",
+      "canonicalUrl": "https://www.weundo.co/cases/multiplayer-intelligence"
+    },
+    {
+      "id": "undoing-the-ritual",
+      "name": "Remembering the reason, undoing the ritual",
+      "canonicalUrl": "https://www.weundo.co/cases/undoing-the-ritual"
+    },
+    {
+      "id": "beyond-replatforming",
+      "name": "Beyond replatforming",
+      "canonicalUrl": "https://www.weundo.co/cases/beyond-replatforming"
+    },
+    {
+      "id": "when-learning-becomes-infrastructure",
+      "name": "When learning becomes infrastructure",
+      "canonicalUrl": "https://www.weundo.co/cases/when-learning-becomes-infrastructure"
+    },
+    {
+      "id": "scarce-expert-judgement",
+      "name": "Designing for scarce expert judgement",
+      "canonicalUrl": "https://www.weundo.co/cases/scarce-expert-judgement"
+    },
+    {
+      "id": "when-governance-gets-in-the-way",
+      "name": "When governance gets in the way",
+      "canonicalUrl": "https://www.weundo.co/cases/when-governance-gets-in-the-way"
+    },
+    {
+      "id": "when-transparency-isnt-the-answer",
+      "name": "When transparency isn't the answer",
+      "canonicalUrl": "https://www.weundo.co/cases/when-transparency-isnt-the-answer"
+    },
+    {
+      "id": "what-people-learn-to-live-with",
+      "name": "What people learn to live with",
+      "canonicalUrl": "https://www.weundo.co/cases/what-people-learn-to-live-with"
+    },
+    {
+      "id": "making-space-to-think",
+      "name": "Making space to think",
+      "canonicalUrl": "https://www.weundo.co/cases/making-space-to-think"
+    },
+    {
+      "id": "designing-what-to-leave-undone",
+      "name": "Designing what to leave undone",
+      "canonicalUrl": "https://www.weundo.co/cases/designing-what-to-leave-undone"
+    },
+    {
+      "id": "when-ai-deepened-empathy",
+      "name": "When AI deepened empathy",
+      "canonicalUrl": "https://www.weundo.co/cases/when-ai-deepened-empathy"
+    },
+    {
+      "id": "the-confidence-to-go",
+      "name": "The confidence to go",
+      "canonicalUrl": "https://www.weundo.co/cases/the-confidence-to-go"
+    },
+    {
+      "id": "when-a-book-becomes-infrastructure",
+      "name": "When a book becomes infrastructure",
+      "canonicalUrl": "https://www.weundo.co/cases/when-a-book-becomes-infrastructure"
+    }
+  ],
+  "practices": [
+    {
+      "id": "futures",
+      "name": "Futures",
+      "canonicalUrl": "https://www.weundo.co/practice/futures"
+    },
+    {
+      "id": "intelligence",
+      "name": "Intelligence",
+      "canonicalUrl": "https://www.weundo.co/practice/intelligence"
+    },
+    {
+      "id": "evolution",
+      "name": "Evolution",
+      "canonicalUrl": "https://www.weundo.co/practice/evolution"
+    }
+  ],
+  "interventions": [
+    {
+      "id": "future-value-chain",
+      "name": "Future Value Chain"
+    },
+    {
+      "id": "value-hacking-sprint",
+      "name": "Value Hacking Sprint"
+    },
+    {
+      "id": "proof-of-learning",
+      "name": "Proof of Learning"
+    },
+    {
+      "id": "forward-deployed",
+      "name": "Forward Deployed"
+    },
+    {
+      "id": "last-mile-diagnostic",
+      "name": "Last Mile Diagnostic"
+    },
+    {
+      "id": "cognitive-design",
+      "name": "Cognitive Design"
+    },
+    {
+      "id": "six-quarter-walk",
+      "name": "Six Quarter Walk"
+    }
+  ],
+  "interventionsNote": "Interventions are named service references; they do not have individual canonical pages."
+}

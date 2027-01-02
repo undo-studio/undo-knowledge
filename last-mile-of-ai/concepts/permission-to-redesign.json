@@ -173,5 +173,22 @@
     "alt": "Faster work sits inside a technology-use mandate, while changes to decision rights, incentives and policy sit outside that boundary and require further permission.",
     "description": "A technology mandate may not reach the organisational conditions shaping its value. The wider boundary represents authorised redesign, not bypassing the existing controls."
   },
-  "citation": "UN/DO (2026). Permission to Redesign. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/permission-to-redesign"
+  "citation": "UN/DO (2026). Permission to Redesign. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/permission-to-redesign",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-020",
+      "title": "Permission to experiment",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/permission-to-experiment"
+    },
+    {
+      "id": "LM100-086",
+      "title": "Prometea redesigns the judicial workflow",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/prometea-redesigns-the-judicial-workflow"
+    },
+    {
+      "id": "LM100-090",
+      "title": "Making product variety operationally possible",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/making-product-variety-operationally-possible"
+    }
+  ]
 }

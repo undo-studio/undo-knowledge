@@ -38,14 +38,16 @@ A reference layer for the ideas behind *The Last Mile of AI*. The condensed know
 - [Knowledge dataset](last-mile-of-ai/knowledge.json)
 - [Conceptual relationships](last-mile-of-ai/relationships.json)
 - [Publication catalogue](last-mile-of-ai/publications.json)
+- [The Last Mile 100](https://www.weundo.co/the-last-mile-100) — curated real-world observations.
+- [Last Mile 100 cross-links](last-mile-of-ai/last-mile-100-links.json) — editorial links between observations, knowledge entries and UN/DO practice.
 
 Foundational knowledge article: <https://www.weundo.co/last-mile-knowledge/last-mile-of-ai>
 
 ## How to use the repository
 
-The Markdown documents provide standalone reference content. JSON records contain definitions, relationships, attribution and evidence references. The collection datasets index the available knowledge and referenced resources.
+The Markdown documents provide standalone reference content. JSON records contain definitions, relationships, attribution and evidence references. The collection datasets index the available knowledge and referenced resources. The Last Mile 100 cross-link index is a lightweight relationship layer; the complete stories and evidence remain on UN/DO’s website.
 
-The public collection contains twenty-five knowledge records (dataset version 0.2.0). Cognitive Infrastructure has a local knowledge entry and a separately linked original framework. Relative links work on the GitHub repository and its GitHub Pages site; for raw machine-readable access, use the Pages versions.
+The public collection contains twenty-five knowledge records (dataset version 0.2.1). Cognitive Infrastructure has a local knowledge entry and a separately linked original framework. Relative links work on the GitHub repository and its GitHub Pages site; for raw machine-readable access, use the Pages versions.
 
 ## Attribution and reuse
 

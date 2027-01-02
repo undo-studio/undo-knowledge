@@ -79,6 +79,16 @@ Start with the desired consequence and investigate the constraint before selecti
 - [Last Mile Diagnosis](https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis)
 - [Permission to Redesign](https://www.weundo.co/last-mile-knowledge/permission-to-redesign)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [When the proxy becomes the purpose](https://www.weundo.co/last-mile-100/when-the-proxy-becomes-the-purpose) — LM100-015
+- [Customer service is more than a short chat](https://www.weundo.co/last-mile-100/customer-service-is-more-than-a-short-chat) — LM100-041
+- [Measuring the portfolio, not the LLM](https://www.weundo.co/last-mile-100/measuring-the-portfolio-not-the-llm) — LM100-100
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The principle is grounded in practitioner synthesis in the book and related essay, with organisation-design literature providing broader lineage. The examples are illustrative; they do not prove that every outcome-first initiative outperforms every use-case-led one.

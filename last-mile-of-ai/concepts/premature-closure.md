@@ -77,6 +77,16 @@ A plausible answer can make an unresolved question look closed. The alternative 
 - [Judgement in the Loop](https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop)
 - [Productive Friction](https://www.weundo.co/last-mile-knowledge/productive-friction)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [A match is not an identification](https://www.weundo.co/last-mile-100/a-match-is-not-an-identification) — LM100-068
+- [A citation must be earned](https://www.weundo.co/last-mile-100/a-citation-must-be-earned) — LM100-062
+- [When AI agreement feels like confirmation](https://www.weundo.co/last-mile-100/when-ai-agreement-feels-like-confirmation) — LM100-099
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The book and related essay develop premature closure as an organisational interpretation of AI-assisted knowledge work. Research on appropriate reliance provides supporting context for the narrower risk of over-reliance; it does not establish a general causal effect on organisational decisions.

@@ -80,6 +80,16 @@ An illustrative attention-routing design. Purpose and decision rules help distin
 - [Cognitive Infrastructure](https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure)
 - [Judgement in the Loop](https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [An alert is not attention](https://www.weundo.co/last-mile-100/an-alert-is-not-attention) — LM100-016
+- [Less feedback can teach more](https://www.weundo.co/last-mile-100/less-feedback-can-teach-more) — LM100-056
+- [Better detection does not guarantee better recognition](https://www.weundo.co/last-mile-100/better-detection-does-not-guarantee-better-recognition) — LM100-087
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 Research on attention and organisational information overload provides intellectual lineage. The book describes practitioner situations in which better production or reporting did not improve the allocation of judgement. These examples motivate the lens rather than establish a universal rule about how much oversight is appropriate.

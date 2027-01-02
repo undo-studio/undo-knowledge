@@ -78,6 +78,16 @@ A task specifies the requested artefact. A cognitive role includes checking what
 - [Cognitive Choreography](https://www.weundo.co/last-mile-knowledge/cognitive-choreography)
 - [Organisational Ontology](https://www.weundo.co/last-mile-knowledge/organisational-ontology)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [A conversation is not a care visit](https://www.weundo.co/last-mile-100/a-conversation-is-not-a-care-visit) — LM100-035
+- [Search is not judgement](https://www.weundo.co/last-mile-100/search-is-not-judgement) — LM100-036
+- [The bank reorganises around analytics](https://www.weundo.co/last-mile-100/the-bank-reorganises-around-analytics) — LM100-088
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 Chapter 7 and the published essay present a practitioner example and conceptual distinctions. The book draws on research about appropriate reliance and the limitations of nominal review; it does not establish universal performance advantages for a particular role design.

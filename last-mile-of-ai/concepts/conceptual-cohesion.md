@@ -77,6 +77,16 @@ Artefact quality and conceptual cohesion are separate dimensions. A high-quality
 - [Collective Fluency](https://www.weundo.co/last-mile-knowledge/collective-fluency)
 - [Premature Closure](https://www.weundo.co/last-mile-knowledge/premature-closure)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [A common language for plant intelligence](https://www.weundo.co/last-mile-100/a-common-language-for-plant-intelligence) — LM100-061
+- [A common language for public spending](https://www.weundo.co/last-mile-100/a-common-language-for-public-spending) — LM100-082
+- [When AI changes team boundaries](https://www.weundo.co/last-mile-100/when-ai-changes-team-boundaries) — LM100-004
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The distinction is a practitioner concept developed in the book and related essay, using examples of AI-assisted requirements and collaboration. Organisational learning research provides broader context, not an empirical measure or validated threshold of cohesion.

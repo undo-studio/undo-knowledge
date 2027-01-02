@@ -247,5 +247,22 @@
     "alt": "First Mile capability, Middle Mile deployment and Last Mile consequence are linked, with a feedback loop from outcomes to learning and adaptation."
   },
   "short_description": "Understanding the distance between technological capability and meaningful organisational consequence.",
-  "citation": "UN/DO (2026). The Last Mile of AI. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/last-mile-of-ai"
+  "citation": "UN/DO (2026). The Last Mile of AI. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/last-mile-of-ai",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-001",
+      "title": "When faster feels faster, but isn't",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-faster-feels-faster"
+    },
+    {
+      "id": "LM100-026",
+      "title": "When a procurement alert has teeth",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-a-procurement-alert-has-teeth"
+    },
+    {
+      "id": "LM100-006",
+      "title": "Redesigning the reading work",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/redesigning-the-reading-work"
+    }
+  ]
 }

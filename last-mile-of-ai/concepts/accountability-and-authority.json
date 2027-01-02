@@ -263,5 +263,22 @@
     "alt": "A causal diagram showing an upstream cause and downstream outcome, contrasting authority to change the cause with accountability for the outcome.",
     "description": "The upstream decision or policy influences the downstream result. When the team responsible for the result cannot change its relevant causes, accountability and authority are misaligned. The diagram illustrates a possible organisational constraint."
   },
-  "citation": "UN/DO (2026). Accountability & Authority. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/accountability-and-authority"
+  "citation": "UN/DO (2026). Accountability & Authority. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/accountability-and-authority",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-026",
+      "title": "When a procurement alert has teeth",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-a-procurement-alert-has-teeth"
+    },
+    {
+      "id": "LM100-043",
+      "title": "Evidence that stops at the border of authority",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/evidence-that-stops-at-the-border-of-authority"
+    },
+    {
+      "id": "LM100-014",
+      "title": "Optimising for whom?",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/optimising-for-whom"
+    }
+  ]
 }

@@ -270,5 +270,22 @@
     "alt": "A process from consequential uncertainty to the smallest meaningful test, evidence and a decision to proceed, adapt or stop.",
     "description": "The method begins with uncertainty rather than the proposed solution, gathers evidence through a proportionate test and leaves open the possibility of proceeding, adapting or stopping. Subsequent uncertainty can require another learning cycle."
   },
-  "citation": "UN/DO (2026). Proof of Learning. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/proof-of-learning"
+  "citation": "UN/DO (2026). Proof of Learning. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/proof-of-learning",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-022",
+      "title": "From trial to routine control",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/from-trial-to-routine-control"
+    },
+    {
+      "id": "LM100-063",
+      "title": "Stopping a pilot is also learning",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/stopping-a-pilot-is-also-learning"
+    },
+    {
+      "id": "LM100-093",
+      "title": "The local validation that changes the choice",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-local-validation-that-changes-the-choice"
+    }
+  ]
 }

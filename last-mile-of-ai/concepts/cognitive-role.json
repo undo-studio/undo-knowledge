@@ -203,5 +203,22 @@
     "alt": "A research-guide task sits inside a broader cognitive role: clarify the decision, challenge assumptions, generate the guide and escalate uncertainty.",
     "description": "A task specifies the requested artefact. A cognitive role includes checking what the artefact is for, questioning assumptions and escalating uncertainty when needed. The research example illustrates how these responsibilities can sit around the same task."
   },
-  "citation": "UN/DO (2026). Cognitive Role. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/cognitive-role"
+  "citation": "UN/DO (2026). Cognitive Role. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/cognitive-role",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-035",
+      "title": "A conversation is not a care visit",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-conversation-is-not-a-care-visit"
+    },
+    {
+      "id": "LM100-036",
+      "title": "Search is not judgement",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/search-is-not-judgement"
+    },
+    {
+      "id": "LM100-088",
+      "title": "The bank reorganises around analytics",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-bank-reorganises-around-analytics"
+    }
+  ]
 }

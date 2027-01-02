@@ -186,5 +186,22 @@
     "alt": "A capability-led path from AI through task and output contrasted with an outcome-led path from consequence through constraint and intervention, with evidence feeding back.",
     "description": "Start with the desired consequence and investigate the constraint before selecting an intervention. Evidence tests the connection between intervention and outcome; the diagram does not imply guaranteed progress."
   },
-  "citation": "UN/DO (2026). Outcome Before Use Case. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/outcome-before-use-case"
+  "citation": "UN/DO (2026). Outcome Before Use Case. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/outcome-before-use-case",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-015",
+      "title": "When the proxy becomes the purpose",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-the-proxy-becomes-the-purpose"
+    },
+    {
+      "id": "LM100-041",
+      "title": "Customer service is more than a short chat",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/customer-service-is-more-than-a-short-chat"
+    },
+    {
+      "id": "LM100-100",
+      "title": "Measuring the portfolio, not the LLM",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/measuring-the-portfolio-not-the-llm"
+    }
+  ]
 }

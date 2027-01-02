@@ -173,5 +173,22 @@
     "alt": "A polished answer leading to apparent closure is contrasted with a process that challenges assumptions, gathers evidence and revisits the question before deciding.",
     "description": "A plausible answer can make an unresolved question look closed. The alternative is to preserve consequential uncertainty and use evidence to inform the decision; both paths are illustrative."
   },
-  "citation": "UN/DO (2026). Premature Closure. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/premature-closure"
+  "citation": "UN/DO (2026). Premature Closure. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/premature-closure",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-068",
+      "title": "A match is not an identification",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-match-is-not-an-identification"
+    },
+    {
+      "id": "LM100-062",
+      "title": "A citation must be earned",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-citation-must-be-earned"
+    },
+    {
+      "id": "LM100-099",
+      "title": "When AI agreement feels like confirmation",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-ai-agreement-feels-like-confirmation"
+    }
+  ]
 }

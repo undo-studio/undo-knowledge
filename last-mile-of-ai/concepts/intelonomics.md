@@ -86,6 +86,16 @@ The three interconnected economic layers of intelligence: production cost is the
 - [Abundant Intelligence](https://www.weundo.co/last-mile-knowledge/abundant-intelligence)
 - [Last Mile Diagnosis](https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [A forecast is worth a commitment](https://www.weundo.co/last-mile-100/a-forecast-is-worth-a-commitment) — LM100-013
+- [The cheaper pathway is not the same pathway](https://www.weundo.co/last-mile-100/the-cheaper-pathway-is-not-the-same-pathway) — LM100-031
+- [What counts is the marginal contribution](https://www.weundo.co/last-mile-100/what-counts-is-the-marginal-contribution) — LM100-071
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The original essay proposes an economic framework and explains it through hypothetical strategic proposal and AI-system comparison examples. These illustrate possible organisational mechanisms; the essay does not present a formal accounting model, controlled empirical study, independently verified data or quantified general effects.

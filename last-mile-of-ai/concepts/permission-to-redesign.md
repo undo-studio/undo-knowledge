@@ -77,6 +77,16 @@ A technology mandate may not reach the organisational conditions shaping its val
 - [Outcome Before Use Case](https://www.weundo.co/last-mile-knowledge/outcome-before-use-case)
 - [New Abundance, Old Constraints](https://www.weundo.co/last-mile-knowledge/new-abundance-old-constraints)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [Permission to experiment](https://www.weundo.co/last-mile-100/permission-to-experiment) — LM100-020
+- [Prometea redesigns the judicial workflow](https://www.weundo.co/last-mile-100/prometea-redesigns-the-judicial-workflow) — LM100-086
+- [Making product variety operationally possible](https://www.weundo.co/last-mile-100/making-product-variety-operationally-possible) — LM100-090
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The book’s Chapter 8 and related essay develop the mandate distinction through practitioner cases. Organisational-economics research on coordination and centralisation supplies intellectual lineage; it does not establish that broader delegation is universally preferable.

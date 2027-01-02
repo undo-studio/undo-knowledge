@@ -83,6 +83,16 @@ The upstream decision or policy influences the downstream result. When the team 
 - [Judgement in the Loop](https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop)
 - [Permission to Redesign](https://www.weundo.co/last-mile-knowledge/permission-to-redesign)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [When a procurement alert has teeth](https://www.weundo.co/last-mile-100/when-a-procurement-alert-has-teeth) — LM100-026
+- [Evidence that stops at the border of authority](https://www.weundo.co/last-mile-100/evidence-that-stops-at-the-border-of-authority) — LM100-043
+- [Optimising for whom?](https://www.weundo.co/last-mile-100/optimising-for-whom) — LM100-014
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The book and public essay use anonymised practitioner experience to illustrate the misalignment between knowledge, responsibility and authority. The organisational-economics literature on coordination and decentralisation provides lineage, not evidence that decentralisation is always preferable.

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.2.0",
+  "datasetVersion": "0.2.1",
   "publisher": "UN/DO",
   "title": "The Last Mile of AI Knowledge Base",
   "language": "en-GB",
@@ -19,7 +19,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/collective-fluency",
       "markdown": "concepts/collective-fluency.md",
-      "record": "concepts/collective-fluency.json"
+      "record": "concepts/collective-fluency.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-003",
+          "title": "Expertise that can travel",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/expertise-that-can-travel"
+        },
+        {
+          "id": "LM100-004",
+          "title": "When AI changes team boundaries",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-ai-changes-team-boundaries"
+        },
+        {
+          "id": "LM100-058",
+          "title": "The pull request has to land",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-pull-request-has-to-land"
+        }
+      ]
     },
     {
       "id": "constraint-migration",
@@ -30,7 +47,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/constraint-migration",
       "markdown": "concepts/constraint-migration.md",
-      "record": "concepts/constraint-migration.json"
+      "record": "concepts/constraint-migration.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-008",
+          "title": "Change beneath the surface",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/change-beneath-the-surface"
+        },
+        {
+          "id": "LM100-030",
+          "title": "The clinic is part of the model",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-clinic-is-part-of-the-model"
+        },
+        {
+          "id": "LM100-058",
+          "title": "The pull request has to land",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-pull-request-has-to-land"
+        }
+      ]
     },
     {
       "id": "outcome-throughput",
@@ -41,7 +75,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/outcome-throughput",
       "markdown": "concepts/outcome-throughput.md",
-      "record": "concepts/outcome-throughput.json"
+      "record": "concepts/outcome-throughput.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-001",
+          "title": "When faster feels faster, but isn't",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-faster-feels-faster"
+        },
+        {
+          "id": "LM100-046",
+          "title": "The leak is not fixed by finding it",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-leak-is-not-fixed-by-finding-it"
+        },
+        {
+          "id": "LM100-052",
+          "title": "Worse at the task, better for the system",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/worse-at-the-task-better-for-the-system"
+        }
+      ]
     },
     {
       "id": "intelonomics",
@@ -52,7 +103,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/intelonomics",
       "markdown": "concepts/intelonomics.md",
-      "record": "concepts/intelonomics.json"
+      "record": "concepts/intelonomics.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-013",
+          "title": "A forecast is worth a commitment",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/a-forecast-is-worth-a-commitment"
+        },
+        {
+          "id": "LM100-031",
+          "title": "The cheaper pathway is not the same pathway",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-cheaper-pathway-is-not-the-same-pathway"
+        },
+        {
+          "id": "LM100-071",
+          "title": "What counts is the marginal contribution",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/what-counts-is-the-marginal-contribution"
+        }
+      ]
     },
     {
       "id": "last-mile-of-ai",
@@ -63,7 +131,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-of-ai",
       "markdown": "concepts/last-mile-of-ai.md",
-      "record": "concepts/last-mile-of-ai.json"
+      "record": "concepts/last-mile-of-ai.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-001",
+          "title": "When faster feels faster, but isn't",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-faster-feels-faster"
+        },
+        {
+          "id": "LM100-026",
+          "title": "When a procurement alert has teeth",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-a-procurement-alert-has-teeth"
+        },
+        {
+          "id": "LM100-006",
+          "title": "Redesigning the reading work",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/redesigning-the-reading-work"
+        }
+      ]
     },
     {
       "id": "abundant-intelligence",
@@ -74,7 +159,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/abundant-intelligence",
       "markdown": "concepts/abundant-intelligence.md",
-      "record": "concepts/abundant-intelligence.json"
+      "record": "concepts/abundant-intelligence.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-023",
+          "title": "The advice is not the decision",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-advice-is-not-the-decision"
+        },
+        {
+          "id": "LM100-034",
+          "title": "When good advice finds a farmer",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-good-advice-finds-a-farmer"
+        },
+        {
+          "id": "LM100-040",
+          "title": "When the knowledge commons loses contributors",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-the-knowledge-commons-loses-contributors"
+        }
+      ]
     },
     {
       "id": "cognitive-infrastructure",
@@ -85,7 +187,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
       "markdown": "concepts/cognitive-infrastructure.md",
-      "record": "concepts/cognitive-infrastructure.json"
+      "record": "concepts/cognitive-infrastructure.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-017",
+          "title": "The route is not the delivery",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-route-is-not-the-delivery"
+        },
+        {
+          "id": "LM100-061",
+          "title": "A common language for plant intelligence",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/a-common-language-for-plant-intelligence"
+        },
+        {
+          "id": "LM100-090",
+          "title": "Making product variety operationally possible",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/making-product-variety-operationally-possible"
+        }
+      ]
     },
     {
       "id": "cognitive-role",
@@ -96,7 +215,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-role",
       "markdown": "concepts/cognitive-role.md",
-      "record": "concepts/cognitive-role.json"
+      "record": "concepts/cognitive-role.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-035",
+          "title": "A conversation is not a care visit",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/a-conversation-is-not-a-care-visit"
+        },
+        {
+          "id": "LM100-036",
+          "title": "Search is not judgement",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/search-is-not-judgement"
+        },
+        {
+          "id": "LM100-088",
+          "title": "The bank reorganises around analytics",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-bank-reorganises-around-analytics"
+        }
+      ]
     },
     {
       "id": "accountability-and-authority",
@@ -107,7 +243,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/accountability-and-authority",
       "markdown": "concepts/accountability-and-authority.md",
-      "record": "concepts/accountability-and-authority.json"
+      "record": "concepts/accountability-and-authority.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-026",
+          "title": "When a procurement alert has teeth",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-a-procurement-alert-has-teeth"
+        },
+        {
+          "id": "LM100-043",
+          "title": "Evidence that stops at the border of authority",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/evidence-that-stops-at-the-border-of-authority"
+        },
+        {
+          "id": "LM100-014",
+          "title": "Optimising for whom?",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/optimising-for-whom"
+        }
+      ]
     },
     {
       "id": "proof-of-learning",
@@ -118,7 +271,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/proof-of-learning",
       "markdown": "concepts/proof-of-learning.md",
-      "record": "concepts/proof-of-learning.json"
+      "record": "concepts/proof-of-learning.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-022",
+          "title": "From trial to routine control",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/from-trial-to-routine-control"
+        },
+        {
+          "id": "LM100-063",
+          "title": "Stopping a pilot is also learning",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/stopping-a-pilot-is-also-learning"
+        },
+        {
+          "id": "LM100-093",
+          "title": "The local validation that changes the choice",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-local-validation-that-changes-the-choice"
+        }
+      ]
     },
     {
       "id": "cognitive-choreography",
@@ -129,7 +299,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/cognitive-choreography",
       "markdown": "concepts/cognitive-choreography.md",
-      "record": "concepts/cognitive-choreography.json"
+      "record": "concepts/cognitive-choreography.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-004",
+          "title": "When AI changes team boundaries",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-ai-changes-team-boundaries"
+        },
+        {
+          "id": "LM100-006",
+          "title": "Redesigning the reading work",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/redesigning-the-reading-work"
+        },
+        {
+          "id": "LM100-012",
+          "title": "The cost of following good advice",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-cost-of-following-good-advice"
+        }
+      ]
     },
     {
       "id": "six-quarter-walk",
@@ -140,7 +327,19 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/six-quarter-walk",
       "markdown": "concepts/six-quarter-walk.md",
-      "record": "concepts/six-quarter-walk.json"
+      "record": "concepts/six-quarter-walk.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-063",
+          "title": "Stopping a pilot is also learning",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/stopping-a-pilot-is-also-learning"
+        },
+        {
+          "id": "LM100-064",
+          "title": "A model cannot procure its way into care",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/a-model-cannot-procure-its-way-into-care"
+        }
+      ]
     },
     {
       "id": "architecture-of-attention",
@@ -151,7 +350,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/architecture-of-attention",
       "markdown": "concepts/architecture-of-attention.md",
-      "record": "concepts/architecture-of-attention.json"
+      "record": "concepts/architecture-of-attention.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-016",
+          "title": "An alert is not attention",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/an-alert-is-not-attention"
+        },
+        {
+          "id": "LM100-056",
+          "title": "Less feedback can teach more",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/less-feedback-can-teach-more"
+        },
+        {
+          "id": "LM100-087",
+          "title": "Better detection does not guarantee better recognition",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/better-detection-does-not-guarantee-better-recognition"
+        }
+      ]
     },
     {
       "id": "continuous-correction",
@@ -162,7 +378,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/continuous-correction",
       "markdown": "concepts/continuous-correction.md",
-      "record": "concepts/continuous-correction.json"
+      "record": "concepts/continuous-correction.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-049",
+          "title": "New to the model is not new to science",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/new-to-the-model-is-not-new-to-science"
+        },
+        {
+          "id": "LM100-067",
+          "title": "Permission to operate is not permanent",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/permission-to-operate-is-not-permanent"
+        },
+        {
+          "id": "LM100-081",
+          "title": "Quality control becomes the learning loop",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/quality-control-becomes-the-learning-loop"
+        }
+      ]
     },
     {
       "id": "productive-friction",
@@ -173,7 +406,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/productive-friction",
       "markdown": "concepts/productive-friction.md",
-      "record": "concepts/productive-friction.json"
+      "record": "concepts/productive-friction.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-007",
+          "title": "The summary is not the planning decision",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-summary-is-not-the-planning-decision"
+        },
+        {
+          "id": "LM100-025",
+          "title": "What the student learns, not what AI solves",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/what-the-student-learns-not-what-ai-solves"
+        },
+        {
+          "id": "LM100-062",
+          "title": "A citation must be earned",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/a-citation-must-be-earned"
+        }
+      ]
     },
     {
       "id": "organisational-ontology",
@@ -184,7 +434,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/organisational-ontology",
       "markdown": "concepts/organisational-ontology.md",
-      "record": "concepts/organisational-ontology.json"
+      "record": "concepts/organisational-ontology.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-015",
+          "title": "When the proxy becomes the purpose",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-the-proxy-becomes-the-purpose"
+        },
+        {
+          "id": "LM100-061",
+          "title": "A common language for plant intelligence",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/a-common-language-for-plant-intelligence"
+        },
+        {
+          "id": "LM100-082",
+          "title": "A common language for public spending",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/a-common-language-for-public-spending"
+        }
+      ]
     },
     {
       "id": "conceptual-cohesion",
@@ -195,7 +462,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/conceptual-cohesion",
       "markdown": "concepts/conceptual-cohesion.md",
-      "record": "concepts/conceptual-cohesion.json"
+      "record": "concepts/conceptual-cohesion.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-061",
+          "title": "A common language for plant intelligence",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/a-common-language-for-plant-intelligence"
+        },
+        {
+          "id": "LM100-082",
+          "title": "A common language for public spending",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/a-common-language-for-public-spending"
+        },
+        {
+          "id": "LM100-004",
+          "title": "When AI changes team boundaries",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-ai-changes-team-boundaries"
+        }
+      ]
     },
     {
       "id": "judgement-in-the-loop",
@@ -206,7 +490,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/judgement-in-the-loop",
       "markdown": "concepts/judgement-in-the-loop.md",
-      "record": "concepts/judgement-in-the-loop.json"
+      "record": "concepts/judgement-in-the-loop.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-002",
+          "title": "The hidden boundary of AI capability",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-hidden-boundary-of-ai-capability"
+        },
+        {
+          "id": "LM100-054",
+          "title": "The right to override is a design choice",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-right-to-override-is-a-design-choice"
+        },
+        {
+          "id": "LM100-099",
+          "title": "When AI agreement feels like confirmation",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-ai-agreement-feels-like-confirmation"
+        }
+      ]
     },
     {
       "id": "outcome-before-use-case",
@@ -217,7 +518,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/outcome-before-use-case",
       "markdown": "concepts/outcome-before-use-case.md",
-      "record": "concepts/outcome-before-use-case.json"
+      "record": "concepts/outcome-before-use-case.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-015",
+          "title": "When the proxy becomes the purpose",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-the-proxy-becomes-the-purpose"
+        },
+        {
+          "id": "LM100-041",
+          "title": "Customer service is more than a short chat",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/customer-service-is-more-than-a-short-chat"
+        },
+        {
+          "id": "LM100-100",
+          "title": "Measuring the portfolio, not the LLM",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/measuring-the-portfolio-not-the-llm"
+        }
+      ]
     },
     {
       "id": "last-mile-diagnosis",
@@ -228,7 +546,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/last-mile-diagnosis",
       "markdown": "concepts/last-mile-diagnosis.md",
-      "record": "concepts/last-mile-diagnosis.json"
+      "record": "concepts/last-mile-diagnosis.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-001",
+          "title": "When faster feels faster, but isn't",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-faster-feels-faster"
+        },
+        {
+          "id": "LM100-064",
+          "title": "A model cannot procure its way into care",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/a-model-cannot-procure-its-way-into-care"
+        },
+        {
+          "id": "LM100-077",
+          "title": "A protocol is part of the screening system",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/a-protocol-is-part-of-the-screening-system"
+        }
+      ]
     },
     {
       "id": "premature-closure",
@@ -239,7 +574,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/premature-closure",
       "markdown": "concepts/premature-closure.md",
-      "record": "concepts/premature-closure.json"
+      "record": "concepts/premature-closure.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-068",
+          "title": "A match is not an identification",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/a-match-is-not-an-identification"
+        },
+        {
+          "id": "LM100-062",
+          "title": "A citation must be earned",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/a-citation-must-be-earned"
+        },
+        {
+          "id": "LM100-099",
+          "title": "When AI agreement feels like confirmation",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-ai-agreement-feels-like-confirmation"
+        }
+      ]
     },
     {
       "id": "permission-to-redesign",
@@ -250,7 +602,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/permission-to-redesign",
       "markdown": "concepts/permission-to-redesign.md",
-      "record": "concepts/permission-to-redesign.json"
+      "record": "concepts/permission-to-redesign.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-020",
+          "title": "Permission to experiment",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/permission-to-experiment"
+        },
+        {
+          "id": "LM100-086",
+          "title": "Prometea redesigns the judicial workflow",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/prometea-redesigns-the-judicial-workflow"
+        },
+        {
+          "id": "LM100-090",
+          "title": "Making product variety operationally possible",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/making-product-variety-operationally-possible"
+        }
+      ]
     },
     {
       "id": "organisational-memory",
@@ -261,7 +630,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/organisational-memory",
       "markdown": "concepts/organisational-memory.md",
-      "record": "concepts/organisational-memory.json"
+      "record": "concepts/organisational-memory.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-040",
+          "title": "When the knowledge commons loses contributors",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-the-knowledge-commons-loses-contributors"
+        },
+        {
+          "id": "LM100-059",
+          "title": "A client meeting becomes institutional memory",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/a-client-meeting-becomes-institutional-memory"
+        },
+        {
+          "id": "LM100-074",
+          "title": "The note is not the clinical record until checked",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-note-is-not-the-clinical-record-until-checked"
+        }
+      ]
     },
     {
       "id": "new-abundance-old-constraints",
@@ -272,7 +658,24 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/new-abundance-old-constraints",
       "markdown": "concepts/new-abundance-old-constraints.md",
-      "record": "concepts/new-abundance-old-constraints.json"
+      "record": "concepts/new-abundance-old-constraints.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-017",
+          "title": "The route is not the delivery",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-route-is-not-the-delivery"
+        },
+        {
+          "id": "LM100-024",
+          "title": "The channel changes, not necessarily the incentive",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/the-channel-changes-not-the-incentive"
+        },
+        {
+          "id": "LM100-051",
+          "title": "When language stops being a trade barrier",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/when-language-stops-being-a-trade-barrier"
+        }
+      ]
     },
     {
       "id": "transformative-capability",
@@ -283,11 +686,29 @@
       "version": "1.0",
       "canonicalUrl": "https://www.weundo.co/last-mile-knowledge/transformative-capability",
       "markdown": "concepts/transformative-capability.md",
-      "record": "concepts/transformative-capability.json"
+      "record": "concepts/transformative-capability.json",
+      "relatedLastMile100": [
+        {
+          "id": "LM100-020",
+          "title": "Permission to experiment",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/permission-to-experiment"
+        },
+        {
+          "id": "LM100-038",
+          "title": "Build the team while building the model",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/build-the-team-while-building-the-model"
+        },
+        {
+          "id": "LM100-090",
+          "title": "Making product variety operationally possible",
+          "canonicalUrl": "https://www.weundo.co/last-mile-100/making-product-variety-operationally-possible"
+        }
+      ]
     }
   ],
   "referencedResources": [],
   "relationships": "relationships.json",
   "publications": "publications.json",
-  "pathResolution": "Relative file paths resolve against this dataset URL."
+  "pathResolution": "Relative file paths resolve against this dataset URL.",
+  "lastMile100Links": "last-mile-100-links.json"
 }

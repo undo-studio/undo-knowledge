@@ -78,6 +78,15 @@ The walk holds the strategic direction while the detail of the route becomes les
 - [The Last Mile of AI](https://www.weundo.co/last-mile-knowledge/last-mile-of-ai)
 - [Transformative Capability](https://www.weundo.co/last-mile-knowledge/transformative-capability)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [Stopping a pilot is also learning](https://www.weundo.co/last-mile-100/stopping-a-pilot-is-also-learning) — LM100-063
+- [A model cannot procure its way into care](https://www.weundo.co/last-mile-100/a-model-cannot-procure-its-way-into-care) — LM100-064
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 Charlene Li’s published methodology is the intellectual starting point; the UN/DO essay and book develop an organisational-learning interpretation. Research on exploration and exploitation supports the broader logic of adaptive learning, not the claim that eighteen months is universally optimal.

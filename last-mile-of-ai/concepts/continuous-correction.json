@@ -259,5 +259,22 @@
     "alt": "A circular process linking sensing, interpretation, changes to work and renewed observation.",
     "description": "The correction loop is complete when a signal changes the conditions of subsequent work and its consequences can be observed. This is an ongoing capacity, not a prescribed four-step governance process."
   },
-  "citation": "UN/DO (2026). Continuous Correction. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/continuous-correction"
+  "citation": "UN/DO (2026). Continuous Correction. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/continuous-correction",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-049",
+      "title": "New to the model is not new to science",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/new-to-the-model-is-not-new-to-science"
+    },
+    {
+      "id": "LM100-067",
+      "title": "Permission to operate is not permanent",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/permission-to-operate-is-not-permanent"
+    },
+    {
+      "id": "LM100-081",
+      "title": "Quality control becomes the learning loop",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/quality-control-becomes-the-learning-loop"
+    }
+  ]
 }

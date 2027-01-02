@@ -177,5 +177,22 @@
     "alt": "Repeating a retained rule is contrasted with retaining its rationale, testing the underlying assumption and deciding whether to keep, change or retire it.",
     "description": "Useful memory preserves enough reasoning to reconsider a rule or mechanism in context. Selective persistence can mean keeping, changing or retiring a practice."
   },
-  "citation": "UN/DO (2026). Organisational Memory. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/organisational-memory"
+  "citation": "UN/DO (2026). Organisational Memory. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/organisational-memory",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-040",
+      "title": "When the knowledge commons loses contributors",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/when-the-knowledge-commons-loses-contributors"
+    },
+    {
+      "id": "LM100-059",
+      "title": "A client meeting becomes institutional memory",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-client-meeting-becomes-institutional-memory"
+    },
+    {
+      "id": "LM100-074",
+      "title": "The note is not the clinical record until checked",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-note-is-not-the-clinical-record-until-checked"
+    }
+  ]
 }

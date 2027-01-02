@@ -77,6 +77,16 @@ The same organisational language may conceal different concepts. AI can combine 
 - [Cognitive Role](https://www.weundo.co/last-mile-knowledge/cognitive-role)
 - [Conceptual Cohesion](https://www.weundo.co/last-mile-knowledge/conceptual-cohesion)
 
+## The concept in the wild
+
+Explore real-world stories that reveal this concept in action. These editorial connections are illustrative, not independent validation of the concept.
+
+- [When the proxy becomes the purpose](https://www.weundo.co/last-mile-100/when-the-proxy-becomes-the-purpose) — LM100-015
+- [A common language for plant intelligence](https://www.weundo.co/last-mile-100/a-common-language-for-plant-intelligence) — LM100-061
+- [A common language for public spending](https://www.weundo.co/last-mile-100/a-common-language-for-public-spending) — LM100-082
+
+[Explore the Last Mile 100](https://www.weundo.co/the-last-mile-100)
+
 ## Evidence and references
 
 The book and related essay develop this conceptual lens from practitioner synthesis. Research on organisational capital and absorptive capacity provides broader intellectual lineage; neither establishes that a single ontology or glossary is universally desirable.

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "datasetVersion": "0.2.0",
+  "datasetVersion": "0.2.1",
   "publisher": "UN/DO",
   "licence": "CC BY-NC-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -1984,5 +1984,6 @@
       "targetAvailability": "knowledge record"
     }
   ],
-  "note": "Relationships are proposed encodings of the source essay, not independently established causal laws."
+  "note": "Relationships are proposed encodings of the source essay, not independently established causal laws.",
+  "lastMile100Links": "last-mile-100-links.json"
 }

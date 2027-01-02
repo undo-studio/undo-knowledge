@@ -295,5 +295,22 @@
     "description": "Four interacting design dimensions of the UN/DO Cognitive Infrastructure framework. The dimensions influence each other and are not a linear maturity ladder."
   },
   "sourceLabel": "Original UN/DO framework",
-  "citation": "UN/DO (2026). Cognitive Infrastructure. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure"
+  "citation": "UN/DO (2026). Cognitive Infrastructure. The Last Mile of AI Knowledge Base, v1.0. UNDO Studio Ltd. https://www.weundo.co/last-mile-knowledge/cognitive-infrastructure",
+  "relatedLastMile100": [
+    {
+      "id": "LM100-017",
+      "title": "The route is not the delivery",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/the-route-is-not-the-delivery"
+    },
+    {
+      "id": "LM100-061",
+      "title": "A common language for plant intelligence",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/a-common-language-for-plant-intelligence"
+    },
+    {
+      "id": "LM100-090",
+      "title": "Making product variety operationally possible",
+      "canonicalUrl": "https://www.weundo.co/last-mile-100/making-product-variety-operationally-possible"
+    }
+  ]
 }
